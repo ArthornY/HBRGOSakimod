@@ -18,6 +18,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Rewrite\**\*.cs" />
     <Compile Remove="HextechCompat\**\*.cs" />
     <Compile Remove="artwork-work\**\*.cs" />
     <Compile Remove="validation\**\*.cs" />

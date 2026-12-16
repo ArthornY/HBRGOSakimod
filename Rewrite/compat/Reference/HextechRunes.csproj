@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ProduceOnlyReferenceAssembly>true</ProduceOnlyReferenceAssembly>
+    <IsPackable>false</IsPackable>
+    <ModReferences Condition="'$(ModReferences)' == ''">$(MSBuildProjectDirectory)/../../libs</ModReferences>
+    <Sts2AssemblyPath Condition="'$(Sts2AssemblyPath)' == ''">$(ModReferences)/sts2.dll</Sts2AssemblyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2" HintPath="$(Sts2AssemblyPath)" Private="false" />
+  </ItemGroup>
+</Project>

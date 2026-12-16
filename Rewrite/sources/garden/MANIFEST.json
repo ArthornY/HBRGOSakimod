@@ -1,0 +1,2077 @@
+{
+  "format_version": 1,
+  "categories": {
+    "documentation": {
+      "files": 8,
+      "bytes": 35985
+    },
+    "generation_sources": {
+      "files": 26,
+      "bytes": 196927
+    },
+    "layer_metadata": {
+      "files": 1,
+      "bytes": 6292
+    },
+    "original_mod_art": {
+      "files": 4,
+      "bytes": 19378137
+    },
+    "original_model_files": {
+      "files": 27,
+      "bytes": 293252224
+    },
+    "original_renders": {
+      "files": 80,
+      "bytes": 48504796
+    },
+    "preview_images": {
+      "files": 169,
+      "bytes": 385832704
+    },
+    "preview_json": {
+      "files": 5,
+      "bytes": 292177
+    },
+    "story_drafts": {
+      "files": 5,
+      "bytes": 62201
+    },
+    "story_outlines": {
+      "files": 3,
+      "bytes": 16076
+    },
+    "test_fixtures": {
+      "files": 6,
+      "bytes": 1349
+    },
+    "test_records": {
+      "files": 3,
+      "bytes": 23111
+    }
+  },
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "category": "documentation",
+      "size_bytes": 1117,
+      "sha256": "8b1986feb78c629c6b74d9cb891fd4eae18b6a211d8888f061d32f6773159703"
+    },
+    {
+      "path": "original-sources/HBRGOSakiMod/images/characters/hbrgo_saki_normal.png",
+      "category": "original_mod_art",
+      "size_bytes": 5339941,
+      "sha256": "844832064bc3b2e6d4b7569b00b78d704b3f8b27dffd2e8d54b2f599fc97af46"
+    },
+    {
+      "path": "original-sources/HBRGOSakiMod/images/story/0e7852eda2e600c2faa4.png",
+      "category": "original_mod_art",
+      "size_bytes": 34488,
+      "sha256": "0e7852eda2e600c2faa47b21114644669d5d1a68dc8c9dc7465fd6d7d7d07cce"
+    },
+    {
+      "path": "original-sources/HBRGOSakiMod/images/story/94f82a588fa5f0bb389a.png",
+      "category": "original_mod_art",
+      "size_bytes": 5733302,
+      "sha256": "94f82a588fa5f0bb389ae7fb44c8281c169660063cf43ef721e8dc846f9772fb"
+    },
+    {
+      "path": "original-sources/HBRGOSakiMod/images/story/c96da969cdec9aca63d5.png",
+      "category": "original_mod_art",
+      "size_bytes": 8270406,
+      "sha256": "c96da969cdec9aca63d56119d1d48dd61f07e536e8ecffe12f904bf485ea3a52"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/image-index.jsonl",
+      "category": "layer_metadata",
+      "size_bytes": 6292,
+      "sha256": "d4daa144192cb7ae836470f1006c9ac4802f36a9222e061904555f2ed698759b"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/0df81577f2676c29410f01069d67065c/83af44aaa6035cfa7a5f7f329c0001bc/393ddaa474047ed6_-7582670493740775591_TKunimiDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 14016218,
+      "sha256": "1a82598dda8c8e790d73887752fd027ec75879c3c8831d1b6c307667a62bafe9"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/38acb9ef01a67c488e97005815964b60/1d7eb6fdf6e340bdc775e8df9c32895e/a35bfc76770e6e39_6377294570098338528_KAsakuraDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 11864199,
+      "sha256": "c7d5b732d821c62b38d8be7685343774ac8f1b37df4142b9564c5ddeee8399e0"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/3fb52f653c349f2a7db916031560b3b9/481dc3f0dc1e500a777b7e6f525771a0/c3b28616a4d6d9b9_223606070867297369_TTojoDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 15661561,
+      "sha256": "7cb4e3df055631732f02df7c1888e4ee9fc58e1e0fd51d2d70a03bd8cf9b4761"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/5f83df23fa60648f2fe0a9fadc3f684c/c50afd64a9cfbd6ab05558e430f81881/87c348002b6ca2d2_4082748714828149824_KarenDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 13173609,
+      "sha256": "0794426cc5673abfb32be0b20a042940467df82c62386c4bcbca0c0c98da76e9"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/6093c407b02fb20c1d3023a9ba7385e1/0a4891f873741cec61c23142a901639c/57fcaa7eb4fa8508_-449685923650263959_HOgasawaraDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 15775519,
+      "sha256": "eb9b4b85f33dd1b7ebb803f83f83ba2758d60954f4d5ae25b5deb0afc1b07592"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/68222e550171d2d143b55c338cd6eabe/f2899951674c3999e8721388cdb80570/29e358c8bd4d1274_7558267371046390804_YIzumiDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 14540090,
+      "sha256": "2be7710d7b9f4b3b30a25025d40ca3f225d91ad930c73e46f128e6fb98769129"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/877e85e56379919a866b361246054631/10338918fe5705a94fbbca1e13758564/ef4ef79a7a45cb20_316526250296430181_RKayamoriDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 15777325,
+      "sha256": "9e1e73ec3a18161a13a9f111f63d9ecba3e688dbecbbc335373b053a7bff6a7b"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/a42f2724e1191865728f3db32b0992d0/d7b298dc2d25233ca6621a3f83201d57/08103a6d94d258ce_585284091402635280_MAikawaDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 15945334,
+      "sha256": "01c7a80fafcb2b0a216b17732eac2f075854e950232be34e61e7c7860b0d6829"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/images/cache/e7e82efc6d14bf9d19d61218dd506a9e/3f66d90367edae8e49e2c52c7f0b677e/a632acaa66533200_6372718825090644096_STezukaDefaultAdv.png",
+      "category": "original_model_files",
+      "size_bytes": 13973849,
+      "sha256": "41e030c252889b5a73aabbda01bf1516118cd15486dc5bfd780fddfef98359c5"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/0df81577f2676c29410f01069d67065c/83af44aaa6035cfa7a5f7f329c0001bc/raw/CAB-444e2aa3924e18245223a06027a3b069",
+      "category": "original_model_files",
+      "size_bytes": 1193252,
+      "sha256": "6a8da4a2890d35156235dc2b7b862f2d0ab88584d81438ba3fedb3a570026d75"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/0df81577f2676c29410f01069d67065c/83af44aaa6035cfa7a5f7f329c0001bc/raw/CAB-444e2aa3924e18245223a06027a3b069.resS",
+      "category": "original_model_files",
+      "size_bytes": 16949552,
+      "sha256": "ba758c87810f7ca996c250769bb8ef3c632d40154ffb548ae5013cdbe7ec09a6"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/38acb9ef01a67c488e97005815964b60/1d7eb6fdf6e340bdc775e8df9c32895e/raw/CAB-3f6cb45661b35d70ef176838f630fc7c",
+      "category": "original_model_files",
+      "size_bytes": 906880,
+      "sha256": "d0c9244890abde5d39d3027c7fa93ac9f509c7a196f71c30fae5152152c9d6c7"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/38acb9ef01a67c488e97005815964b60/1d7eb6fdf6e340bdc775e8df9c32895e/raw/CAB-3f6cb45661b35d70ef176838f630fc7c.resS",
+      "category": "original_model_files",
+      "size_bytes": 16859440,
+      "sha256": "163bc29892cb606aefadaab71369d040c719d082c33093de7cbd15a0030beaab"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/3fb52f653c349f2a7db916031560b3b9/481dc3f0dc1e500a777b7e6f525771a0/raw/CAB-1b4f1a8104151b15d2b8ccca04214eaa",
+      "category": "original_model_files",
+      "size_bytes": 1332908,
+      "sha256": "be3c16fe2c30b8f47f8c83d3d4e6107ccea3fdda018c4776cc1c6b4e905475aa"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/3fb52f653c349f2a7db916031560b3b9/481dc3f0dc1e500a777b7e6f525771a0/raw/CAB-1b4f1a8104151b15d2b8ccca04214eaa.resS",
+      "category": "original_model_files",
+      "size_bytes": 16909488,
+      "sha256": "936b301ad9430b4d2b2274c79df967a2fc7ae8d5545da4f886ef0149e7b9dc58"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/5f83df23fa60648f2fe0a9fadc3f684c/c50afd64a9cfbd6ab05558e430f81881/raw/CAB-54f06438202716641827d307aab34b65",
+      "category": "original_model_files",
+      "size_bytes": 606448,
+      "sha256": "aa012e4d4fef262010da0c835cca318d98528003e06b1c2b3adf07a478145def"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/5f83df23fa60648f2fe0a9fadc3f684c/c50afd64a9cfbd6ab05558e430f81881/raw/CAB-54f06438202716641827d307aab34b65.resS",
+      "category": "original_model_files",
+      "size_bytes": 16837152,
+      "sha256": "54fa3804075849c2f92ea5141b1fb73a1809064ba1e9e51e88f4fe4c93e0a0a4"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/6093c407b02fb20c1d3023a9ba7385e1/0a4891f873741cec61c23142a901639c/raw/CAB-e02d2c4e498cbbfd2aebd4ed255a3e9e",
+      "category": "original_model_files",
+      "size_bytes": 1085264,
+      "sha256": "190b932855eae603f6afe64c3dd28994db1c2ccee2a9f7daa4ed4499c45458f3"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/6093c407b02fb20c1d3023a9ba7385e1/0a4891f873741cec61c23142a901639c/raw/CAB-e02d2c4e498cbbfd2aebd4ed255a3e9e.resS",
+      "category": "original_model_files",
+      "size_bytes": 16939504,
+      "sha256": "29055afba5b077b3868e817423badc7ac5462fb515d9c32198bfa7838cb97142"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/68222e550171d2d143b55c338cd6eabe/f2899951674c3999e8721388cdb80570/raw/CAB-f3b8aea4c235ca14b9eb3b0d8eb3831f",
+      "category": "original_model_files",
+      "size_bytes": 1799584,
+      "sha256": "2b8a76abdf4d1f26d90538e84c0f74de44ec0e963652b449cf8bccc51eba69e0"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/68222e550171d2d143b55c338cd6eabe/f2899951674c3999e8721388cdb80570/raw/CAB-f3b8aea4c235ca14b9eb3b0d8eb3831f.resS",
+      "category": "original_model_files",
+      "size_bytes": 16989328,
+      "sha256": "90704b4894e3efff10267f501b37d0e524fe4071289b076a945154ed2e100f15"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/877e85e56379919a866b361246054631/10338918fe5705a94fbbca1e13758564/raw/CAB-b5c9b3ec8223b25f495aa3b40fa1a8b9",
+      "category": "original_model_files",
+      "size_bytes": 1854028,
+      "sha256": "76547b174df8e163c6f0fec856ad07c71e3be26c8123503192cdea6880118612"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/877e85e56379919a866b361246054631/10338918fe5705a94fbbca1e13758564/raw/CAB-b5c9b3ec8223b25f495aa3b40fa1a8b9.resS",
+      "category": "original_model_files",
+      "size_bytes": 16951024,
+      "sha256": "4cc56a7a0e3e941ee4c0d6821351b87959b6ce7156762cb112f94e8a54f9729b"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/a42f2724e1191865728f3db32b0992d0/d7b298dc2d25233ca6621a3f83201d57/raw/CAB-8ca29f2ee5545d567a21bfc564e50186",
+      "category": "original_model_files",
+      "size_bytes": 1101148,
+      "sha256": "e26a071a0725f50812e261dfef2b47107a6533507a989fe024edb88a78cd118a"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/a42f2724e1191865728f3db32b0992d0/d7b298dc2d25233ca6621a3f83201d57/raw/CAB-8ca29f2ee5545d567a21bfc564e50186.resS",
+      "category": "original_model_files",
+      "size_bytes": 16911152,
+      "sha256": "a50c6ee54acb1ade1e9380b3705b8986f50dad050887e11e240cc76306501b53"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/e7e82efc6d14bf9d19d61218dd506a9e/3f66d90367edae8e49e2c52c7f0b677e/raw/CAB-84bcf50ba6a2f3a9e464d97da0b625ce",
+      "category": "original_model_files",
+      "size_bytes": 476464,
+      "sha256": "118b550cc16afca34a346f75a42c1aa01c88d0204aaf0d23609b11f606c0b854"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/extracted/unity/cache/e7e82efc6d14bf9d19d61218dd506a9e/3f66d90367edae8e49e2c52c7f0b677e/raw/CAB-84bcf50ba6a2f3a9e464d97da0b625ce.resS",
+      "category": "original_model_files",
+      "size_bytes": 16821904,
+      "sha256": "1907683fb3c90bd852b41b228a8c416b24cae998295f0e366c608dd0cc2341de"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/requirements.txt",
+      "category": "generation_sources",
+      "size_bytes": 262,
+      "sha256": "5847b07dbea521a2c0e7543592455f4e3ed3beb2722776c474fdea46e71f626e"
+    },
+    {
+      "path": "original-sources/HeavenBurnsRedEditor/tools/render_adv_character.py",
+      "category": "generation_sources",
+      "size_bytes": 20146,
+      "sha256": "052ec5ddbb3057c76b7addf8b0b3c08e7b680550e4ca827a141ef971884e46f7"
+    },
+    {
+      "path": "original-sources/chars/final/r_blinded.png",
+      "category": "original_renders",
+      "size_bytes": 525567,
+      "sha256": "e8bb6fc5ee4806819afbcc90826eecda4a1530b8a038047e633c544e13d36d3b"
+    },
+    {
+      "path": "original-sources/chars/final/r_cheeky.png",
+      "category": "original_renders",
+      "size_bytes": 615131,
+      "sha256": "55b04fe769fdc42a1593f71352e02615d2d158eebaf0f72cb93f96f2a201f24b"
+    },
+    {
+      "path": "original-sources/chars/final/r_code.png",
+      "category": "original_renders",
+      "size_bytes": 640162,
+      "sha256": "15c3a9747ac21c70b7c62c87ddf25de3c06edd8d159b6eb6d2a63962dac8a45d"
+    },
+    {
+      "path": "original-sources/chars/final/r_dejected.png",
+      "category": "original_renders",
+      "size_bytes": 614046,
+      "sha256": "557837da2c2f3a03dc1c2bc079e292ce5f1c7b49ddf9fb71acce840aa70489bc"
+    },
+    {
+      "path": "original-sources/chars/final/r_excited.png",
+      "category": "original_renders",
+      "size_bytes": 527086,
+      "sha256": "8b89bcf4ecce5ae3a431e1fe67afcf08db3923d6b7ce15fc628310368747a9bc"
+    },
+    {
+      "path": "original-sources/chars/final/r_explain.png",
+      "category": "original_renders",
+      "size_bytes": 627462,
+      "sha256": "f897c513b886adbb3101fee238cb9b721189c022bf52b5b9142590428623ab60"
+    },
+    {
+      "path": "original-sources/chars/final/r_grin.png",
+      "category": "original_renders",
+      "size_bytes": 638810,
+      "sha256": "012b3b73f1c3352700ac0fab772691a0c49ccc041f27a0cdbf0bbc3a1afe6b5f"
+    },
+    {
+      "path": "original-sources/chars/final/r_joyclosed.png",
+      "category": "original_renders",
+      "size_bytes": 612780,
+      "sha256": "54fe9894168b13622226736f7ebae30e5e44c395be8c762bfe508bea5889503f"
+    },
+    {
+      "path": "original-sources/chars/final/r_joyopen.png",
+      "category": "original_renders",
+      "size_bytes": 614160,
+      "sha256": "818ef005f45d72e7192670a71c9a6110deac619268b28a96105f7adecdb1245c"
+    },
+    {
+      "path": "original-sources/chars/final/r_littlejoy.png",
+      "category": "original_renders",
+      "size_bytes": 615069,
+      "sha256": "68f5eadc77ed4412ad076210ef43fb052a322608852a5da3031c1a858e43a365"
+    },
+    {
+      "path": "original-sources/chars/final/r_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 614661,
+      "sha256": "6b4235187d28051222170a130a46c5c6e853a86eb4491632c715848c733a9516"
+    },
+    {
+      "path": "original-sources/chars/final/r_panic.png",
+      "category": "original_renders",
+      "size_bytes": 615128,
+      "sha256": "db14f94c90e61c2a9c0e029c0916846936b042f92b9c33eb9f54290e638fb0eb"
+    },
+    {
+      "path": "original-sources/chars/final/r_serious.png",
+      "category": "original_renders",
+      "size_bytes": 614664,
+      "sha256": "c599a6f6e5bce0d19e261b59070c098e64146680fe17fa1d7fff15384c027665"
+    },
+    {
+      "path": "original-sources/chars/final/r_smug.png",
+      "category": "original_renders",
+      "size_bytes": 615302,
+      "sha256": "5828395a3080c158040fb57096b9a8939e921b9faaebf03a54085ff921d15eee"
+    },
+    {
+      "path": "original-sources/chars/final/r_soulmate.png",
+      "category": "original_renders",
+      "size_bytes": 625597,
+      "sha256": "97383c807ef4bef21248f08a68dfb37f935ab7bf1966c150e143b6f40871b78f"
+    },
+    {
+      "path": "original-sources/chars/final/r_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 614854,
+      "sha256": "a36d9b9f52e1d0a599fd5b955bcaa468023d06846aae87013e7dc04359905407"
+    },
+    {
+      "path": "original-sources/chars/final/r_tehe.png",
+      "category": "original_renders",
+      "size_bytes": 527911,
+      "sha256": "d0dd6faf80ee5527eb8e52b4f2ad08aa5a7f0d082dee3fca06920a994b7db404"
+    },
+    {
+      "path": "original-sources/chars/final/t_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 636347,
+      "sha256": "ca81661e6dace913ede3e46088c1d0bb652f0f4eeaeb37850e88938b50a88e45"
+    },
+    {
+      "path": "original-sources/chars/final/t_shout.png",
+      "category": "original_renders",
+      "size_bytes": 638038,
+      "sha256": "934aa47aaf3c6a613bd2864b5d12fc2ea816f2ab645097f24d10a452302aeefd"
+    },
+    {
+      "path": "original-sources/chars/final/y_shout.png",
+      "category": "original_renders",
+      "size_bytes": 641182,
+      "sha256": "b8ea7772d6637ec8f47530d816d76832b934d7f92b3c9f1874fa7203b4e43c73"
+    },
+    {
+      "path": "original-sources/chars/final/y_sigh.png",
+      "category": "original_renders",
+      "size_bytes": 595294,
+      "sha256": "9607300e385c4eebd1b600731af844aca651b22c3cd09b9defe9963aa47d5430"
+    },
+    {
+      "path": "original-sources/chars/karen/c_amazed.png",
+      "category": "original_renders",
+      "size_bytes": 559749,
+      "sha256": "12b44465a764e99c18f8d9cf4e505c76ac0dc80e2d345b6a2b33b6b57c45d5fa"
+    },
+    {
+      "path": "original-sources/chars/karen/c_anger.png",
+      "category": "original_renders",
+      "size_bytes": 605219,
+      "sha256": "00652991be39476630f3df67551a3973700dcf98f4190bd5f671e26a6d4ab02e"
+    },
+    {
+      "path": "original-sources/chars/karen/c_grudging.png",
+      "category": "original_renders",
+      "size_bytes": 557831,
+      "sha256": "da95cd2a85c0a6592e22812273c02468487a86f0a90d1f61b3afcd0b9d931ddf"
+    },
+    {
+      "path": "original-sources/chars/karen/c_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 603826,
+      "sha256": "0ff126dcb8e9dc78bc60095af9ec105d60b0caed5ef5f1c49f1f1a83ce58fc49"
+    },
+    {
+      "path": "original-sources/chars/karen/c_serious.png",
+      "category": "original_renders",
+      "size_bytes": 603754,
+      "sha256": "9fdcb7bbbbd26ca92ed1ebdcae6cc410af505c9e45d2f795a538b97c63ff1969"
+    },
+    {
+      "path": "original-sources/chars/karen/c_superiority.png",
+      "category": "original_renders",
+      "size_bytes": 608221,
+      "sha256": "dc2e2b5e2362e2845982a297b1c0c9929602ff92cdc397c34fb90b8d3aea607f"
+    },
+    {
+      "path": "original-sources/chars/karen/c_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 558511,
+      "sha256": "10a1d5af3a6c80c30885b5b09ed5b382b6526dbbd55cdf6f5c799f3aed3e0b15"
+    },
+    {
+      "path": "original-sources/chars/karen/k_dazed.png",
+      "category": "original_renders",
+      "size_bytes": 592545,
+      "sha256": "cb89b47bf3783649c518be052297a7be932d3e571a32a1ef9e627d631fdd42fc"
+    },
+    {
+      "path": "original-sources/chars/karen/k_joy.png",
+      "category": "original_renders",
+      "size_bytes": 547623,
+      "sha256": "470d13a309f28687701e0d235af68b597b7c7ee75d18137af3cb08a0d9d02add"
+    },
+    {
+      "path": "original-sources/chars/karen/k_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 592681,
+      "sha256": "52c874fc23bf47360efcffad0626bad815eb22761419e0810c95da3328e19b10"
+    },
+    {
+      "path": "original-sources/chars/karen/k_paws.png",
+      "category": "original_renders",
+      "size_bytes": 561806,
+      "sha256": "efff6e8bcc569c40a301033886d7cc56791ae4a927ac1dc6a835f541d21389c1"
+    },
+    {
+      "path": "original-sources/chars/karen/k_shy.png",
+      "category": "original_renders",
+      "size_bytes": 547439,
+      "sha256": "0fb78f0a75c7ed77aa6603b7e30ef112958410eefcd87c5f9a59f800bfa44ab6"
+    },
+    {
+      "path": "original-sources/chars/karen/k_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 547982,
+      "sha256": "72e80b1363bdb86ba74503e692b7877f129590ad1859864605128c98657a14f5"
+    },
+    {
+      "path": "original-sources/chars/karen/k_tired.png",
+      "category": "original_renders",
+      "size_bytes": 590201,
+      "sha256": "863709a3e554ca8df29b842a12788078a8cb1d88d5e09e8e67fdf6dc2aedd888"
+    },
+    {
+      "path": "original-sources/chars/karen/q_littlejoy.png",
+      "category": "original_renders",
+      "size_bytes": 466682,
+      "sha256": "da8008a51abd3d4161271c7ebc26834dfd515170b20752a45859a17421f9a4fe"
+    },
+    {
+      "path": "original-sources/chars/karen/s_serious.png",
+      "category": "original_renders",
+      "size_bytes": 726803,
+      "sha256": "123f0cb4cc99c38b7d566f810441ec860adb89eb7db3e337b11beb61d01c1801"
+    },
+    {
+      "path": "original-sources/chars/karen/y_amazed.png",
+      "category": "original_renders",
+      "size_bytes": 598037,
+      "sha256": "9eb650c66cca4c06b56affff53df30fad559d2d2c329f0dbb78967a41af5eabe"
+    },
+    {
+      "path": "original-sources/chars/karen/y_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 609802,
+      "sha256": "a966c8af277bee3831b950e2eae6f20c6c9ade7116a6bbb8be3abd89b36fc3ec"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_anger.png",
+      "category": "original_renders",
+      "size_bytes": 667939,
+      "sha256": "ab627dd928650b4169e59059b44804286f616c403fc189b654f3d1e7f57408b3"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_battle.png",
+      "category": "original_renders",
+      "size_bytes": 679667,
+      "sha256": "3c661998b62cb9cba8048efbf42bdc4c0f5e976a0a006165a3f9deeaea2bbf11"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_grin.png",
+      "category": "original_renders",
+      "size_bytes": 675357,
+      "sha256": "d1aa4973c5862d76662da9784c0f0e7288fbf05b89d4d8ce3f98df25c97a1a29"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 674997,
+      "sha256": "00b06760c8840c50382533746b04ae59e432c61ddc597564630abcf2cfb5b8dc"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_smug.png",
+      "category": "original_renders",
+      "size_bytes": 671177,
+      "sha256": "068718bac03b8b031a4b9cd26bc442d3dd7652dbf3483e4a39058f32d6831b03"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 675141,
+      "sha256": "ef9742de6d84c35a195ed95043b6ef16a4d3a7e564dffaffe6fd4a55cd98855a"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_trouble.png",
+      "category": "original_renders",
+      "size_bytes": 674355,
+      "sha256": "339447b234276b5707721d8a052e5d1f072069b85a165d12fcbcec5ffa8ac5ea"
+    },
+    {
+      "path": "original-sources/chars/megumi/m_yell.png",
+      "category": "original_renders",
+      "size_bytes": 677309,
+      "sha256": "61b0c93d186370c89081e99b651b7f2f96e027591b2266b3e7727ae4c02741d1"
+    },
+    {
+      "path": "original-sources/chars/megumi/s_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 689212,
+      "sha256": "0d00ce6fa48922f66f3cb181eac72f89b5a061fc7c6849a9ce37fa74a47bd833"
+    },
+    {
+      "path": "original-sources/chars/tama/h_meditate.png",
+      "category": "original_renders",
+      "size_bytes": 552482,
+      "sha256": "f4f4413491a4e9941360e6d47030b57d32c050ddba10fa161c57b105622076db"
+    },
+    {
+      "path": "original-sources/chars/tama/h_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 555778,
+      "sha256": "03afb8b1385552131201a198b11c8b7c73e468ae31b9443fa216898df41fa800"
+    },
+    {
+      "path": "original-sources/chars/tama/h_serious.png",
+      "category": "original_renders",
+      "size_bytes": 556149,
+      "sha256": "f0ef1b3a47a3dc4f436fa0693487f79546c0069295b9744b2e8248b3da23af7f"
+    },
+    {
+      "path": "original-sources/chars/tama/h_tired.png",
+      "category": "original_renders",
+      "size_bytes": 555340,
+      "sha256": "59038ce814896761337090621669e9f5e08b34b9b821f531f0b85cbb3f3b1d63"
+    },
+    {
+      "path": "original-sources/chars/tama/q_amazed.png",
+      "category": "original_renders",
+      "size_bytes": 433178,
+      "sha256": "7d68fe66cf10f2065678339e06f7d687ba1b6ce2422ddb3c9da760c4d59c0aa1"
+    },
+    {
+      "path": "original-sources/chars/tama/q_joy.png",
+      "category": "original_renders",
+      "size_bytes": 466682,
+      "sha256": "da8008a51abd3d4161271c7ebc26834dfd515170b20752a45859a17421f9a4fe"
+    },
+    {
+      "path": "original-sources/chars/tama/q_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 432790,
+      "sha256": "3f530556758e2fbbf646595ed58b889795bae05120a14c7c3793cf3b6e01544c"
+    },
+    {
+      "path": "original-sources/chars/tama/q_salute.png",
+      "category": "original_renders",
+      "size_bytes": 505521,
+      "sha256": "be036fa99c9497fb18c05e4b9f452e7cdaef3ff75cedeab51242203f8c196af3"
+    },
+    {
+      "path": "original-sources/chars/tama/q_salute_joy.png",
+      "category": "original_renders",
+      "size_bytes": 502892,
+      "sha256": "c75200a75ccfdfd8f91752e06188ec216bf148e461fe5b37198beec6caaa3fef"
+    },
+    {
+      "path": "original-sources/chars/tama/q_serious.png",
+      "category": "original_renders",
+      "size_bytes": 466388,
+      "sha256": "12ab7470f5c1fb23d72dedf8b4c2eb9a258245e4405b9cd961b15d66365c8548"
+    },
+    {
+      "path": "original-sources/chars/tama/q_smug.png",
+      "category": "original_renders",
+      "size_bytes": 463416,
+      "sha256": "66f23a187d0704b345b7b22abdd3d07a8be20838bbe91755e89e0ae0a94b057e"
+    },
+    {
+      "path": "original-sources/chars/tama/q_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 466583,
+      "sha256": "4aeb0ee389ddf29eef07039a227dd45a3849f6c78c8c5c5add30ab6c407728fc"
+    },
+    {
+      "path": "original-sources/chars/tama/q_trouble.png",
+      "category": "original_renders",
+      "size_bytes": 467479,
+      "sha256": "02891522fc5fd9712c50ed4778b2b1910c9d5813b46f9b7452cc32f6d852cdce"
+    },
+    {
+      "path": "original-sources/chars/tama/q_yell.png",
+      "category": "original_renders",
+      "size_bytes": 467488,
+      "sha256": "89fc642d3ac6086ec8feaee3c14d7b34e17f568cd770f4c49843f79c96a84000"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/m_anger.png",
+      "category": "original_renders",
+      "size_bytes": 674611,
+      "sha256": "130a259ff2f22e37a9759a35166cdaeb9d1cefbbe4d6f4f3f7e6df6621c22afd"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_bravado.png",
+      "category": "original_renders",
+      "size_bytes": 724097,
+      "sha256": "dd37727cac858a53d37a2824a829258b503c988a2c40f3759c0f59e29eb70b81"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_joy.png",
+      "category": "original_renders",
+      "size_bytes": 648277,
+      "sha256": "d6fa88a3e81ae29a6b277a18781bccc6bbf11df5b3acb0aa553a8cd15ba13930"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_keys.png",
+      "category": "original_renders",
+      "size_bytes": 647669,
+      "sha256": "74bd8d503f81a0f0d524a942655d51f20c5cd11b55bb7750ac34653d14f2e249"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_keys_upset.png",
+      "category": "original_renders",
+      "size_bytes": 647871,
+      "sha256": "10a2639e51b627929b07aa7b12812da2002abfdca9785605629c37cb2ee6c6e3"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_littlejoy.png",
+      "category": "original_renders",
+      "size_bytes": 727607,
+      "sha256": "5046e04cee12df2a778c3b489d0896eb0841bef06e9390c658cd1fc95a489002"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_neutral.png",
+      "category": "original_renders",
+      "size_bytes": 727375,
+      "sha256": "fb35689f5422ebdb5514e59da7d455853e6f9464455da77e72820f8304ee6a4f"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_pained.png",
+      "category": "original_renders",
+      "size_bytes": 649561,
+      "sha256": "159b9b582de165c6f14b33f49ffb0dac7b99d002c6d5c16e7b12eb4df9ca0624"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_sad.png",
+      "category": "original_renders",
+      "size_bytes": 647162,
+      "sha256": "5b0d7241cb158bf19b73b9c24a52ec7a4e5c55d70a26cf56ea724df22419be04"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_sadclosed.png",
+      "category": "original_renders",
+      "size_bytes": 644612,
+      "sha256": "86787c8c5ce54b5dded8d11fad98d4da12bdbc851a52a502c7369117584e28dd"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_serious.png",
+      "category": "original_renders",
+      "size_bytes": 726803,
+      "sha256": "123f0cb4cc99c38b7d566f810441ec860adb89eb7db3e337b11beb61d01c1801"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_shout.png",
+      "category": "original_renders",
+      "size_bytes": 727801,
+      "sha256": "a3dd404073cc4447130302861641e48e1931910f8cf0e8b09359723c988d7597"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_shy.png",
+      "category": "original_renders",
+      "size_bytes": 647229,
+      "sha256": "9e32b62dff6ddf994b89f26c72d9e5dcb29c0985fe75add5e20a18f4f0fae6df"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_superiority.png",
+      "category": "original_renders",
+      "size_bytes": 685058,
+      "sha256": "c5cb26c3a1ea4e5bdf21f5c65ff866b6ee9283fbc521a2327bc8b4c90b103d44"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_surprise.png",
+      "category": "original_renders",
+      "size_bytes": 689212,
+      "sha256": "0d00ce6fa48922f66f3cb181eac72f89b5a061fc7c6849a9ce37fa74a47bd833"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_thought.png",
+      "category": "original_renders",
+      "size_bytes": 688316,
+      "sha256": "32bcc45b433a1470ba6fd50e0da949e519877290c3f5cd0e7dbbcfba28947978"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_tight.png",
+      "category": "original_renders",
+      "size_bytes": 726689,
+      "sha256": "d7270ef403b276fcdd5b0da62de27ab75ba3b697893dc9974bb138e690ef50d3"
+    },
+    {
+      "path": "original-sources/chars/tsukasa/s_upset.png",
+      "category": "original_renders",
+      "size_bytes": 649563,
+      "sha256": "25edfd78b018cbc6d109863e47ef6b151610928018b462e5ac4e498cc31da357"
+    },
+    {
+      "path": "reference/memory-garden-upgrade-stories.md",
+      "category": "documentation",
+      "size_bytes": 2457,
+      "sha256": "43f9ee93597ad3a113ad69ac4492432c06d660c640a9bd598aba8666030a61ed"
+    },
+    {
+      "path": "reference/story-directions.md",
+      "category": "documentation",
+      "size_bytes": 2617,
+      "sha256": "4fd8d5edaa769c4f39ec838b66c417b8f43b4086dc41ca7aa212b6c0b3a6cf79"
+    },
+    {
+      "path": "reference/templates/memory-upgrade-story.template.json",
+      "category": "documentation",
+      "size_bytes": 274,
+      "sha256": "ca9f217d46e06bba07e05c6d2951ad6160fbc987700e32192743f39f44cd11bf"
+    },
+    {
+      "path": "reference/upgrade-framework-report.md",
+      "category": "documentation",
+      "size_bytes": 2239,
+      "sha256": "4f6a7a52ca84163d26fc2d710a0b15f7ea35d869aa51ef78b394dbb896e4ba15"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_arena.png",
+      "category": "preview_images",
+      "size_bytes": 8707048,
+      "sha256": "d8c7c3802d649dc072430934680f05ee60e2d4440fadac0f3cc2b93f9bc72572"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_battle.png",
+      "category": "preview_images",
+      "size_bytes": 8877596,
+      "sha256": "bb7363d2a157c076ef4d90cae930d3bd909ffe05cd61ae1006eafa887925e3dc"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_battle_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35765,
+      "sha256": "0aa3d4f23ddb5945a8ba64353ddb37ddd2741a02613f3c657dc44b795684c934"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_cafe.png",
+      "category": "preview_images",
+      "size_bytes": 6961669,
+      "sha256": "1475581dadf183eef7ce743b5c7ad65eda82ae413b755b0fee7764ac375c359b"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_cafe_blur.png",
+      "category": "preview_images",
+      "size_bytes": 38466,
+      "sha256": "e53ffd8a61322aa722939abbe3268e1f904b0015b86f461f40a05246b3e64362"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_dream.png",
+      "category": "preview_images",
+      "size_bytes": 2094483,
+      "sha256": "e6dba82c9580b8ff16e85b97aaff671e03637e11adfa91be2bb147f407a3372b"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_flash.png",
+      "category": "preview_images",
+      "size_bytes": 82,
+      "sha256": "5c0a2a9d8a3f0cd296bf5a0f23f0455100e4fd5198c28b30f5697dc70b67ea93"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_front.png",
+      "category": "preview_images",
+      "size_bytes": 7034803,
+      "sha256": "ab33b40e76feaa21becc410714d5f6b77b35e8958558af1e38f9ab9f575081bf"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_front_blur.png",
+      "category": "preview_images",
+      "size_bytes": 36498,
+      "sha256": "96a8bb9a79514928d6a4bbd54c88b4d698cc84f10ae8d611e7079fd27d32400f"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_gym.png",
+      "category": "preview_images",
+      "size_bytes": 6078617,
+      "sha256": "92764b5dc6d5b2624bba8b245b7241f2b026af20f42d0b738c574bb3c46a82bb"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_gym_blur.png",
+      "category": "preview_images",
+      "size_bytes": 37423,
+      "sha256": "7fb07ca08c3155f08aa287210c0c66edd86c60965bb951317cc78d769a186ba8"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_mall.png",
+      "category": "preview_images",
+      "size_bytes": 8067224,
+      "sha256": "a26fc3a09f7abcfca48399cb77c34c992f4b0cd501442750e2010827950922f4"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_mall_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35655,
+      "sha256": "727cf9a9360d8ee6e601765b956e56a6b87a4c158daf2efbfb6f1b75c7ecc7bc"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/bg_tower.png",
+      "category": "preview_images",
+      "size_bytes": 5733302,
+      "sha256": "94f82a588fa5f0bb389ae7fb44c8281c169660063cf43ef721e8dc846f9772fb"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_amazed.png",
+      "category": "preview_images",
+      "size_bytes": 559749,
+      "sha256": "12b44465a764e99c18f8d9cf4e505c76ac0dc80e2d345b6a2b33b6b57c45d5fa"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_anger.png",
+      "category": "preview_images",
+      "size_bytes": 605219,
+      "sha256": "00652991be39476630f3df67551a3973700dcf98f4190bd5f671e26a6d4ab02e"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_grudging.png",
+      "category": "preview_images",
+      "size_bytes": 557831,
+      "sha256": "da95cd2a85c0a6592e22812273c02468487a86f0a90d1f61b3afcd0b9d931ddf"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 603826,
+      "sha256": "0ff126dcb8e9dc78bc60095af9ec105d60b0caed5ef5f1c49f1f1a83ce58fc49"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_serious.png",
+      "category": "preview_images",
+      "size_bytes": 603754,
+      "sha256": "9fdcb7bbbbd26ca92ed1ebdcae6cc410af505c9e45d2f795a538b97c63ff1969"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_superiority.png",
+      "category": "preview_images",
+      "size_bytes": 608221,
+      "sha256": "dc2e2b5e2362e2845982a297b1c0c9929602ff92cdc397c34fb90b8d3aea607f"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_c_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 558511,
+      "sha256": "10a1d5af3a6c80c30885b5b09ed5b382b6526dbbd55cdf6f5c799f3aed3e0b15"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_dazed.png",
+      "category": "preview_images",
+      "size_bytes": 592545,
+      "sha256": "cb89b47bf3783649c518be052297a7be932d3e571a32a1ef9e627d631fdd42fc"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_joy.png",
+      "category": "preview_images",
+      "size_bytes": 547623,
+      "sha256": "470d13a309f28687701e0d235af68b597b7c7ee75d18137af3cb08a0d9d02add"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 592681,
+      "sha256": "52c874fc23bf47360efcffad0626bad815eb22761419e0810c95da3328e19b10"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_paws.png",
+      "category": "preview_images",
+      "size_bytes": 561806,
+      "sha256": "efff6e8bcc569c40a301033886d7cc56791ae4a927ac1dc6a835f541d21389c1"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_shy.png",
+      "category": "preview_images",
+      "size_bytes": 547439,
+      "sha256": "0fb78f0a75c7ed77aa6603b7e30ef112958410eefcd87c5f9a59f800bfa44ab6"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 547982,
+      "sha256": "72e80b1363bdb86ba74503e692b7877f129590ad1859864605128c98657a14f5"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_k_tired.png",
+      "category": "preview_images",
+      "size_bytes": 590201,
+      "sha256": "863709a3e554ca8df29b842a12788078a8cb1d88d5e09e8e67fdf6dc2aedd888"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_q_littlejoy.png",
+      "category": "preview_images",
+      "size_bytes": 466682,
+      "sha256": "da8008a51abd3d4161271c7ebc26834dfd515170b20752a45859a17421f9a4fe"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_s_serious.png",
+      "category": "preview_images",
+      "size_bytes": 726803,
+      "sha256": "123f0cb4cc99c38b7d566f810441ec860adb89eb7db3e337b11beb61d01c1801"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_y_amazed.png",
+      "category": "preview_images",
+      "size_bytes": 598037,
+      "sha256": "9eb650c66cca4c06b56affff53df30fad559d2d2c329f0dbb78967a41af5eabe"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/ch_y_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 609802,
+      "sha256": "a966c8af277bee3831b950e2eae6f20c6c9ade7116a6bbb8be3abd89b36fc3ec"
+    },
+    {
+      "path": "standalone/images/story/recall_karen/saki_choice.png",
+      "category": "preview_images",
+      "size_bytes": 8393177,
+      "sha256": "a7ad3710ebe840a6d1e9902749b675c2d3694cea40748d2562a8a927a580fa6a"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_arena.png",
+      "category": "preview_images",
+      "size_bytes": 8707048,
+      "sha256": "d8c7c3802d649dc072430934680f05ee60e2d4440fadac0f3cc2b93f9bc72572"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_bath.png",
+      "category": "preview_images",
+      "size_bytes": 5405771,
+      "sha256": "03879cbc22be1317174b6c34a9fe1b0fa34fc7c2e5686bc43e5b0c297d5efbe0"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_bath_blur.png",
+      "category": "preview_images",
+      "size_bytes": 30771,
+      "sha256": "e2d359d774329dc5a3beebffdcb4d3374880dbc208be746a195cdda0017d4aed"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_battle.png",
+      "category": "preview_images",
+      "size_bytes": 8877596,
+      "sha256": "bb7363d2a157c076ef4d90cae930d3bd909ffe05cd61ae1006eafa887925e3dc"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_battle_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35765,
+      "sha256": "0aa3d4f23ddb5945a8ba64353ddb37ddd2741a02613f3c657dc44b795684c934"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_clock.png",
+      "category": "preview_images",
+      "size_bytes": 8115308,
+      "sha256": "f73fd8096362d5111305e2d51efd3bdee8a1232a269519988ef084ceeba719b5"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_clock_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35890,
+      "sha256": "b61656de9ae1b9cb9914d1af27ed17d9e56b23ac41e9fc3595bade3a1ebbdd3a"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_dream.png",
+      "category": "preview_images",
+      "size_bytes": 2094483,
+      "sha256": "e6dba82c9580b8ff16e85b97aaff671e03637e11adfa91be2bb147f407a3372b"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_flash.png",
+      "category": "preview_images",
+      "size_bytes": 82,
+      "sha256": "5c0a2a9d8a3f0cd296bf5a0f23f0455100e4fd5198c28b30f5697dc70b67ea93"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_lobby.png",
+      "category": "preview_images",
+      "size_bytes": 6380226,
+      "sha256": "99e18476ccefda49548c2c16eece4c5c6bd1295a51b1045db597bf4d32ebcf44"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_lobby_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35323,
+      "sha256": "ab8656464f3cbf07465d9f9b400fd8cbeb84e960d0df42141c0b9067b6ac0f1d"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_mall.png",
+      "category": "preview_images",
+      "size_bytes": 8067224,
+      "sha256": "a26fc3a09f7abcfca48399cb77c34c992f4b0cd501442750e2010827950922f4"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_mall_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35655,
+      "sha256": "727cf9a9360d8ee6e601765b956e56a6b87a4c158daf2efbfb6f1b75c7ecc7bc"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_square.png",
+      "category": "preview_images",
+      "size_bytes": 8523774,
+      "sha256": "6ba122ae02feb12d4626b5fa8eedf8bcf75d3c9d29aa258e0b65ec30aafe047e"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_square_blur.png",
+      "category": "preview_images",
+      "size_bytes": 37155,
+      "sha256": "b04f3c2031329c67643b81703e18999ce9a8e5ea3c639d689d7e161227ba5b1f"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/bg_tower.png",
+      "category": "preview_images",
+      "size_bytes": 5733302,
+      "sha256": "94f82a588fa5f0bb389ae7fb44c8281c169660063cf43ef721e8dc846f9772fb"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_anger.png",
+      "category": "preview_images",
+      "size_bytes": 667939,
+      "sha256": "ab627dd928650b4169e59059b44804286f616c403fc189b654f3d1e7f57408b3"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_battle.png",
+      "category": "preview_images",
+      "size_bytes": 679667,
+      "sha256": "3c661998b62cb9cba8048efbf42bdc4c0f5e976a0a006165a3f9deeaea2bbf11"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_grin.png",
+      "category": "preview_images",
+      "size_bytes": 675357,
+      "sha256": "d1aa4973c5862d76662da9784c0f0e7288fbf05b89d4d8ce3f98df25c97a1a29"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 674997,
+      "sha256": "00b06760c8840c50382533746b04ae59e432c61ddc597564630abcf2cfb5b8dc"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_smug.png",
+      "category": "preview_images",
+      "size_bytes": 671177,
+      "sha256": "068718bac03b8b031a4b9cd26bc442d3dd7652dbf3483e4a39058f32d6831b03"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 675141,
+      "sha256": "ef9742de6d84c35a195ed95043b6ef16a4d3a7e564dffaffe6fd4a55cd98855a"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_trouble.png",
+      "category": "preview_images",
+      "size_bytes": 674355,
+      "sha256": "339447b234276b5707721d8a052e5d1f072069b85a165d12fcbcec5ffa8ac5ea"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_m_yell.png",
+      "category": "preview_images",
+      "size_bytes": 677309,
+      "sha256": "61b0c93d186370c89081e99b651b7f2f96e027591b2266b3e7727ae4c02741d1"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/ch_s_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 689212,
+      "sha256": "0d00ce6fa48922f66f3cb181eac72f89b5a061fc7c6849a9ce37fa74a47bd833"
+    },
+    {
+      "path": "standalone/images/story/recall_megumi/saki_choice.png",
+      "category": "preview_images",
+      "size_bytes": 8393177,
+      "sha256": "a7ad3710ebe840a6d1e9902749b675c2d3694cea40748d2562a8a927a580fa6a"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_arena.png",
+      "category": "preview_images",
+      "size_bytes": 8707048,
+      "sha256": "d8c7c3802d649dc072430934680f05ee60e2d4440fadac0f3cc2b93f9bc72572"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_arena_blur.png",
+      "category": "preview_images",
+      "size_bytes": 33251,
+      "sha256": "da7e46c46773662e8ada7d9d37ca3f91311873c6f7d3bdca7602555ed711de78"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_battle.png",
+      "category": "preview_images",
+      "size_bytes": 8877596,
+      "sha256": "bb7363d2a157c076ef4d90cae930d3bd909ffe05cd61ae1006eafa887925e3dc"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_battle_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35765,
+      "sha256": "0aa3d4f23ddb5945a8ba64353ddb37ddd2741a02613f3c657dc44b795684c934"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_cafe.png",
+      "category": "preview_images",
+      "size_bytes": 6929843,
+      "sha256": "355c1034c70f6d7a7081d753922c7dc949320554de32337a76019df658d5c5db"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_cafe_blur.png",
+      "category": "preview_images",
+      "size_bytes": 38926,
+      "sha256": "f47b176c027dc03bc47f255363276d9647fdb3e7fd095229c4ac3644333ffdf8"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_dream.png",
+      "category": "preview_images",
+      "size_bytes": 2094483,
+      "sha256": "e6dba82c9580b8ff16e85b97aaff671e03637e11adfa91be2bb147f407a3372b"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_flash.png",
+      "category": "preview_images",
+      "size_bytes": 82,
+      "sha256": "5c0a2a9d8a3f0cd296bf5a0f23f0455100e4fd5198c28b30f5697dc70b67ea93"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_fount.png",
+      "category": "preview_images",
+      "size_bytes": 7730118,
+      "sha256": "7ed8b4414c2ab85d4e294c612876a11e2b448ddb034ebba39d92212a3091c768"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_fount_blur.png",
+      "category": "preview_images",
+      "size_bytes": 38710,
+      "sha256": "df29bd06a436cfa3dc5727ea482e68665ae79124b7e439ea101584e140e07a85"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_hall.png",
+      "category": "preview_images",
+      "size_bytes": 7700228,
+      "sha256": "5e465446bce3d1f7b798cc3e8f7e7ff056f2eb82f88f5591b26bb99ae3a668d1"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_hall_blur.png",
+      "category": "preview_images",
+      "size_bytes": 39187,
+      "sha256": "1cc8e4bab42fecc0be9d5124bd024d3bc7209899da85a9a76d933def2bf2feed"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_room.png",
+      "category": "preview_images",
+      "size_bytes": 6526956,
+      "sha256": "26a10b2f2ff40b6a69f58a9b3359cf46c27f440dd84f67890fe5de40d830e5a9"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/bg_tower.png",
+      "category": "preview_images",
+      "size_bytes": 5733302,
+      "sha256": "94f82a588fa5f0bb389ae7fb44c8281c169660063cf43ef721e8dc846f9772fb"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_blinded.png",
+      "category": "preview_images",
+      "size_bytes": 525567,
+      "sha256": "e8bb6fc5ee4806819afbcc90826eecda4a1530b8a038047e633c544e13d36d3b"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_cheeky.png",
+      "category": "preview_images",
+      "size_bytes": 615131,
+      "sha256": "55b04fe769fdc42a1593f71352e02615d2d158eebaf0f72cb93f96f2a201f24b"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_code.png",
+      "category": "preview_images",
+      "size_bytes": 640162,
+      "sha256": "15c3a9747ac21c70b7c62c87ddf25de3c06edd8d159b6eb6d2a63962dac8a45d"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_dejected.png",
+      "category": "preview_images",
+      "size_bytes": 614046,
+      "sha256": "557837da2c2f3a03dc1c2bc079e292ce5f1c7b49ddf9fb71acce840aa70489bc"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_excited.png",
+      "category": "preview_images",
+      "size_bytes": 527086,
+      "sha256": "8b89bcf4ecce5ae3a431e1fe67afcf08db3923d6b7ce15fc628310368747a9bc"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_explain.png",
+      "category": "preview_images",
+      "size_bytes": 627462,
+      "sha256": "f897c513b886adbb3101fee238cb9b721189c022bf52b5b9142590428623ab60"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_grin.png",
+      "category": "preview_images",
+      "size_bytes": 638810,
+      "sha256": "012b3b73f1c3352700ac0fab772691a0c49ccc041f27a0cdbf0bbc3a1afe6b5f"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_joyclosed.png",
+      "category": "preview_images",
+      "size_bytes": 612780,
+      "sha256": "54fe9894168b13622226736f7ebae30e5e44c395be8c762bfe508bea5889503f"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_joyopen.png",
+      "category": "preview_images",
+      "size_bytes": 614160,
+      "sha256": "818ef005f45d72e7192670a71c9a6110deac619268b28a96105f7adecdb1245c"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_littlejoy.png",
+      "category": "preview_images",
+      "size_bytes": 615069,
+      "sha256": "68f5eadc77ed4412ad076210ef43fb052a322608852a5da3031c1a858e43a365"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 614661,
+      "sha256": "6b4235187d28051222170a130a46c5c6e853a86eb4491632c715848c733a9516"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_panic.png",
+      "category": "preview_images",
+      "size_bytes": 615128,
+      "sha256": "db14f94c90e61c2a9c0e029c0916846936b042f92b9c33eb9f54290e638fb0eb"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_serious.png",
+      "category": "preview_images",
+      "size_bytes": 614664,
+      "sha256": "c599a6f6e5bce0d19e261b59070c098e64146680fe17fa1d7fff15384c027665"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_smug.png",
+      "category": "preview_images",
+      "size_bytes": 615302,
+      "sha256": "5828395a3080c158040fb57096b9a8939e921b9faaebf03a54085ff921d15eee"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_soulmate.png",
+      "category": "preview_images",
+      "size_bytes": 625597,
+      "sha256": "97383c807ef4bef21248f08a68dfb37f935ab7bf1966c150e143b6f40871b78f"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 614854,
+      "sha256": "a36d9b9f52e1d0a599fd5b955bcaa468023d06846aae87013e7dc04359905407"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_r_tehe.png",
+      "category": "preview_images",
+      "size_bytes": 527911,
+      "sha256": "d0dd6faf80ee5527eb8e52b4f2ad08aa5a7f0d082dee3fca06920a994b7db404"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_t_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 636347,
+      "sha256": "ca81661e6dace913ede3e46088c1d0bb652f0f4eeaeb37850e88938b50a88e45"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_t_shout.png",
+      "category": "preview_images",
+      "size_bytes": 638038,
+      "sha256": "934aa47aaf3c6a613bd2864b5d12fc2ea816f2ab645097f24d10a452302aeefd"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_y_shout.png",
+      "category": "preview_images",
+      "size_bytes": 641182,
+      "sha256": "b8ea7772d6637ec8f47530d816d76832b934d7f92b3c9f1874fa7203b4e43c73"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/ch_y_sigh.png",
+      "category": "preview_images",
+      "size_bytes": 595294,
+      "sha256": "9607300e385c4eebd1b600731af844aca651b22c3cd09b9defe9963aa47d5430"
+    },
+    {
+      "path": "standalone/images/story/recall_ruka/saki_choice.png",
+      "category": "preview_images",
+      "size_bytes": 8393177,
+      "sha256": "a7ad3710ebe840a6d1e9902749b675c2d3694cea40748d2562a8a927a580fa6a"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_arena.png",
+      "category": "preview_images",
+      "size_bytes": 8707048,
+      "sha256": "d8c7c3802d649dc072430934680f05ee60e2d4440fadac0f3cc2b93f9bc72572"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_arena_blur.png",
+      "category": "preview_images",
+      "size_bytes": 33251,
+      "sha256": "da7e46c46773662e8ada7d9d37ca3f91311873c6f7d3bdca7602555ed711de78"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_bath.png",
+      "category": "preview_images",
+      "size_bytes": 5405771,
+      "sha256": "03879cbc22be1317174b6c34a9fe1b0fa34fc7c2e5686bc43e5b0c297d5efbe0"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_bath_blur.png",
+      "category": "preview_images",
+      "size_bytes": 30771,
+      "sha256": "e2d359d774329dc5a3beebffdcb4d3374880dbc208be746a195cdda0017d4aed"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_dream.png",
+      "category": "preview_images",
+      "size_bytes": 2094483,
+      "sha256": "e6dba82c9580b8ff16e85b97aaff671e03637e11adfa91be2bb147f407a3372b"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_flash.png",
+      "category": "preview_images",
+      "size_bytes": 82,
+      "sha256": "5c0a2a9d8a3f0cd296bf5a0f23f0455100e4fd5198c28b30f5697dc70b67ea93"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_forest.png",
+      "category": "preview_images",
+      "size_bytes": 8411141,
+      "sha256": "dfda140fc9a13bdb15cd00d8aaa70a704e3e6d303ed7a460bf516acb3ecbe668"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_forest_blur.png",
+      "category": "preview_images",
+      "size_bytes": 33047,
+      "sha256": "ff026ae7b1a716696baf7e5f5dda4c3563bf8a40bb9dfb493aa726e4006f30d5"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_haunted.png",
+      "category": "preview_images",
+      "size_bytes": 6222291,
+      "sha256": "78a1135e85b4d8c38247f7010be0c92b9b14e06eee7dcb340a12ae5b7e32bb07"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_haunted_blur.png",
+      "category": "preview_images",
+      "size_bytes": 26718,
+      "sha256": "82bdf2d6a4ebb1eb8e8f05a847bf72d0a34b1d32699ac21904046bef431de54f"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_lobby.png",
+      "category": "preview_images",
+      "size_bytes": 6380226,
+      "sha256": "99e18476ccefda49548c2c16eece4c5c6bd1295a51b1045db597bf4d32ebcf44"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_lobby_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35323,
+      "sha256": "ab8656464f3cbf07465d9f9b400fd8cbeb84e960d0df42141c0b9067b6ac0f1d"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_narvy.png",
+      "category": "preview_images",
+      "size_bytes": 8270406,
+      "sha256": "c96da969cdec9aca63d56119d1d48dd61f07e536e8ecffe12f904bf485ea3a52"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_narvy_blur.png",
+      "category": "preview_images",
+      "size_bytes": 34488,
+      "sha256": "0e7852eda2e600c2faa47b21114644669d5d1a68dc8c9dc7465fd6d7d7d07cce"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_square_eve.png",
+      "category": "preview_images",
+      "size_bytes": 8033165,
+      "sha256": "81975d316344f997a2fafff7e9310c69a6d10b051eea5bf1fdab3ad707022b0c"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_square_eve_blur.png",
+      "category": "preview_images",
+      "size_bytes": 17754,
+      "sha256": "c07e15a32b438019d785d31e971d6e34d29d463381ae085a19de0f5648fa85e1"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/bg_tower.png",
+      "category": "preview_images",
+      "size_bytes": 5733302,
+      "sha256": "94f82a588fa5f0bb389ae7fb44c8281c169660063cf43ef721e8dc846f9772fb"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_h_meditate.png",
+      "category": "preview_images",
+      "size_bytes": 552482,
+      "sha256": "f4f4413491a4e9941360e6d47030b57d32c050ddba10fa161c57b105622076db"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_h_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 555778,
+      "sha256": "03afb8b1385552131201a198b11c8b7c73e468ae31b9443fa216898df41fa800"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_h_serious.png",
+      "category": "preview_images",
+      "size_bytes": 556149,
+      "sha256": "f0ef1b3a47a3dc4f436fa0693487f79546c0069295b9744b2e8248b3da23af7f"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_h_tired.png",
+      "category": "preview_images",
+      "size_bytes": 555340,
+      "sha256": "59038ce814896761337090621669e9f5e08b34b9b821f531f0b85cbb3f3b1d63"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_m_grin.png",
+      "category": "preview_images",
+      "size_bytes": 675357,
+      "sha256": "d1aa4973c5862d76662da9784c0f0e7288fbf05b89d4d8ce3f98df25c97a1a29"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_amazed.png",
+      "category": "preview_images",
+      "size_bytes": 433178,
+      "sha256": "7d68fe66cf10f2065678339e06f7d687ba1b6ce2422ddb3c9da760c4d59c0aa1"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_joy.png",
+      "category": "preview_images",
+      "size_bytes": 466682,
+      "sha256": "da8008a51abd3d4161271c7ebc26834dfd515170b20752a45859a17421f9a4fe"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 432790,
+      "sha256": "3f530556758e2fbbf646595ed58b889795bae05120a14c7c3793cf3b6e01544c"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_salute.png",
+      "category": "preview_images",
+      "size_bytes": 505521,
+      "sha256": "be036fa99c9497fb18c05e4b9f452e7cdaef3ff75cedeab51242203f8c196af3"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_salute_joy.png",
+      "category": "preview_images",
+      "size_bytes": 502892,
+      "sha256": "c75200a75ccfdfd8f91752e06188ec216bf148e461fe5b37198beec6caaa3fef"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_serious.png",
+      "category": "preview_images",
+      "size_bytes": 466388,
+      "sha256": "12ab7470f5c1fb23d72dedf8b4c2eb9a258245e4405b9cd961b15d66365c8548"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_smug.png",
+      "category": "preview_images",
+      "size_bytes": 463416,
+      "sha256": "66f23a187d0704b345b7b22abdd3d07a8be20838bbe91755e89e0ae0a94b057e"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 466583,
+      "sha256": "4aeb0ee389ddf29eef07039a227dd45a3849f6c78c8c5c5add30ab6c407728fc"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_trouble.png",
+      "category": "preview_images",
+      "size_bytes": 467479,
+      "sha256": "02891522fc5fd9712c50ed4778b2b1910c9d5813b46f9b7452cc32f6d852cdce"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_q_yell.png",
+      "category": "preview_images",
+      "size_bytes": 467488,
+      "sha256": "89fc642d3ac6086ec8feaee3c14d7b34e17f568cd770f4c49843f79c96a84000"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_r_cheeky.png",
+      "category": "preview_images",
+      "size_bytes": 615131,
+      "sha256": "55b04fe769fdc42a1593f71352e02615d2d158eebaf0f72cb93f96f2a201f24b"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_r_excited.png",
+      "category": "preview_images",
+      "size_bytes": 527086,
+      "sha256": "8b89bcf4ecce5ae3a431e1fe67afcf08db3923d6b7ce15fc628310368747a9bc"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/ch_r_panic.png",
+      "category": "preview_images",
+      "size_bytes": 615128,
+      "sha256": "db14f94c90e61c2a9c0e029c0916846936b042f92b9c33eb9f54290e638fb0eb"
+    },
+    {
+      "path": "standalone/images/story/recall_tama/saki_choice.png",
+      "category": "preview_images",
+      "size_bytes": 8393177,
+      "sha256": "a7ad3710ebe840a6d1e9902749b675c2d3694cea40748d2562a8a927a580fa6a"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_arena.png",
+      "category": "preview_images",
+      "size_bytes": 8707048,
+      "sha256": "d8c7c3802d649dc072430934680f05ee60e2d4440fadac0f3cc2b93f9bc72572"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_bath.png",
+      "category": "preview_images",
+      "size_bytes": 5405771,
+      "sha256": "03879cbc22be1317174b6c34a9fe1b0fa34fc7c2e5686bc43e5b0c297d5efbe0"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_bath_blur.png",
+      "category": "preview_images",
+      "size_bytes": 30771,
+      "sha256": "e2d359d774329dc5a3beebffdcb4d3374880dbc208be746a195cdda0017d4aed"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_dream.png",
+      "category": "preview_images",
+      "size_bytes": 2094483,
+      "sha256": "e6dba82c9580b8ff16e85b97aaff671e03637e11adfa91be2bb147f407a3372b"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_flash.png",
+      "category": "preview_images",
+      "size_bytes": 82,
+      "sha256": "5c0a2a9d8a3f0cd296bf5a0f23f0455100e4fd5198c28b30f5697dc70b67ea93"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_library.png",
+      "category": "preview_images",
+      "size_bytes": 7831952,
+      "sha256": "79d247b80eaaab270b11ff306631d0ae8f8f994a93c9633763a3fcc892b91221"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_library_blur.png",
+      "category": "preview_images",
+      "size_bytes": 34937,
+      "sha256": "ae18a9c23d806d4f878b0130a5b0ef853e1abedea7e2b8eecd88764c9009800f"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_music.png",
+      "category": "preview_images",
+      "size_bytes": 5983044,
+      "sha256": "16b1d6e17388f6f59a35fb5dbc725d3bcbf0bb6714606e26bd2d3175821a3312"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_music_blur.png",
+      "category": "preview_images",
+      "size_bytes": 34800,
+      "sha256": "76ee0526ff6aa8ff9711741e64aca348e47ce5e7ae95186f3ba7fffb3a3929e0"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_room.png",
+      "category": "preview_images",
+      "size_bytes": 6526956,
+      "sha256": "26a10b2f2ff40b6a69f58a9b3359cf46c27f440dd84f67890fe5de40d830e5a9"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_room_blur.png",
+      "category": "preview_images",
+      "size_bytes": 37308,
+      "sha256": "bbe6b6694d1a719c9f52b7beadc77c7d33d175131e8fb1d2d498b8792fab27a7"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_room_eve.png",
+      "category": "preview_images",
+      "size_bytes": 6369420,
+      "sha256": "c8d5fde6152c1801bf76a6f432c554ee1ce1651cd874d7fb9627c5db4077b976"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_room_eve_blur.png",
+      "category": "preview_images",
+      "size_bytes": 36799,
+      "sha256": "77e3e63e80e086c124ea5313013e4a0e7c103a6c056438cc1f26379228199aba"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_school.png",
+      "category": "preview_images",
+      "size_bytes": 6096734,
+      "sha256": "23285b1a27c0a85aef94fdd81efbb8e9c493c519f9b02e2d1315b8522acd5706"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_school_blur.png",
+      "category": "preview_images",
+      "size_bytes": 37657,
+      "sha256": "7cf410988bd4b6cd1cbe8e60e9bf77ced143705a622f0f93e3593e89e6212014"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_terrace.png",
+      "category": "preview_images",
+      "size_bytes": 7529090,
+      "sha256": "5fb0d7f7620b21116938c9920ecd835ecc772c5c8fcf2219764ad1cc479200a9"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_terrace_blur.png",
+      "category": "preview_images",
+      "size_bytes": 35107,
+      "sha256": "620bb5d4235eec272928c65e43e5d4422c1d98ee13556f931c191625c328c0f8"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/bg_tower.png",
+      "category": "preview_images",
+      "size_bytes": 5733302,
+      "sha256": "94f82a588fa5f0bb389ae7fb44c8281c169660063cf43ef721e8dc846f9772fb"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_m_anger.png",
+      "category": "preview_images",
+      "size_bytes": 674611,
+      "sha256": "130a259ff2f22e37a9759a35166cdaeb9d1cefbbe4d6f4f3f7e6df6621c22afd"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_bravado.png",
+      "category": "preview_images",
+      "size_bytes": 724097,
+      "sha256": "dd37727cac858a53d37a2824a829258b503c988a2c40f3759c0f59e29eb70b81"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_joy.png",
+      "category": "preview_images",
+      "size_bytes": 648277,
+      "sha256": "d6fa88a3e81ae29a6b277a18781bccc6bbf11df5b3acb0aa553a8cd15ba13930"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_keys.png",
+      "category": "preview_images",
+      "size_bytes": 647669,
+      "sha256": "74bd8d503f81a0f0d524a942655d51f20c5cd11b55bb7750ac34653d14f2e249"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_keys_upset.png",
+      "category": "preview_images",
+      "size_bytes": 647871,
+      "sha256": "10a2639e51b627929b07aa7b12812da2002abfdca9785605629c37cb2ee6c6e3"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_littlejoy.png",
+      "category": "preview_images",
+      "size_bytes": 727607,
+      "sha256": "5046e04cee12df2a778c3b489d0896eb0841bef06e9390c658cd1fc95a489002"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_neutral.png",
+      "category": "preview_images",
+      "size_bytes": 727375,
+      "sha256": "fb35689f5422ebdb5514e59da7d455853e6f9464455da77e72820f8304ee6a4f"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_pained.png",
+      "category": "preview_images",
+      "size_bytes": 649561,
+      "sha256": "159b9b582de165c6f14b33f49ffb0dac7b99d002c6d5c16e7b12eb4df9ca0624"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_sad.png",
+      "category": "preview_images",
+      "size_bytes": 647162,
+      "sha256": "5b0d7241cb158bf19b73b9c24a52ec7a4e5c55d70a26cf56ea724df22419be04"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_sadclosed.png",
+      "category": "preview_images",
+      "size_bytes": 644612,
+      "sha256": "86787c8c5ce54b5dded8d11fad98d4da12bdbc851a52a502c7369117584e28dd"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_serious.png",
+      "category": "preview_images",
+      "size_bytes": 726803,
+      "sha256": "123f0cb4cc99c38b7d566f810441ec860adb89eb7db3e337b11beb61d01c1801"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_shout.png",
+      "category": "preview_images",
+      "size_bytes": 727801,
+      "sha256": "a3dd404073cc4447130302861641e48e1931910f8cf0e8b09359723c988d7597"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_shy.png",
+      "category": "preview_images",
+      "size_bytes": 647229,
+      "sha256": "9e32b62dff6ddf994b89f26c72d9e5dcb29c0985fe75add5e20a18f4f0fae6df"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_superiority.png",
+      "category": "preview_images",
+      "size_bytes": 685058,
+      "sha256": "c5cb26c3a1ea4e5bdf21f5c65ff866b6ee9283fbc521a2327bc8b4c90b103d44"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_surprise.png",
+      "category": "preview_images",
+      "size_bytes": 689212,
+      "sha256": "0d00ce6fa48922f66f3cb181eac72f89b5a061fc7c6849a9ce37fa74a47bd833"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_thought.png",
+      "category": "preview_images",
+      "size_bytes": 688316,
+      "sha256": "32bcc45b433a1470ba6fd50e0da949e519877290c3f5cd0e7dbbcfba28947978"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_tight.png",
+      "category": "preview_images",
+      "size_bytes": 726689,
+      "sha256": "d7270ef403b276fcdd5b0da62de27ab75ba3b697893dc9974bb138e690ef50d3"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_s_upset.png",
+      "category": "preview_images",
+      "size_bytes": 649563,
+      "sha256": "25edfd78b018cbc6d109863e47ef6b151610928018b462e5ac4e498cc31da357"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/ch_y_sigh.png",
+      "category": "preview_images",
+      "size_bytes": 595294,
+      "sha256": "9607300e385c4eebd1b600731af844aca651b22c3cd09b9defe9963aa47d5430"
+    },
+    {
+      "path": "standalone/images/story/recall_tsukasa/saki_choice.png",
+      "category": "preview_images",
+      "size_bytes": 8393177,
+      "sha256": "a7ad3710ebe840a6d1e9902749b675c2d3694cea40748d2562a8a927a580fa6a"
+    },
+    {
+      "path": "standalone/story/events/recall_karen_preview.json",
+      "category": "preview_json",
+      "size_bytes": 61056,
+      "sha256": "fe18a0033e8d09983f0aaa05ec39c7f4389be1c6361ecbdcb9a6ff974ffe3e20"
+    },
+    {
+      "path": "standalone/story/events/recall_megumi_preview.json",
+      "category": "preview_json",
+      "size_bytes": 48716,
+      "sha256": "29fcbe5212b07ed3c9811063e5c895ae747e1a381f3987b9e212263cf0c72d8b"
+    },
+    {
+      "path": "standalone/story/events/recall_ruka_preview.json",
+      "category": "preview_json",
+      "size_bytes": 49289,
+      "sha256": "3b6cb7d1da773b87bfcf3b25012fa4f5ca30e3f75301587e6b01a3489ba2934e"
+    },
+    {
+      "path": "standalone/story/events/recall_tama_preview.json",
+      "category": "preview_json",
+      "size_bytes": 70954,
+      "sha256": "d2650e16e61af2dae900877aaef587e8e5b6e35f32d126b1996884a12b128162"
+    },
+    {
+      "path": "standalone/story/events/recall_tsukasa_preview.json",
+      "category": "preview_json",
+      "size_bytes": 62162,
+      "sha256": "4f072bc11c616ffdf2566ee8e39eef5cf579498fad209baa7d012e67e8f665f4"
+    },
+    {
+      "path": "story-source/31a/karen-outline.md",
+      "category": "story_outlines",
+      "size_bytes": 6837,
+      "sha256": "847d6ae12fda2881311fca0183a30ce7370356e534527099070f76a104dcf3e5"
+    },
+    {
+      "path": "story-source/31a/karen-recall-draft.md",
+      "category": "story_drafts",
+      "size_bytes": 12044,
+      "sha256": "e346a5ef7aa1f136095e9080b7ee2f53764c17a661c48122f28ce2fa040495ba"
+    },
+    {
+      "path": "story-source/31a/megumi-recall-draft.md",
+      "category": "story_drafts",
+      "size_bytes": 11880,
+      "sha256": "1606dc76c60461c6af58a56a5d3cd775d7cb8632488885a06e5e626d2e91ce60"
+    },
+    {
+      "path": "story-source/31a/ruka-outline.md",
+      "category": "story_outlines",
+      "size_bytes": 3815,
+      "sha256": "2b451654eb9d02c1483c612549be26ae19f22227366f76edf09c4703d8229b3d"
+    },
+    {
+      "path": "story-source/31a/ruka-preview-notes.md",
+      "category": "documentation",
+      "size_bytes": 7721,
+      "sha256": "de812ca6eaed68110b076ec184b59020a034ec23ea7e08cb18acaea79e41e621"
+    },
+    {
+      "path": "story-source/31a/ruka-recall-draft.md",
+      "category": "story_drafts",
+      "size_bytes": 7455,
+      "sha256": "e0059172e22545c81f1aa61536f0e0ca6962ca3530f7c1037c87a80336d258ab"
+    },
+    {
+      "path": "story-source/31a/tama-recall-draft.md",
+      "category": "story_drafts",
+      "size_bytes": 18313,
+      "sha256": "1eae342cc5735e9cb6ac30a14d943d34f0cdaee5c6b483618c4b88e8b1c8e151"
+    },
+    {
+      "path": "story-source/31a/tsukasa-outline.md",
+      "category": "story_outlines",
+      "size_bytes": 5424,
+      "sha256": "805d333f5f3d07f50a99f55420416ea9c361f3429140fcb040bec44650f1dad0"
+    },
+    {
+      "path": "story-source/31a/tsukasa-recall-draft.md",
+      "category": "story_drafts",
+      "size_bytes": 12509,
+      "sha256": "80dbb7ce8d3be6eb6779da080017c54d1c647e6bb0b2bd0417bfb22a2ecbbb7d"
+    },
+    {
+      "path": "story-source/README.md",
+      "category": "documentation",
+      "size_bytes": 7197,
+      "sha256": "b9a28fdc434a57ebe020305e47135483e584e6723f438d31e2f90a8caa6e771b"
+    },
+    {
+      "path": "story-source/markdown-export/export_karen.py",
+      "category": "generation_sources",
+      "size_bytes": 4700,
+      "sha256": "7f60ac8d2e32bfc4b1f1aa300d253a86aaa94b7752826376afab58473f39c9c2"
+    },
+    {
+      "path": "story-source/markdown-export/export_megumi.py",
+      "category": "generation_sources",
+      "size_bytes": 5023,
+      "sha256": "8fca2e49146920d169ed337302bca8ed5557e0d334b1f85cafd1c8a303a33545"
+    },
+    {
+      "path": "story-source/markdown-export/export_tama.py",
+      "category": "generation_sources",
+      "size_bytes": 8274,
+      "sha256": "428f356bd29f6b8988df33912b80381a3e7d360128514244de4495d3940df6c5"
+    },
+    {
+      "path": "story-source/markdown-export/export_tsukasa.py",
+      "category": "generation_sources",
+      "size_bytes": 3443,
+      "sha256": "ea1bdc42637793283ceaa8214ff93c04b5fd23069cc120630b5f08f2d61856fb"
+    },
+    {
+      "path": "story-source/original-direction-reference.md",
+      "category": "documentation",
+      "size_bytes": 12363,
+      "sha256": "59ca83637be3b7324952ed348153fd5c50d5f9ff05a859a6f53e0c7989a013d7"
+    },
+    {
+      "path": "story-source/tools/adv_args.py",
+      "category": "generation_sources",
+      "size_bytes": 2373,
+      "sha256": "d4612db9288fea834cdfedb137e3ebe9cc75c7e373cc97b9dfe642bf6383f4c4"
+    },
+    {
+      "path": "story-source/tools/adv_full.py",
+      "category": "generation_sources",
+      "size_bytes": 5410,
+      "sha256": "cf1890c4567856035a45c6fecef2741cf0ca2a44f61998a108ba179f39cd530b"
+    },
+    {
+      "path": "story-source/tools/adv_inventory.py",
+      "category": "generation_sources",
+      "size_bytes": 1983,
+      "sha256": "c786e4dd68c430a58faee93d412111443ed8911954fe7bf555f68bffbf1d1a33"
+    },
+    {
+      "path": "story-source/tools/adv_sheet.py",
+      "category": "generation_sources",
+      "size_bytes": 2634,
+      "sha256": "5fc24c9e142efe1ac67557a6b6fdef9f97f35e31367ce6bd847af1e68c55b3bd"
+    },
+    {
+      "path": "story-source/tools/bg_find.py",
+      "category": "generation_sources",
+      "size_bytes": 2186,
+      "sha256": "b3f0297c13fd36b1b60c493ff6db83e63bd215a602addf4457dda9a576005180"
+    },
+    {
+      "path": "story-source/tools/build_karen_preview.py",
+      "category": "generation_sources",
+      "size_bytes": 22600,
+      "sha256": "4a3f94005dc2db49d2b79cc441d2b899c8e9a78d30da310be1e53ac60be9860f"
+    },
+    {
+      "path": "story-source/tools/build_megumi_preview.py",
+      "category": "generation_sources",
+      "size_bytes": 19922,
+      "sha256": "c2ffd29403b64b06cc40c0d88e77536157b416e5635987a6b878682c66060974"
+    },
+    {
+      "path": "story-source/tools/build_ruka_preview.py",
+      "category": "generation_sources",
+      "size_bytes": 24457,
+      "sha256": "417397bda1e3571ee22d0b1a7a7058ed91e95279f5d1af0bc61507f1d19e73c6"
+    },
+    {
+      "path": "story-source/tools/build_tama_preview.py",
+      "category": "generation_sources",
+      "size_bytes": 27000,
+      "sha256": "b9f39e2ab440d2ccf0cb144617745140bdbfe94dc874ce1355c6c85f783788d0"
+    },
+    {
+      "path": "story-source/tools/build_tsukasa_preview.py",
+      "category": "generation_sources",
+      "size_bytes": 23043,
+      "sha256": "e4e1eaffb7125d6e728f5adf3136b5ea1fb9a69cafe43fe69e0ffc052ec90fda"
+    },
+    {
+      "path": "story-source/tools/decode_lua_assets.py",
+      "category": "generation_sources",
+      "size_bytes": 1722,
+      "sha256": "b1f42e9876e5055b91d69df6569b840a55f7533a13303fb78dab8f85de7ec636"
+    },
+    {
+      "path": "story-source/tools/effect_usage.py",
+      "category": "generation_sources",
+      "size_bytes": 1828,
+      "sha256": "efad0f1a2959cafcac104b9a400a38d1beee9c793253db5cc0c3cdc5f52d84b6"
+    },
+    {
+      "path": "story-source/tools/inspect_prefab.py",
+      "category": "generation_sources",
+      "size_bytes": 4983,
+      "sha256": "d972a2377c92b36b6bc72bfdaa38d92c1b35a3437a2b1c9c2866b37dce9f5f14"
+    },
+    {
+      "path": "story-source/tools/list_adv_faces.py",
+      "category": "generation_sources",
+      "size_bytes": 1380,
+      "sha256": "9af1a29b934a422f3e1b1869574d9df97ec58087242748fbdc4145b8bcd9803c"
+    },
+    {
+      "path": "story-source/tools/list_adv_meshes.py",
+      "category": "generation_sources",
+      "size_bytes": 2430,
+      "sha256": "69ac91f60a06eded06cd56c7447c43d1f49c064a1ac60ff7f65b86a041717fa2"
+    },
+    {
+      "path": "story-source/tools/lua_method_params.py",
+      "category": "generation_sources",
+      "size_bytes": 1096,
+      "sha256": "50ea3f091a73a00d61d74b9737a85fef67f730bc474988417b9e888e80ea20b3"
+    },
+    {
+      "path": "story-source/tools/match_pose.py",
+      "category": "generation_sources",
+      "size_bytes": 1683,
+      "sha256": "bae5fd48e2a607702995a0e47b6e37d7b6698fb9ab45b172475c1aa73859d400"
+    },
+    {
+      "path": "story-source/tools/pose_stats.py",
+      "category": "generation_sources",
+      "size_bytes": 2247,
+      "sha256": "2f1f44f4e6608f160c043076088b72f6c91f9762845c30afb9d97112a8df9017"
+    },
+    {
+      "path": "story-source/tools/render_variants.py",
+      "category": "generation_sources",
+      "size_bytes": 1753,
+      "sha256": "996bb24ac5317bc4c383ee027ef84be51fdaa091ab039ed904c3f46d409fe1dd"
+    },
+    {
+      "path": "story-source/tools/ruka_chars.py",
+      "category": "generation_sources",
+      "size_bytes": 4349,
+      "sha256": "6e5de26bbbc458ef67e56d6e1534bcb3f077aece71e1b67be200b31d9ad3726d"
+    },
+    {
+      "path": "test-only/destination/standalone/images/story/1de22ed50d59d54cb5ff.face.json",
+      "category": "test_fixtures",
+      "size_bytes": 454,
+      "sha256": "a14fbfcc6abde12f5223cd5b463cfba3b0a1549907f3c8540ca8454b84ce9366"
+    },
+    {
+      "path": "test-only/destination/standalone/images/story/1de22ed50d59d54cb5ff.png",
+      "category": "test_fixtures",
+      "size_bytes": 185,
+      "sha256": "1de22ed50d59d54cb5ff2ec3c69119ea9848da1c13fa6e5bc9776ae3cf669391"
+    },
+    {
+      "path": "test-only/destination/standalone/images/story/8263487f9e9c3f93c985.png",
+      "category": "test_fixtures",
+      "size_bytes": 124,
+      "sha256": "8263487f9e9c3f93c9850fa692aa5ca40085168821dd434e6fe70d93b1c6aba2"
+    },
+    {
+      "path": "test-only/records/DirectionTests.cs",
+      "category": "test_records",
+      "size_bytes": 13731,
+      "sha256": "540e586ca3c55cfd5ffc3e582464bdfa56e5f55f2125c7109bc162040541acf8"
+    },
+    {
+      "path": "test-only/records/README.md",
+      "category": "test_records",
+      "size_bytes": 5506,
+      "sha256": "fb249919ee336aad1cd54a17d885478d9da5ec9e58f4b204568b5446f13731d8"
+    },
+    {
+      "path": "test-only/records/backend-directions-report.json",
+      "category": "test_records",
+      "size_bytes": 3874,
+      "sha256": "ccb0b58911eedd5f212813f84b0fdf23c821267fd7e28722856271b973a7af06"
+    },
+    {
+      "path": "test-only/source/standalone/images/story/1de22ed50d59d54cb5ff.face.json",
+      "category": "test_fixtures",
+      "size_bytes": 277,
+      "sha256": "11929b591992bbdee059c4db044e498dd56cc67ff7f78395746537f651aaf2fd"
+    },
+    {
+      "path": "test-only/source/standalone/images/story/1de22ed50d59d54cb5ff.png",
+      "category": "test_fixtures",
+      "size_bytes": 185,
+      "sha256": "1de22ed50d59d54cb5ff2ec3c69119ea9848da1c13fa6e5bc9776ae3cf669391"
+    },
+    {
+      "path": "test-only/source/standalone/images/story/8263487f9e9c3f93c985.png",
+      "category": "test_fixtures",
+      "size_bytes": 124,
+      "sha256": "8263487f9e9c3f93c9850fa692aa5ca40085168821dd434e6fe70d93b1c6aba2"
+    }
+  ]
+}

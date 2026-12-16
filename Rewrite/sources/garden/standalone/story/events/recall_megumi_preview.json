@@ -1,0 +1,1565 @@
+{
+  "schemaVersion": 1,
+  "id": "RECALL_MEGUMI_PREVIEW",
+  "title": "逢川惠 · 回忆预览（31A）",
+  "eventPool": "shared",
+  "conditions": {
+    "partyCharacters": [],
+    "acts": [],
+    "oncePerRun": true,
+    "afterEventIds": []
+  },
+  "presentation": {
+    "background": "res://images/story/recall_megumi/bg_dream.png",
+    "dialogueStyle": "original",
+    "choicePortrait": "res://images/story/recall_megumi/saki_choice.png",
+    "thoughtPortrait": "",
+    "portraitLayout": {
+      "x": 46,
+      "y": 672,
+      "size": 184,
+      "imageScale": 1,
+      "imageOffsetX": 0,
+      "imageOffsetY": 0
+    }
+  },
+  "startPage": "INITIAL",
+  "pages": [
+    {
+      "id": "INITIAL",
+      "title": "目录",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "逢川惠 · 七段回忆（预览）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "相遇页沿用██广场事件里现有的「教██一些杂技吧」。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "七段是庭牌每升一级放一段，正式版不带这个目录。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "SEG1",
+          "text": "第 1 段 · 吐槽",
+          "description": "庭牌升到第 1 级时放。",
+          "nextPage": "R1",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG2",
+          "text": "第 2 段 · 她们一定没事的",
+          "description": "庭牌升到第 2 级时放。",
+          "nextPage": "R2",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG3",
+          "text": "第 3 段 · 你的救世主",
+          "description": "庭牌升到第 3 级时放。",
+          "nextPage": "R3",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG4",
+          "text": "第 4 段 · 圣诞树",
+          "description": "庭牌升到第 4 级时放。",
+          "nextPage": "R4",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MORE",
+          "text": "第 5～7 段",
+          "description": "查看后三段。",
+          "nextPage": "MENU_2",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "MENU_2",
+      "title": "目录（续）",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "选择要看的段落。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "SEG5",
+          "text": "第 5 段 · 活靶子",
+          "description": "庭牌升到第 5 级时放。",
+          "nextPage": "R5",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG6",
+          "text": "第 6 段 · 逞强",
+          "description": "庭牌升到第 6 级时放。",
+          "nextPage": "R6",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG7",
+          "text": "第 7 段 · 救世主大人登场",
+          "description": "庭牌升到第 7 级时放。",
+          "nextPage": "R7",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "BACK",
+          "text": "返回",
+          "description": "回到前面的目录。",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R1",
+      "title": "第 1 段 · 吐槽",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "那天晚上，你在澡堂门口，遇见了一位眼熟的少女。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_lobby_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "哦？什么啊，是你啊。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_lobby.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你们理所当然地泡进了同一个浴池。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "呼哈——累死了累死了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "31A 今天的训练很辛苦么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "诶？嘛，也还好吧——话说你怎么那么自然就跟咱搭话了啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "啊，抱歉，是我失礼了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "行了，倒也不用那么讲礼貌，你是什么大小姐吗？咱只是习惯性吐槽而已。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "吐槽也能成为习惯么？不愧是关西人……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "这跟关西人有什么关系——虽然咱很想这么说，但好像真的有关系啊喂。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（好流畅的吐槽……！）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（第一眼看上去，她一点也不好相处。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……可只要一开口，就停不下来了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 2 段 · 她们一定没事的",
+          "description": "",
+          "nextPage": "R2",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R2",
+      "title": "第 2 段 · 她们一定没事的",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "热气氤氲的澡堂里，话题转到了乐队。粉色的关西腔少女说，她负责吉他。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "是很有救世主气质的乐器啊，咱还蛮喜欢的。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "也就是说……是初学者呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "什么呀，看不起咱嘛！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "脑海里，忽然响起一个得意洋洋的声音。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "「哼哼，怎么样，G 和弦！」",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……呵呵。只是，想起了一些以前的事情而已。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "什么鬼，咱怎么觉得自己有一瞬间被当成代餐了？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她又说起了乐队里的贝斯手。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "脑海里，又浮现出另一道温柔的声音。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "「啊，小祥，你也来看我们的 Live 了么？」",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "……干啥了，怎么突然露出那么失落的表情？跟吃了苦瓜似的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "我只是……想起了以前的朋友。不知道现在，她们在哪里……",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "安心吧。虽然咱也不认识她们，但她们一定没事的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "因为咱可是救世主大人啊！你的朋友啊、想见的人啊，咱都会全力保证她们没事的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她说过，会替我保证她们没事。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……可现在的我，连她们是谁都想不起来了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 3 段 · 你的救世主",
+          "description": "",
+          "nextPage": "R3",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R3",
+      "title": "第 3 段 · 你的救世主",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "热气里，你看着她的侧脸，把心里的话说了出来。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……██同学，非常可靠呢。谢谢你。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "……诶、诶。干啥啦，怎么突然那么认真。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "我就是认真的哦。你说的话，我也会认真地、努力地去相信。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "希望 31A 的大家也好、我也好，都能成为你的救世主呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "哈、哈？咱的……救世主？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "因为，一个人战斗的话会很累的哦？能相信的人，不止有自己。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "如果你要成为救世主、保护人类的话……那「保护你」的工作，就交给我们吧。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她一下子站了起来，水花哗啦一声溅开。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "……咱洗好了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "喂。你好像很擅长说漂亮话。不过，咱不讨厌这样的漂亮话。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "还是谢了。那么，拜拜啦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那时我说过，要保护她。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……现在，又是谁在保护她呢。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 4 段 · 圣诞树",
+          "description": "",
+          "nextPage": "R4",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R4",
+      "title": "第 4 段 · 圣诞树",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "超市门口。大家比赛谁买的东西最让人吃惊，轮流拿给你看。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_mall_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "粉色的关西腔少女，直接扛出了一棵圣诞树。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_mall.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_grin.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "……现在离圣诞节还早吧！？根本还没到冬天啊！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/recall_megumi/ch_s_surprise.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_grin.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "咱也不知道为啥会卖啦，看着很有趣就买回来了。看好了啊——",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_smug.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "——Seya！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_battle.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "电流一闪，树上的灯饰亮了起来，绽放出五颜六色的光芒。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "哼，怎么样，吓到了吧——这就是咱的超能力……",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_mall.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_grin.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……好厉害的圣诞树！闪闪发光的！五彩缤纷的！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "——厉害的是树吗！？啊！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_yell.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "倒是看看咱啊！？夸夸咱的超能力啊！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_anger.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……那时候，我只顾着看树了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_mall_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_anger.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（下次，我一定先夸你的超能力。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（逢川同学……我是这样叫她的。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 5 段 · 活靶子",
+          "description": "",
+          "nextPage": "R5",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R5",
+      "title": "第 5 段 · 活靶子",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "决战的街道上，巨大的星癌体张开了深渊般的嘴。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "下一瞬间，逢川同学出现在了它的头顶。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_battle.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "救世主大人来也——！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_yell.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "巨剑带着惊人的气势砸下，直击星癌体的脑袋。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "脚下的马路，顿时龟裂开来。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_battle.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "丰川！来打活靶子啦！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_battle.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "——交给我吧。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你瞬间来到它的身前，瞄准那张巨口，拨动了弓弦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "先是一箭，随后是——绽放的花。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "Seya！",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_grin.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她把最好的位置，留给了我。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_grin.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……救世主大人，原来也会给别人搭台子啊。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 6 段 · 逞强",
+          "description": "",
+          "nextPage": "R6",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R6",
+      "title": "第 6 段 · 逞强",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "██广场的野餐会上，一位温柔的少女，正把大家一个个当成小孩子来疼。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_square_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她把煮鸡蛋递给逢川同学：「这是给努力的孩子的奖励哦。」",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_square.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "……不需要。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_trouble.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她挤出一个勉强的笑容，随便找了个借口，离开了广场。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_trouble.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她别过脸的样子……像极了很久以前，拖着行李箱离开家的某个人。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你在钟楼附近的长椅上找到了她。春天的风，轻轻拂过脸颊。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_clock.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_trouble.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "咱啊……很早以前，就跟咱老妈闹掰了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "大声说话、找人抬杠……其实全都是在逞强罢了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……这样的逢川同学，我觉得很熟悉呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你学着野餐会上那位少女的样子，让她枕在你的腿上，指尖轻轻按着她的太阳穴。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "等到跟母亲重逢的时候，要好好道歉哦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "……咱这样，哪还有脸面见她啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "明明你说过，要成为救世主的诶。这不是可以昂首挺胸告诉她的事情么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "……那是「预言」啦。组织的首领说：「你是救世主，只是大家还不知道而已。」",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "可咱还是忍不住，想再相信一次。……很可笑吧，咱只是个闹别扭的小屁孩而已啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "嗯。小孩子就是要闹闹别扭呢。偶尔撒撒娇，才能健康成长哦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川同学",
+          "text": "……哈？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她总说，自己是救世主。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_clock_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……可那天，她只是一个想妈妈的孩子。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 7 段 · 救世主大人登场",
+          "description": "",
+          "nextPage": "R7",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R7",
+      "title": "第 7 段 · 救世主大人登场",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "碎片一块块拼了回来。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "热气氤氲的澡堂，和那句「她们一定没事的」。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "闪闪发光的圣诞树。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_mall_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "从天而降的巨剑。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "钟楼旁的长椅，和枕在腿上的重量。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_clock_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "关西腔的少女举起电子军人手册，喊出了召唤炽天使的口令。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_arena.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_battle.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "逢川惠",
+          "text": "救世主大人登场——！",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_flash.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/recall_megumi/ch_m_battle.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……想起来了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（31A 的大剑使。自称天才超能力者，嘴上从来不饶人。）",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（会替我相信朋友们平安，却总说自己不需要别人保护。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（逢川惠。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（保护你的工作……我可还没打算交给别人呢。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "END",
+          "text": "结束预览",
+          "description": "",
+          "nextPage": "END",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "END",
+      "title": "结束",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "预览结束。",
+          "portrait": "",
+          "background": "res://images/story/recall_megumi/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [],
+      "characters": []
+    }
+  ]
+}

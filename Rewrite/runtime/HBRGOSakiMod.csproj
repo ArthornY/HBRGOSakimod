@@ -1,0 +1,47 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <PropertyGroup>
+    <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
+    <TargetFramework>net9.0</TargetFramework>
+    <!-- The game's managed reference may come from an arm64 Steam install
+         even when Godot uses the Windows Desktop resource export preset. -->
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>HBRGOSakiMod</RootNamespace>
+    <Version Condition="'$(ModPackageVersion)' != ''">$(ModPackageVersion)</Version>
+    <DefineConstants Condition="'$(GameApi)' == '0.115.0'">$(DefineConstants);STS2_0115</DefineConstants>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ModReferences Condition="'$(ModReferences)' == ''">$(MSBuildProjectDirectory)/../libs</ModReferences>
+    <Sts2AssemblyPath Condition="'$(Sts2AssemblyPath)' == ''">$(ModReferences)/sts2.dll</Sts2AssemblyPath>
+    <HarmonyAssemblyPath Condition="'$(HarmonyAssemblyPath)' == ''">$(ModReferences)/0Harmony.dll</HarmonyAssemblyPath>
+    <BaseLibAssemblyPath Condition="'$(BaseLibAssemblyPath)' == ''">$(ModReferences)/BaseLib.dll</BaseLibAssemblyPath>
+    <RitsuLibAssemblyPath Condition="'$(RitsuLibRoot)' != ''">$(RitsuLibRoot)/compat/$(RitsuLibReferenceTarget)/STS2-RitsuLib.dll</RitsuLibAssemblyPath>
+    <RitsuLibAssemblyPath Condition="'$(RitsuLibAssemblyPath)' == ''">$(ModReferences)/STS2-RitsuLib.dll</RitsuLibAssemblyPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only the adapter is embedded. HextechRunes itself is supplied by the
+         optional mod at runtime and must not enter our dependency graph. -->
+    <ProjectReference Include="../compat/Bridge/HBRGOSakiMod.HextechCompat.csproj"
+                      ReferenceOutputAssembly="false" Private="false" />
+    <EmbeddedResource Include="../compat/Bridge/bin/$(Configuration)/$(TargetFramework)/HBRGOSakiMod.HextechCompat.dll"
+                      LogicalName="HBRGOSakiMod.HextechCompat.dll" WithCulture="false" />
+    <Compile Include="*.cs" />
+    <Compile Include="Core/**/*.cs" />
+    <Compile Include="../src/**/*.cs" Exclude="../src/**/obj/**;../src/**/bin/**" LinkBase="Rules" />
+    <Reference Include="sts2" HintPath="$(Sts2AssemblyPath)" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(HarmonyAssemblyPath)" Private="false" />
+    <Reference Include="BaseLib" HintPath="$(BaseLibAssemblyPath)" Private="false" />
+    <Reference Condition="'$(RitsuLibRoot)' == ''" Include="STS2-RitsuLib" HintPath="$(RitsuLibAssemblyPath)" Private="false" />
+  </ItemGroup>
+
+  <Import Condition="'$(RitsuLibRoot)' != ''" Project="$(RitsuLibRoot)/RitsuLib.References.props" />
+
+  <Target Name="CheckModReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(PackageVersion_Godot_NET_Sdk)' != '4.5.1'" Text="Expected Godot.NET.Sdk 4.5.1." />
+    <ItemGroup>
+      <RequiredAssembly Include="$(Sts2AssemblyPath);$(HarmonyAssemblyPath);$(BaseLibAssemblyPath);$(RitsuLibAssemblyPath)" />
+    </ItemGroup>
+    <Error Condition="!Exists('%(RequiredAssembly.Identity)')" Text="Missing runtime reference %(RequiredAssembly.Identity). See runtime/README.md." />
+  </Target>
+</Project>

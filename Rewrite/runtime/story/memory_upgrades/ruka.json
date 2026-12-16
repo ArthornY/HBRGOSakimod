@@ -1,0 +1,1272 @@
+{
+  "schemaVersion": 1,
+  "characterId": "ruka",
+  "presentation": {
+    "background": "res://images/story/memory_upgrades/recall_ruka/bg_dream.png",
+    "dialogueStyle": "original",
+    "choicePortrait": "res://images/story/memory_upgrades/recall_ruka/saki_choice.png",
+    "thoughtPortrait": "",
+    "portraitLayout": {
+      "x": 46,
+      "y": 672,
+      "size": 184,
+      "imageScale": 1,
+      "imageOffsetX": 0,
+      "imageOffsetY": 0
+    }
+  },
+  "segments": [
+    {
+      "level": 1,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "桌上摆着一份豪华得过分的日料套餐——刺身、鳗鱼，31O 部队长的福利餐。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你提起了那个人告白时的事。粉色的身影，慌慌张张地说着「不是那个『知道了』的喜欢」。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "哇、哇啊……视力、视力被纯爱的光芒夺走了……！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_flash.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_blinded.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "坐在对面的金发少女紧紧闭上了眼睛，像是真的被什么东西闪到了一样。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_blinded.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "作为补偿，小祥的午饭就归我了！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_cheeky.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "诶！？已经吃了快一半了！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "……算了。反正一个人也吃不完这么多。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_joyclosed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那时候的我，好像一直都是一个人吃饭。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_joyclosed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（在羽丘的食堂里，在深夜啃着半价便当的时候……）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（——可那一天，桌子对面有人在。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "小祥，你一直盯着我看……难道说，是一见钟情！？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_joyopen.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "「一见钟情」是初次见面时用的成语哦。我们已经不是第一次见面了。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "诶，原来是这个意思吗？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……明明不知道意思，为什么还要用呢？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "因为听起来很帅气嘛，毕竟是成语。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_smug.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "同样的对话，又绕回了原点。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "小祥懂的好多！完全就是什么都知道啊！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_explain.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "——我不是什么都知道，我只是知道我知道的事情而已。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "出现了——！名台词——！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_joyopen.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……她总是这样叫我。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_joyopen.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（「小祥」。明明是随口起的称呼，却一点也不让人讨厌。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "去风味街的路上，你们并肩走着。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_fount_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "话说回来啊，小祥，你看过那种古早的搞笑动画吗？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_fount.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_explain.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "话题来得太过唐突。你还没来得及回答，脚下就是一绊——",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "呀啊！？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "慌乱中，你胡乱抓住了什么。回过神来，手里攥着一团不属于你的白色布料。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_fount.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "金发少女低头看了看，又看了看你。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "……诶嘿啾咪☆",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_tehe.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "——这什么鬼展开啊————！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_y_shout.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_tehe.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……这段，还是不要想起来比较好。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_fount_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_y_shout.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_tehe.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（可是那句「诶嘿啾咪」……总觉得在别的地方也听过。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "训练场上，穿军装的紫发女性正在讲解怎样在战场上报方向。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_arena_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_neutral.png",
+              "x": 830,
+              "y": 1080,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "穿军装的紫发女性",
+          "text": "丰川，请你替我向██说明一下钟点方位指向法。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_arena.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_neutral.png",
+              "x": 830,
+              "y": 1080,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……想象一个平放的指针式时钟。我们要前进的方向，就是十二点。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_neutral.png",
+              "x": 560,
+              "y": 1080,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_neutral.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "话音未落，金发少女已经在原地转起了圈。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_neutral.png",
+              "x": 560,
+              "y": 1080,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_panic.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "穿军装的紫发女性",
+          "text": "太慢了！为什么在原地转圈！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_shout.png",
+              "x": 560,
+              "y": 1080,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_panic.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "呃，这个我知道……十八点方向！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_shout.png",
+              "x": 560,
+              "y": 1080,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_serious.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "穿军装的紫发女性",
+          "text": "钟点方位指向法里没有这个时间！应该是六点钟方向！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TEZUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_t_shout.png",
+              "x": 845,
+              "y": 1310,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "……我要辞去队长。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_dejected.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……她是部队长啊。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_arena_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_dejected.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（说起来，我也是部队长。只是 31O 的队员，只有我一个。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（被骂成那样，她也没有真的辞掉……大概是因为，身后有那么多人在等她吧。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "走廊上，粉色的身影拉着你的手，兴冲冲地宣布——",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_hall_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉发少女",
+          "text": "我和祥祥打算在基地里重开乐队活动哦！刚刚才交了申请~！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_hall.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "噢喔！？在基地里玩乐队么！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "这是什么，好摇滚！好甜蜜！好哈哇哇哇！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_excited.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "金发少女的眼睛亮得惊人，就好像要上台的是她自己。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_excited.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……对了。她也弹吉他。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_littlejoy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她以前也有过一支乐队，后来散了。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_hall_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_littlejoy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（同样失去过乐队，她一说起乐队，还是会露出这副样子。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（月歌同学……我是这样叫她的。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "怪物的巨螯，朝着还没收招的金发少女砸了下去。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "月歌同学",
+          "text": "……！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你挡在了她身前——用的是你的弓。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.8
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "咔嚓。弓身从中间折断，断掉的弓弦像丝线一样，缠上了你的双臂。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "断成两半的弓，化作了金色与蓝色的双刃。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_surprise.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "月歌同学。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_serious.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "——接下来，还能跟得上我么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "月歌同学",
+          "text": "————当然啦！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_grin.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "一左一右，宛如镜像。你们用完全一致、却又完全相反的动作，使出了同一招。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "——梦幻泡影。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……原来是这样。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（这对双刀，是从那一天开始的。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "碎片一块块拼了回来。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "被吃掉一半的午饭。绕个不停的对话。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "「十八点方向」。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_arena_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "亮晶晶的眼睛。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_hall_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "并肩挥下的双刀。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "月歌同学",
+          "text": "不愧是小祥~简直就是我的Soulmate！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_room.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_soulmate.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "是是是，你们这对神人搭档就这么锁死吧。尊重，祝福。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_y_sigh.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_soulmate.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "金发少女笑着举起电子军人手册，喊出了召唤炽天使的口令。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_arena.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_code.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "月歌同学",
+          "text": "我的传说，从此开始！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_flash.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_ruka/ch_r_code.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……想起来了。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（31A 的部队长，She is Legend 的吉他手。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_ruka/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（总把怪话挂在嘴边，会抢走我半份午饭的人。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（茅森月歌。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（下次见面的时候……这次换我请她吃饭吧。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    }
+  ]
+}

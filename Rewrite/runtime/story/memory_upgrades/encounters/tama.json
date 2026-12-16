@@ -1,0 +1,460 @@
+{
+  "id": "TAMA",
+  "background": "res://images/story/memory_upgrades/recall_tama/bg_dream.png",
+  "choicePortrait": "res://images/story/memory_upgrades/recall_tama/saki_choice.png",
+  "characters": [],
+  "lines": [
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……好，就让它们排好队吧。）",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_tama/bg_narvy.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "这个念头毫无来由地浮上心头。回过神来，你已经把那些小小的黑色生物，按个子排成了整整齐齐的一列。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "只有最小的那一只，怎么也不肯待在队尾，一次又一次地挤到最前面去。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "丰川祥子",
+      "text": "……真是的。个子最小，却总想站在最前面。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "话一出口，你愣了一下。好像很久以前，你也对谁这样念叨过。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "？？？",
+      "text": "不行不行！这样的阵型，一下子就会被敌人突破的！",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "一个戴着军帽的小女孩，迈着大步走了过来。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_neutral.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.7
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴军帽的小女孩",
+      "text": "舰队的阵型，讲究的是攻守兼备！最小的舰艇，就应该放在——最前面！",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "她把那只最小的生物抱到队伍最前头，后退一步，端端正正地敬了一个礼。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴军帽的小女孩",
+      "text": "全舰听令——！向前，齐步走！",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute.png",
+          "x": 845,
+          "y": 1230,
+          "height": 1750,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "██们一动不动。最小的那一只，慢吞吞地打了个滚。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴军帽的小女孩",
+      "text": "……为、为什么不听本舰长的指挥啊！？",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_yell.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "你忍不住笑出了声。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴军帽的小女孩",
+      "text": "啊！祥子小姐，笑了！",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_amazed.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴军帽的小女孩",
+      "text": "诶嘿嘿……那就算是本舰长的作战成功了！",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_smug.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "丰川祥子",
+      "text": "……请问，你是？",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴军帽的小女孩",
+      "text": "问得好！小女子乃是前舰长、未来的剑豪——",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute_joy.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "熟悉的刺痛骤然袭来。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_tama/bg_narvy_blur.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TAMA",
+          "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute_joy.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.45
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "再次睁眼，面前只剩下塔内冰冷的墙壁。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……舰长？剑豪？她到底是哪一个呢。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（个子小小的，却总想站在最前面……）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（下次见面，我想好好叫一次她的名字。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    }
+  ]
+}

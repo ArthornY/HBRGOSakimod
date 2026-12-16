@@ -1,0 +1,1576 @@
+{
+  "schemaVersion": 1,
+  "characterId": "tama",
+  "presentation": {
+    "background": "res://images/story/memory_upgrades/recall_tama/bg_dream.png",
+    "dialogueStyle": "original",
+    "choicePortrait": "res://images/story/memory_upgrades/recall_tama/saki_choice.png",
+    "thoughtPortrait": "",
+    "portraitLayout": {
+      "x": 46,
+      "y": 672,
+      "size": 184,
+      "imageScale": 1,
+      "imageOffsetX": 0,
+      "imageOffsetY": 0
+    }
+  },
+  "segments": [
+    {
+      "level": 1,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "第一次实战结束的晚上，你在澡堂门口遇见了她。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_lobby_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "啊，祥子小姐！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_lobby.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "贵安，██同学。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "诶嘿嘿，被喊姓氏了，好高兴……！要一起洗澡吗！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_smug.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "热水漫过肩膀。你正想舒口气，身旁先传来一声长长的感叹。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_bath.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "呼哈——爽了爽了~！呜呼——！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（中年大叔！？）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "这么说来，我好像还是第一次看见你把帽子摘下来呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "我其实也不想摘的！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "但是不摘掉的话就没法洗头，所以还是摘了！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "对了！今天的战斗……祥子小姐，十分感谢！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "是在说支援射击么？那是我的本分，不必那么郑重地道谢哦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "不不不！感谢的话，一定要好好说出来才行！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "这是我身为舰长的礼貌！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（舰长……）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那么小的孩子，说自己是舰长。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……那时候，我没有追问下去。想着等她愿意说的时候，再慢慢听就好。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "话题绕了一圈。小女孩低下头，碰了碰自己的食指。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "31A 的大家，都很厉害……可是我，好像总在拖后腿。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_bath.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "明明是保护大家的治疗者，却总是第一个被敌人盯上……还要大家回头来保护我。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "你才刚入队没多久，不用给自己太大压力。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "比起「做不到」，我更希望你把它当成「进步空间很大」呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "喔……！就、就跟我的身高一样吗！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "呃，嗯？差、差不多？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你认真地替她出起了主意。既然她的炽天使是刀，不如干脆站到前面去，把自己练成真正的攻击手。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "30G 有一位很会用刀的前辈。回头，我帮你问问看吧。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "祥子小姐，人脉好广……！我以后一定要成为像祥子小姐一样，漂亮又帅气的美少女！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "——然后，再找一个像██前辈一样的女朋友，卿卿我我！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（目的意外地相当不纯！？）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "粉色的身影在脑海中一闪而过。不知为何，脸颊热了起来。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她想变强。不想再让大家回头来保护她。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……原来那天，是我先推了她一把。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "几天后的黄昏。戴军帽的小女孩一路小跑，追上了你。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "祥子小姐！小女子有一事相求！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "小女子不才，剑术尚且稚嫩，正需要一位师傅指导！还请祥子阁下引荐！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "就是那个跟她身高差不多的、可爱的女孩子哦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_r_cheeky.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "……「身高差不多」是不必要的形容！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_r_cheeky.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_yell.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "广场的大树下，一位白发的少女正闭目养神。她的刀，杵在身前的草地上。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "HISAME",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_h_meditate.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称天才剑士的前辈",
+          "text": "……来了么。我能感觉到，你们那份对「剑」的追求。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "只要您愿意收我们为徒，要我们做什么都可以！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "不然的话……我的「超帅气·Wonderful·二律背反火花拨弦·Air Bass·强强必杀剑」该怎么办……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_trouble.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称天才剑士的前辈",
+          "text": "这又是什么乱七八糟的剑法啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "HISAME",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_h_tired.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "结果想拜师的不止她一个。你和金发独眼少女，也一起站到了她的身边。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称天才剑士的前辈",
+          "text": "……呼。我明白了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "HISAME",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_h_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称天才剑士的前辈",
+          "text": "徒弟们哟，你们……做好心理准备了么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "HISAME",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_h_serious.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那天的黄昏，我们三个人，拜了同一个师傅。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "HISAME",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_h_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她的剑，就是在那棵树下，一点一点练出来的。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "又一个黄昏。树下的草地上，你们三个握着木刀，排成了一排。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "我从漫长的训练中，领悟了一个真理。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_r_excited.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "一开始就用最强必杀，不就好了！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金发独眼少女",
+          "text": "——看招！……啊咧？飞不起来！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "RUKA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_r_panic.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "这里就交给小女子——未来剑豪，参上！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她高高跃起——然后，脸朝下摔在了草地上。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "咕诶！剑气……出不来！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_yell.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称天才剑士的前辈",
+          "text": "没有炽天使的话，有些实战里做得到的动作，反而会做不出来。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "HISAME",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_h_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称天才剑士的前辈",
+          "text": "反过来说，要是不靠炽天使也能使出剑技，你们会变得非常强。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "轮到你了。你向前迈出一步，草地上扬起一片尘雾。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "啪、啪、哐当——两把木刀，同时飞了出去。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "呜诶……又输了！？帽子都差点被打飞了！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_trouble.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "啊，抱歉！你没受伤吧……？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "没有！……祥子小姐，好厉害！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_amazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（不管摔倒还是输掉，她都马上爬起来，笑得比谁都开心。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_amazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（国见同学……我是这样叫她的。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（被我这样叫的时候，她总是高兴得不得了。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "竞技场的模拟训练。虚拟的树林里，你把一把刀插在地上，另一把收到了腰侧。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_forest_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "居合……？难道说，是那个剑术！？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_forest.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那几天，心里的不安一天比一天重。总觉得……少了什么。必须快点变强才行。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你学着师傅的样子，拔刀斩出——然后，手里的剑收不住了。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "看不见的剑刃风暴以你为中心爆开，树木和坡道转眼间被撕得粉碎，朝身后的同伴卷了过去。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_forest.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "——这里交给小女子！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "粉发的小女孩拔剑而出。十字形的剑气，在风暴里硬生生撕开了一道口子。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "我没关系的！现在，必须得让祥子小姐停下来——就像、这样！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她冲到你的面前。剑与剑，正面撞在了一起。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "给我……停下来！！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_forest.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "咕诶——！帽子、帽子都要飞走惹——",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_yell.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "但是，我还不能停下来……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "剑终于停了下来。模拟中断，四周变回了一片平和的蓝色。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_arena.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她脚下一软。你连忙接住了她。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "国见同学！！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "我没事！虽然手腕有点麻，但是帽子没有掉——大家呢！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……谢谢你。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "这是小女子应该做的！毕竟我和██小姐都答应过，会好好看着祥子小姐！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_smug.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "今天的你也很帅啊。再接再厉，没准还能长个子呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_m_grin.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那天，是她替我停下了那把剑。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_arena_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_m_grin.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            },
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那个总要大家回头保护的孩子……冲到了最前面。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "那天，你和国见同学被困在了一座漆黑的酒店里。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_haunted_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "往下看，完全看不到底……",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_haunted.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_trouble.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "往上看，也完全看不到顶！好可怕……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "喂喂喂——有人在吗——有人能听到吗——！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "阴森的楼梯间里，回荡着她可爱的呼叫声。本该沉重的脚步，托她的福，也轻盈了些许。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "好厉害！祥子小姐，简直就像是什么都知道一样！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_amazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "我不是什么都知道哦——我只知道，我知道的事情而已。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "来了！名台词——！有祥子小姐在身边，这下躺赢了呢！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你在墙上划下一道朝下的箭头，给可能路过的同伴留下记号。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……其实，我只是在模仿别人而已啦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "那，祥子小姐模仿的那个人……一定也是一个很厉害的人呢！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_amazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……嗯，是呢。以后有机会的话，就介绍她给你认识吧。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "好耶~！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "无线电里，忽然传来一个沙哑的声音——「把我的左手……还给我……」",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "咿呀啊啊啊——！好可怕好可怕！完全就是恐怖片！！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_yell.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见同学",
+          "text": "但、但是……我说好了要保护祥子小姐的……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（我答应过，要把那个人介绍给她认识。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_haunted_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……可我模仿的那个人，到底是谁呢。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "碎片一块块拼了回来。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "澡堂里的那句「这是我身为舰长的礼貌」。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "黄昏的树下，三个人一起拜师。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_square_eve_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "风暴里，迎面撞上来的那把剑。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_forest_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "漆黑的楼梯间里，那一声「好耶」。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_haunted_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "戴军帽的小女孩举起电子军人手册，喊出了召唤炽天使的口令。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_arena.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "国见玉",
+          "text": "天下一品——！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_flash.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/memory_upgrades/recall_tama/ch_q_salute.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……想起来了。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（31A 的前舰长，未来的剑豪。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tama/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（个子最小，却总想站在最前面。说好要保护我，就真的冲到了我的剑前面。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她自己倒是总嫌这句口令，听起来像拉面店的名字。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（国见玉。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（答应过要介绍给你认识的那个人……等我想起来，一定带她来见你。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://Core/Nodes/RestSite/NHBRGOSaki31ORestSiteCharacter.cs" id="1"]
+[ext_resource type="Texture2D" path="res://images/characters/hbrgo_saki_31o_rest_shadow.png" id="2"]
+[ext_resource type="Texture2D" path="res://images/characters/hbrgo_saki_31o_rest.png" id="3"]
+
+[node name="HBRGOSaki31ORestSite" type="Node2D"]
+position = Vector2(-2, 42)
+scale = Vector2(0.76, 0.76)
+script = ExtResource("1")
+
+[node name="Art" type="Node2D" parent="."]
+
+[node name="Shadow" type="Sprite2D" parent="Art"]
+position = Vector2(-7.274, -134.86)
+scale = Vector2(0.684587, 0.684587)
+texture = ExtResource("2")
+
+[node name="Visuals" type="Sprite2D" parent="Art"]
+position = Vector2(-7.274, -134.86)
+scale = Vector2(0.684587, 0.684587)
+texture = ExtResource("3")
+
+[node name="ControlRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -144
+offset_top = -300
+offset_right = 117
+offset_bottom = 17
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 114
+offset_top = -247
+offset_right = 114
+offset_bottom = -247
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -126
+offset_top = -247
+offset_right = -126
+offset_bottom = -247

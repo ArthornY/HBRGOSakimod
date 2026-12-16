@@ -1,0 +1,466 @@
+{
+  "id": "KAREN",
+  "background": "res://images/story/memory_upgrades/recall_karen/bg_dream.png",
+  "choicePortrait": "res://images/story/memory_upgrades/recall_karen/saki_choice.png",
+  "characters": [],
+  "lines": [
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "推开健身房的门，器械运转的嗡嗡声迎面而来。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_karen/bg_gym.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "角落的器械前，一位戴着猫耳兜帽的少女正咬着牙，一下、一下地拉着拉力器。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_k_tired.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.85
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴猫耳兜帽的少女",
+      "text": "呼……呼……我其实……不太擅长运动……",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_k_tired.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "她停了下来，低着头喘气。兜帽的影子落在脸上，越压越低。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_k_tired.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.45
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "——再抬起头时，那双眼睛是红的。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_c_neutral.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴猫耳兜帽的少女？",
+      "text": "嘻哈哈哈哈！这家伙的体能也太差了——让开，老娘来！",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_c_superiority.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "她抓起哑铃，不要命似的举了起来。一下，两下，三下——",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_c_superiority.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "然后，手臂一软。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_c_surprise.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "戴猫耳兜帽的少女",
+      "text": "……诶？我刚刚……？手臂、好酸……",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_k_dazed.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（同一个身体里，两个人轮流在使劲。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……真是乱来。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "你本该觉得奇怪才对。可看着她们，你却只觉得熟悉。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "KAREN",
+          "image": "res://images/story/memory_upgrades/recall_karen/ch_k_dazed.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.45
+        }
+      ]
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（我的心里……以前好像也没有这么安静。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "脑海中隐约掠过一抹粉色。似乎也有谁，总说要陪你一起锻炼，结果五分钟后就瘫在长椅上，耍赖要你帮她拿水。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "而你大概也曾叹着气把水递过去——顺手替她拧开了瓶盖。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……真是的。说好的陪我呢。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "这句话自然地浮了上来，仿佛下一刻就会有人笑着回一句「明天一定！」",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "可你等了片刻，什么也没有想起来。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "你试着看清那抹粉色，脑海中却骤然传来一阵刺痛。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_karen/bg_gym_blur.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "再次睁眼，面前已是塔内冰冷的墙壁。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_karen/bg_tower.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "器械的声音、喘气声、笑声，全都消失了。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（一个人的身体里，可以住着两个人。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……至少，让我想起她们的名字吧。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    }
+  ]
+}

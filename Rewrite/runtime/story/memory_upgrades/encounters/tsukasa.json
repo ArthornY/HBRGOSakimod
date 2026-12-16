@@ -1,0 +1,508 @@
+{
+  "id": "TSUKASA",
+  "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_dream.png",
+  "choicePortrait": "res://images/story/memory_upgrades/recall_tsukasa/saki_choice.png",
+  "characters": [],
+  "lines": [
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "推开隔音门，断断续续的琴声迎面而来。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_music.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "键盘前坐着一位金色长发的少女。她盯着谱面，一个音、一个音地按着和弦。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_keys.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.85
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "金色长发的少女",
+      "text": "……这里是 F，然后是 G……唔，手指不够用了。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_keys_upset.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "她按得很认真，指法却有些笨拙。每换一次和弦，手腕都要僵硬地抬起来一下。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_keys.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……这里该换指法。拇指从下面穿过去，就不用抬手了。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "话到嘴边，你却停住了。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（我为什么……会知道这种事？）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_keys.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.45
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "你低头看向自己的手。指尖仿佛还记得琴键的触感——冰凉、光滑，按下去时会轻轻回弹。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "少女终于磕磕绊绊地弹完一整段，长长地舒了一口气。胸前的项链跟着轻轻一晃。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_littlejoy.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "金色长发的少女",
+      "text": "完成了……！哼哼，这点程度的和弦，对我来说——",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_superiority.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "她回过头，像是想对谁炫耀，却只看见空荡荡的房间。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "dialogue",
+      "speaker": "金色长发的少女",
+      "text": "……没人在啊。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_sad.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "她小声嘟囔着，又把手放回了琴键上。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_keys.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……要是旁边有人夸她一句就好了。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "你看着她的背影，忽然觉得这一幕有些眼熟。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": [
+        {
+          "id": "TSUKASA",
+          "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_keys.png",
+          "x": 830,
+          "y": 1000,
+          "height": 1300,
+          "flipX": false,
+          "opacity": 0.45
+        }
+      ]
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "脑海中隐约掠过一抹粉色。似乎也有谁，总爱抱着吉他凑到你的琴边，一遍又一遍地问你「这里怎么弹」。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "而你大概也曾这样叹着气，握住对方的手指，把它们一根根摆到该在的位置上。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（……真是的。这里不是教过好几次了吗。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "这句话自然地浮了上来，仿佛下一刻就会有人笑着说「再教一次嘛」。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "可你等了片刻，什么也没有想起来。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "你试着看清那抹粉色，脑海中却骤然传来一阵刺痛。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_music_blur.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "再次睁眼，面前已是塔内冰冷的墙壁。",
+      "portrait": "",
+      "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": []
+    },
+    {
+      "kind": "narration",
+      "speaker": "",
+      "text": "琴声停了。四周安静得能听见自己的呼吸。",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（她回过头的时候……是想找谁呢。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    },
+    {
+      "kind": "thought",
+      "speaker": "丰川祥子",
+      "text": "（下次，我会在旁边夸你的。）",
+      "portrait": "",
+      "background": "",
+      "portraitLayout": {
+        "x": 46,
+        "y": 672,
+        "size": 184,
+        "imageScale": 1,
+        "imageOffsetX": 0,
+        "imageOffsetY": 0
+      },
+      "characters": null
+    }
+  ]
+}

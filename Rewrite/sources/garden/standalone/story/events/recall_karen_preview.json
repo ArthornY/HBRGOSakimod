@@ -1,0 +1,1986 @@
+{
+  "schemaVersion": 1,
+  "id": "RECALL_KAREN_PREVIEW",
+  "title": "朝仓可怜 · 相遇页和回忆预览（31A）",
+  "eventPool": "shared",
+  "conditions": {
+    "partyCharacters": [],
+    "acts": [],
+    "oncePerRun": true,
+    "afterEventIds": []
+  },
+  "presentation": {
+    "background": "res://images/story/recall_karen/bg_dream.png",
+    "dialogueStyle": "original",
+    "choicePortrait": "res://images/story/recall_karen/saki_choice.png",
+    "thoughtPortrait": "",
+    "portraitLayout": {
+      "x": 46,
+      "y": 672,
+      "size": 184,
+      "imageScale": 1,
+      "imageOffsetX": 0,
+      "imageOffsetY": 0
+    }
+  },
+  "startPage": "INITIAL",
+  "pages": [
+    {
+      "id": "INITIAL",
+      "title": "目录",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "朝仓可怜／可镰 · 相遇页和七段回忆（预览）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "相遇页放在健身房事件里；七段是庭牌每升一级放一段，正式版不带这个目录。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "MEET",
+          "text": "相遇页 · 健身房",
+          "description": "记忆碎片事件「健身房」里选「朝仓可怜」后的那一页。",
+          "nextPage": "MEET",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG1",
+          "text": "第 1 段 · 甜点",
+          "description": "庭牌升到第 1 级时放。",
+          "nextPage": "R1",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG2",
+          "text": "第 2 段 · 杀·人·魔",
+          "description": "庭牌升到第 2 级时放。",
+          "nextPage": "R2",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG3",
+          "text": "第 3 段 · 两个人的秘密",
+          "description": "庭牌升到第 3 级时放。",
+          "nextPage": "R3",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG4",
+          "text": "第 4 段 · 瞄准镜",
+          "description": "庭牌升到第 4 级时放。",
+          "nextPage": "R4",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MORE",
+          "text": "第 5～7 段",
+          "description": "查看后三段。",
+          "nextPage": "MENU_2",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "MENU_2",
+      "title": "目录（续）",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "选择要看的段落。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "SEG5",
+          "text": "第 5 段 · 箭",
+          "description": "庭牌升到第 5 级时放。",
+          "nextPage": "R5",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG6",
+          "text": "第 6 段 · 杀人美学",
+          "description": "庭牌升到第 6 级时放。",
+          "nextPage": "R6",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "SEG7",
+          "text": "第 7 段 · 杀戮如呼吸",
+          "description": "庭牌升到第 7 级时放。",
+          "nextPage": "R7",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "BACK",
+          "text": "返回",
+          "description": "回到前面的目录。",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "MEET",
+      "title": "相遇页 · 健身房",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "推开健身房的门，器械运转的嗡嗡声迎面而来。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_gym.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "角落的器械前，一位戴着猫耳兜帽的少女正咬着牙，一下、一下地拉着拉力器。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_tired.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.85
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "呼……呼……我其实……不太擅长运动……",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_tired.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她停了下来，低着头喘气。兜帽的影子落在脸上，越压越低。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_tired.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "——再抬起头时，那双眼睛是红的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "嘻哈哈哈哈！这家伙的体能也太差了——让开，老娘来！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她抓起哑铃，不要命似的举了起来。一下，两下，三下——",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "然后，手臂一软。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "……诶？我刚刚……？手臂、好酸……",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_dazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（同一个身体里，两个人轮流在使劲。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……真是乱来。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你本该觉得奇怪才对。可看着她们，你却只觉得熟悉。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_dazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（我的心里……以前好像也没有这么安静。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "脑海中隐约掠过一抹粉色。似乎也有谁，总说要陪你一起锻炼，结果五分钟后就瘫在长椅上，耍赖要你帮她拿水。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "而你大概也曾叹着气把水递过去——顺手替她拧开了瓶盖。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……真是的。说好的陪我呢。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "这句话自然地浮了上来，仿佛下一刻就会有人笑着回一句「明天一定！」",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "可你等了片刻，什么也没有想起来。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你试着看清那抹粉色，脑海中却骤然传来一阵刺痛。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_gym_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "再次睁眼，面前已是塔内冰冷的墙壁。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "器械的声音、喘气声、笑声，全都消失了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（一个人的身体里，可以住着两个人。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……至少，让我想起她们的名字吧。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "REWARD",
+          "text": "疯狂＋8，从3张卡牌中选择1张获得。",
+          "description": "照健身房事件现有的奖励；预览里不发奖励，接着看第 1 段。",
+          "nextPage": "R1",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R1",
+      "title": "第 1 段 · 甜点",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "入队第一晚的自助食堂，热闹得像是庆典。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你端着盘子在长桌边坐下。身旁，一位戴着猫耳兜帽的少女，盘子里堆满了甜点。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_cafe.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "哇……柔软的蛋糕和浓郁奶油的绝妙搭配……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_joy.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她小口小口地吃着，眼睛亮晶晶的。然后，她的视线落在了你的盘子上。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "这个，是你自己摆的么？很漂亮呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你低下头。主菜、配菜和酱汁，不知什么时候，已经被你摆得整整齐齐。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "诶？啊，嗯……谢谢夸奖……？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（下意识就……）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（连我自己都没注意到的事。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……她却注意到了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 2 段 · 杀·人·魔",
+          "description": "",
+          "nextPage": "R2",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R2",
+      "title": "第 2 段 · 杀·人·魔",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "黄昏。健身房门口的长椅旁，你又遇见了戴猫耳兜帽的少女。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "啊啦。下午好，丰川同学。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "贵安。……听说 31A 要组乐队了？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "嗯。我们要重组 She is Legend——连██同学也答应了呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "你以前也组过乐队么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "没有哦，这是第一次。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她顿了一下。兜帽底下，传来一声很轻的笑。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "——嘻哈哈哈哈！！因为很好玩，所以老娘就加入了啊！！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "原来如此，连你也加入了呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "……你这家伙的反应可真平淡啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "老娘可是杀人魔啊——杀·人·魔！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_anger.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "嗯。那么，你在乐队里负责什么呢？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "……核嗓。老娘也是刚学会的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "——不对，为什么话题拐到这里来了！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_amazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（一个身体里，住着两个人。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_amazed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……而那时的我，一点也不觉得奇怪。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 3 段 · 两个人的秘密",
+          "description": "",
+          "nextPage": "R3",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R3",
+      "title": "第 3 段 · 两个人的秘密",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她在长椅上坐下，那双红色的眼睛盯着你看了很久。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "……你这家伙，对双重人格的接受程度也太高了吧？",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "嗯。因为我的心里，也有另一个自己。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "——两双眼睛，同时睁大了。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "……什么！？",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "——诶诶诶诶诶！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "啊，换回来了。……惊讶的时候，原来会是两个人一起惊讶么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "那个……我可以，喊丰川同学的名字么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "当然可以。……请多指教，██同学，还有██同学。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "嗯！请多指教哦，祥子同学……们？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_joy.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "这件事，就是我们之间的秘密呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那时候，我的心里还有另一个人。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……现在，却安静得什么也听不见了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 4 段 · 瞄准镜",
+          "description": "",
+          "nextPage": "R4",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R4",
+      "title": "第 4 段 · 瞄准镜",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "超市门口。大家比赛谁买的东西最让人吃惊，轮流拿给你看。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_mall_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴军帽的小女孩",
+          "text": "是带电的项圈！",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_mall.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/recall_karen/ch_q_littlejoy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "原来如此，是给宠物用的吧？……不过，谢谢你的心意。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "——好疯狂啊，这个画面。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TAMA",
+              "image": "res://images/story/recall_karen/ch_q_littlejoy.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "YUKI",
+              "image": "res://images/story/recall_karen/ch_y_amazed.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "下一个是我。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她拿出来的，是一个带着镜片的黑色装置。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "是瞄准镜。我选了一个在 FPS 游戏里见过的型号。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "……希望祥子同学会喜欢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "不过，这个对弓好像没什么作用……？能装在炽天使上么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女",
+          "text": "要试试看么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_paws.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她送我的，是给射手的礼物。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_mall_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_k_paws.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……后来，我有没有装上它呢。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（可怜同学……我是这样叫她的。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 5 段 · 箭",
+          "description": "",
+          "nextPage": "R5",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R5",
+      "title": "第 5 段 · 箭",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "防线上的街道，到处都是星癌体。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "咿呀哈——！！来多少都一样！越多越好！让老娘砍个痛快！！",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她挥舞着镰刀，一个人冲在了最前面。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "……！小心头顶！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/recall_karen/ch_s_serious.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "几只跳虫型星癌体从楼顶一跃而下，扑向冲得太靠前的她。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你的手比思考更快。弓弦响起——",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "利箭破空而出。星癌体还没落地，就被钉死在了外墙上。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "……哈。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_grudging.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（她冲在最前面的时候，我的箭在后面。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_grudging.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……原来，我是这样和她们并肩作战的。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 6 段 · 杀人美学",
+          "description": "",
+          "nextPage": "R6",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R6",
+      "title": "第 6 段 · 杀人美学",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "继续往深处推进。高架天桥的底下，倒挂着密密麻麻的跳虫。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "桥底下是我们的必经之路，把桥炸塌了会很麻烦。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/recall_karen/ch_y_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "——也就是说，目标是「只解决掉星癌体」呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……前路，就让我来开辟吧。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "拨弄琴弦，奏响乐章。这一次的箭雨，每一发都瞄准了要害。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "在空中划过金色轨迹的光箭，没有一支落空。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "哈，不赖嘛。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_grudging.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴猫耳兜帽的少女？",
+          "text": "这就是你的杀人美学吗——精准而优雅，不错、不错……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "诶，但是，这应该算是杀星癌体美学吧……？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "……你不用那么认真回答她也可以的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/recall_karen/ch_y_amazed.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（被一个自称杀人魔的人夸了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……却一点也不讨厌。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（可镰……那双红眼睛的主人，叫可镰。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "NEXT",
+          "text": "继续：第 7 段 · 杀戮如呼吸",
+          "description": "",
+          "nextPage": "R7",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "R7",
+      "title": "第 7 段 · 杀戮如呼吸",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "碎片一块块拼了回来。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "堆满甜点的盘子。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_cafe_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "黄昏的长椅，那句「杀·人·魔」，还有两个人的秘密。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_front_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "那只瞄准镜。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_mall_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "钉在墙上的箭。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_battle_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "戴猫耳兜帽的少女举起电子军人手册。兜帽的影子落下来，那双眼睛变成了红色。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_arena.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "朝仓可怜？",
+          "text": "杀戮如呼吸——！！",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_flash.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "KAREN",
+              "image": "res://images/story/recall_karen/ch_c_superiority.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……想起来了。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（31A 的主唱。爱吃甜点，第一次组乐队，会夸我摆的盘子。）",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（还有负责核嗓的杀人魔。嫌弃她的体能，却会夸我的箭。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（朝仓可怜。还有，可镰。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（你们两个，要一直这样吵吵闹闹下去啊。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……别像我一样，变得这么安静。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "MENU",
+          "text": "回到目录",
+          "description": "",
+          "nextPage": "INITIAL",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        },
+        {
+          "id": "END",
+          "text": "结束预览",
+          "description": "",
+          "nextPage": "END",
+          "rewards": {
+            "sense": "",
+            "senseAmount": 0,
+            "cardChoices": 0
+          }
+        }
+      ],
+      "characters": []
+    },
+    {
+      "id": "END",
+      "title": "结束",
+      "choicePrompt": "",
+      "background": "",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "预览结束。",
+          "portrait": "",
+          "background": "res://images/story/recall_karen/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ],
+      "choices": [],
+      "characters": []
+    }
+  ]
+}

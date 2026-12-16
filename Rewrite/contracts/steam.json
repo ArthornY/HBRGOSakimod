@@ -1,0 +1,9012 @@
+{
+  "workshop": "3799277911",
+  "manifest": "5504262439231215730",
+  "version": "1.4.0.15",
+  "cards": [
+    {
+      "id": "STRIKE_HBRGO_SAKI",
+      "pools": [
+        "31O",
+        "30A"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Basic",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [
+        "Strike"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DEFEND_HBRGO_SAKI",
+      "pools": [
+        "31O",
+        "30A"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [
+        "Defend"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STRONG_BEAT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Basic",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHANGE_HANDS_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "GUARD_STANCE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BREATH_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FINGER_ROLL_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AllEnemies",
+      "form": false,
+      "x": true,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TRANSPOSE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "POLYPHONY_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "UNACCOMPANIED_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Ancient",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ARMOR_PIERCE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COUNTERPOINT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DIMINUENDO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PIZZICATO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STACCATO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LEGATO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 2,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ANSWER_PHRASE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHORD_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TUTTI_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 3,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RITARDANDO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "keywords": [
+        "Retain"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RETROGRADE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FINALE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 3,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TUNING_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SFORZANDO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COLLAPSE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ACCOMPANIMENT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DUET_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CRESCENDO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FERMATA_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "IMPROVISATION_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CADENCE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FORTISSIMO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CADENZA_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SUBURI_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ISSEN_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHIBURI_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOKUTO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MUSOU_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REVERB_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MOMENTUM_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "KARATAKE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 3,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CLIMAX_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "WHOLE_NOTE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 2,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Retain"
+      ],
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ACCENT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "KIRIOTOSHI_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOSTENUTO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FUDOU_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 3,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SIGHT_READING_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MARCATO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ANTICIPATION_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DILIGENCE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SYMPHONY_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DESTINY_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ARRANGEMENT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 3,
+      "upgraded": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SWALLOW_REVERSAL_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SLIDE_STEP_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DRINK_TEA_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STRENGTHEN_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "QUICK_SWITCH_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "EXTREME_DODGE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUL_INTIMIDATION_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REST_TIME_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COLLECT_SOUL_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUL_BUFFER_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DOUBLE_ARMOR_BREAK_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COVERING_FIRE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RAPID_CHARGE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RED_CRIMSON_EXTRA_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MEMORY_CORRIDOR_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "OVERDRAW_MOVEMENT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MATCHA_PARFAIT_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "RandomEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "PER_TURN_CHARGE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FOCUSED_SHOT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "POWER_RELEASE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MAGIC_SWORD_SHARING_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TELEPORT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "YO_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_EXORCISM_ARROW_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "NEXT_TURN_ENERGY_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ROLL_BOOST_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_THUNDER_GALE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FRAGILE_DOUBLE_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HANGING_SHOT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PIERCING_SHOT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUL_HARVEST_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUL_EXPLOSION_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_CURSED_SCYTHE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "EXTRA_GAUGE_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BLADE_DANCE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": true,
+      "x": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STRONG_SHOT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_SAVIOR_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SELF_SACRIFICE_SLASH_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_MAID_CULTIVATION_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_FULL_BODY_SHOT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_REMINISCENCE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "QUICK_THINKING_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DESUWA_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SWITCHING_SLASH_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CONSECUTIVE_SLASH_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "AMNESIA_HBRGO_SAKI",
+      "pools": [
+        "Curse"
+      ],
+      "cost": -1,
+      "kind": "Curse",
+      "rarity": "Curse",
+      "target": "None",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Unplayable"
+      ],
+      "tags": [],
+      "upgraded": -1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "OVERWORK_HBRGO_SAKI",
+      "pools": [
+        "Status"
+      ],
+      "cost": 3,
+      "kind": "Status",
+      "rarity": "Status",
+      "target": "None",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 3,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ARMOR_BREAK_SOUL_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUL_FINISHER_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DP_SOUL_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_EVIL_EYE_TIDAL_SLASH_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RUIN_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RESISTANCE_BULWARK_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BREAK_INSIGHT_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SENSE_SHATTER_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BEYOND_PROTECTION_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MAGIC_SWORD_UNIVERSALITY_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHARGE_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHARGED_SHOT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DESTINED_ARROW_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SNIPER_MODE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SYNERGY_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "GODSPEED_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "WITH_ME_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LIVE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ARPEGGIO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": true,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_SHOOTING_STAR_SONG_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_HEART_FLUTTER_SLIDE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_DIVINE_CRAFT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_WILL_ACTIVATION_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TRAINING_TIME_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HASTE_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FATE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "NOT_AS_IT_SHOULD_BE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HER_SONG_IS_MY_SCREAM_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "6": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HALF_BODY_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": -1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "None",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Eternal",
+        "Innate",
+        "Retain",
+        "Unplayable"
+      ],
+      "tags": [],
+      "options": 7,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "MY_LEGEND_BEGINS_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "target": "AllEnemies"
+        },
+        "4": {
+          "x": true
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HELLO_WORLD_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "5": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "SAVIOR_GRAND_ENTRANCE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 8,
+      "effects": {
+        "2": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "WORLDS_FINEST_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "3": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "MORE_THAN_ONE_TRUTH_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "CRUSH_YOU_LIKE_A_BUG_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "2": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "SUMMER_GRASS_DREAM_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 6,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "2": {
+          "target": "AllEnemies"
+        },
+        "3": {
+          "x": true
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "BOOST_UP_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "3": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "BYAKKO_ROAR_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "PEACEFUL_MEMORIES_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "4": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HELLFIRE_BURN_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "FROZEN_MIST_MEOW_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "3": {
+          "cost": 0
+        },
+        "4": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "INNOCENT_REQUIEM_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "1": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "FRESH_DEATH_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyPlayer",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "2": {
+          "target": "AllAllies"
+        },
+        "4": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "WORLD_IS_MY_LABORATORY_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "WORLD_CONQUEST_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "ITS_NINJA_SHOWTIME_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "6": {
+          "add": "Retain"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "IMMORTAL_RECOLLECTION_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "1": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "STARS_GUIDE_YOU_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "ALL_ORDERS_CONFIRMED_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "None",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Unplayable"
+      ],
+      "tags": [],
+      "options": 7,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "TENGEN_BRILLIANT_MOVE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "PAINT_THE_WORLD_MY_COLOR_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "MAKE_A_CHANGE_KILL_YOURSELF_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "ALWAYS_KEEP_YOUR_CHIN_UP_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyAlly",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "1": {
+          "target": "AllAllies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "ACE_PLAYER_IS_NOT_ME_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "1": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "DIVE_AS_DEEP_AS_I_WANT_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 10,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 9
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "ELDEST_OSHIMA_IS_HERE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "NARCISSISM_IS_FINE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "1": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "YOUR_COMBAT_DELIVERY_IS_HERE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "1": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "ABSOLUTELY_NO_EFFORT_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": -1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain",
+        "Unplayable"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "1": {
+          "add": "Innate"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "OPEN_THE_LOCK_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "I_WILL_NOT_FALL_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "NOBLESSE_OBLIGE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 3,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 2
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "EXORCISING_STRING_RESOUND_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "6": {
+          "add": "Innate"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "WIND_FOREST_FIRE_MOUNTAIN_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        },
+        "5": {
+          "add": "Retain"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HARVEST_BOUNTIFUL_GRAINS_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "CUTE_IS_INVINCIBLE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "SLASH_IF_CLOSE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "AS_THE_YOUNG_LADY_COMMANDS_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "LET_ME_SHOW_YOU_CLASS_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 4,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 3
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "THIS_IS_MY_STAGE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyAlly",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "2": {
+          "target": "AllAllies",
+          "except": 3
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "LEAVE_ANY_BATTLEFIELD_TO_ME_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "LEGACY_FLASH_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "FOLLOW_BEHIND_ME_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "READY_STEADY_DIE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        },
+        "2": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "THERE_IS_ONLY_ONE_TRUTH_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        },
+        "2": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "REPENTANCE_TIME_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "None",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "NUMBERS_ARE_THE_SOURCE_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "None",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "WITNESS_MY_SUPREMACY_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 0
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "LOVE_CHARLOTTA_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": true,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "1": {
+          "target": "AllEnemies"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "MIMIC_DREAM_BUBBLE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "EHEHE_PERORO_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "NO_SELF_IN_DREAM_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "EAT_PASSERSBY_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ACCELERATION_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COMMUNICATION_MEETING_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ANON_AID_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "0": {
+          "cost": 1
+        },
+        "1": {
+          "add": "Innate"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "SWORDHEART_CLARITY_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CRIMSON_BLADE_FLOW_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOYO_AID_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "effects": {
+        "2": {
+          "cost": 1
+        },
+        "3": {
+          "add": "Innate"
+        },
+        "4": {
+          "add": "Retain"
+        }
+      },
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "I_ONLY_KNOW_WHAT_I_KNOW_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ALL_ROUNDER_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 3,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 3,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LOLI_FORM_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 3,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 3,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FATE_POINTS_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHARGE_BURST_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REAP_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REMOVE_DP_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LAST_STAND_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_SPECIAL_MEAL_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DAMAGE_TRANSFER_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DOUBLE_POWERS_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RECALL_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ENERGY_DRAIN_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MEDITATION_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "OVERCLOCK_UPGRADE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SWIFT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PROTAGONIST_PRIVILEGE_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DUAL_SWORDS_ENHANCEMENT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 2,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "form": true,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_ICE_FLOWER_THOUSAND_ARROWS_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 3,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 3,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MIMIC_MOONLIGHT_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "IMITATE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 3,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyAlly",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Ethereal",
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 3,
+      "upgradedKeywords": [
+        "Exhaust"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SAKURA_RAIN_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MAGIC_SWORD_ENHANCEMENT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FRAGILE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LOST_STAR_SONG_HBRGO_SAKI",
+      "pools": [
+        "Garden"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 7,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "options": 7,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "MAGIC_SWORD_LUCKY_SEVEN_OPENING_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Ancient",
+      "target": "AnyEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "UNFETTERED_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Ancient",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MAGIC_SWORD_LUCKY_SEVEN_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Attack",
+      "rarity": "Basic",
+      "target": "RandomEnemy",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MAGIC_SWORD_MODE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "keywords": [
+        "Retain",
+        "Exhaust"
+      ],
+      "limit": 0,
+      "block": false,
+      "library": false,
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHIHAYA_CLASSMATE_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 1,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ANOKO_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Power",
+      "rarity": "Basic",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": false,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REPTURE_BOW_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": -1,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": false,
+      "keywords": [],
+      "tags": [],
+      "upgraded": -1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REPTURE_DUAL_SWORDS_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": -1,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": false,
+      "keywords": [],
+      "tags": [],
+      "upgraded": -1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RAPTURE_SCYTHE_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": -1,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": false,
+      "keywords": [],
+      "tags": [],
+      "upgraded": -1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FEINT_HBRGO_SAKI",
+      "pools": [
+        "31O"
+      ],
+      "cost": 0,
+      "upgraded": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "form": false,
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": false,
+      "keywords": [],
+      "tags": [],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HIGH_SONG_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SHADOW_DANCE_SONG_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Power",
+      "rarity": "Token",
+      "target": "FriendlyPlayerOrPhantom",
+      "x": false,
+      "limit": 2,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BLUE_SKY_SONG_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Power",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 2,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LOST_DAYS_SONG_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Power",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 2,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STRENGTH_AMPLIFICATION_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COMMAND_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "OBSESSIVE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RETURN_TO_ME_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ALREADY_WEIGHTLESS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "EMBRACE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BINDING_REDEMPTION_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "OwnedPhantomOrEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "AS_IF_ATONING_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "JOYFUL_CAPTIVE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "READY_TO_GO_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DELIBERATION_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUL_IMPACT_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHARGE_UP_SLASH_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SACRIFICIAL_ATTACK_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PROOF_THROUGH_PAIN_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TOGETHER_AT_THE_END_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MEMORY_REFLUX_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "AWAITING_ECHO_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "EMBER_RECOVERY_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ECHO_SLASH_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STAND_ALONE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SHELTER_THE_AFTERIMAGE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PAIN_TRANSMISSION_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "STAND_IN_FRONT_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ACT_IN_YOUR_STEAD_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ARC_SWEEP_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LONE_ASSAULT_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "GATHER_WARMTH_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PRESS_ON_THROUGH_PAIN_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CHARGE_IN_RESERVE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PIERCE_THE_SILENCE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BORROWED_EDGE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "REFUSE_TO_LEAVE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SILENT_OFFERING_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "AWAITING_RETURN_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "IN_MY_NAME_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "UNBROKEN_REMNANT_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BORROW_LIFE_TOGETHER_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SCAR_LEDGER_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "BURY_YESTERDAY_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DEFY_FATE_STRIKE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": true,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ENDURING_AFTERIMAGE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DEVOUR_REMAINING_LIFE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PAIN_RESONANCE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LET_ME_BEAR_IT_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MADLY_INFATUATED_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SHAKE_THE_ABYSS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SCORCHING_IMPATIENCE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "COORDINATED_ATTACK_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SWEEP_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PUTTING_ON_AIRS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SOUND_OF_SILENCE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ENTRUST_TO_ME_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedBlock": true,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "CAST_EVERYTHING_ASIDE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOW_RIDICULOUS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "MERCY_AND_COMPASSION_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "AT_THE_BEGINNING_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FALLING_CONTINUALLY_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOLY_ONE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RESTLESS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "VISITING_PAIN_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "RAPID_CHARGING_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "NEVER_ENDING_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TRANSCEND_SELF_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "LINGERING_ON_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FAMILIARITY_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "IMMACULATE_DRESS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PAIN_OF_HELLFIRE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "UGLY_ENDING_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AllEnemies",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "TOWARD_THE_END_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "FINAL_SORROW_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "KILL_KISS_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DEATH_TO_YOU_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "WORLD_THAT_WILL_COME_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 3,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 3,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DEVOUT_PRAYER_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PUZZLE_PIECE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ALL_THINGS_IN_NATURE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PITCH_BLACK_ALLURE_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "OVERFLOWING_SORROW_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "OPEN_DESTINY_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "GLUTTONY_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "NOW_IS_THE_TIME_TO_REIGN_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 6,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 6,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "SHADOW_OF_DEATH_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "DISTANT_PRAYER_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Ancient",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "ECSTATIC_CORRIDOR_HBRGO_SAKI",
+      "pools": [
+        "30A"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Ancient",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Innate"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "PHANTOM_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": false,
+      "modifierGeneration": false
+    },
+    {
+      "id": "PHANTOM_FUSION_EFFECT_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": false,
+      "modifierGeneration": false
+    },
+    {
+      "id": "PHANTOM_KNOWLEDGE_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Shared"
+      ],
+      "cost": -1,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": false,
+      "keywords": [],
+      "tags": [],
+      "upgraded": -1,
+      "combatGeneration": false,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HOTARU_STRIKE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Basic",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [
+        "Strike"
+      ],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_DEFEND",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [
+        "Defend"
+      ],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_STIMULATE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "OwnedCannonOrEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_CHARGE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Basic",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ECHO",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_SALVO",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedTarget": "Self",
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_OVERCHARGE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_MY_HAPPINESS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_MY_COFFIN",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_UNENDING_CONTEST",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_SEE_YOU_AGAIN",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_MY_INDULGENCE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_DETONATION",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_RIFT_LIGHT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_KNOCK",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_REKINDLE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_RESONANT_FIRE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_HANDOFF",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_WARM_PALMS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_EXHALE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_COOLING_CYCLE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_LEANING_ON",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BURN_WARMTH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_WAIT_OPPORTUNITY",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "upgradedBlock": true,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BUOY",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ECHO_LOCATION",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_POCKET_SORT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_SIDE_BY_SIDE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_TRIPLE_SCARS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_DAWN_GAP",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_COUNT_SCARS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_CONVERGING_FRAGMENTS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_TRAILING_SILENCE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_FINGERTIP_HABIT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BREATHING_RHYTHM",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_HEART_WARMTH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_HESITATION_GAP",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_LAST_BREATH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_LOW_ECHO",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_LUCKY_FAVOR",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BENEATH_FRACTURE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_LIGHT_POINTS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_AWAIT_REPLY",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_WAKING_COMMAND",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_STILL_COVERED",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_CROSS_FRACTURE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ADD_LIGHT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_FIRST_BEATS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_TRUST_LIGHT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BLOODSTAINED_SCREEN",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "upgradedKeywords": [
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_THREE_BREATHS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_NEXT_PAGE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_INCOMPLETE_CHORD",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_TRIPLE_SILENCE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ECHOING_WOUNDS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_UNFADING_SCARS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 3,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_SCARS_POLYPHONY",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_REPLAY_PAIN",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BREATHING_SHELTER",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_SILENCE_HERE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 3,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_SIX_SENSE_REMNANTS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_TRACE_OLD_SCAR",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_MISSING_OUTLINE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ONLY_THIS_BEAT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_CERTAIN_VOICE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "upgradedKeywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BREATH_AFTER_MISS",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_GIVE_YOU_CHANCE",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_INHERIT_ANSWER",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 3,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_GIVE_YOU_WARMTH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_FOLLOW_TRAJECTORIES",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ONE_VOICE_ENOUGH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_FAREWELL_INERTIA",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Power",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_WARM_EMPTY_SEAT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_ECHOES_UNFINISHED",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Attack",
+      "rarity": "Rare",
+      "target": "AnyEnemy",
+      "x": true,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_EXTENDED_CODA",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Rare",
+      "target": "OwnedCannon",
+      "x": true,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_BEAT_APART",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_HELD_WARMTH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Attack",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 2,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_MOMENT_OF_CALM",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Common",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_VOICE_FROM_LIGHT",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "OwnedCannon",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_STEP_UPWARD",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_THIRD_KNOCK",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Power",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_UNCONSCIOUS_AIM",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Attack",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": true,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_UNTIL_DAWN",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 1,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "Self",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "HOTARU_GENTLE_TOUCH",
+      "pools": [
+        "Hotaru"
+      ],
+      "cost": 2,
+      "kind": "Skill",
+      "rarity": "Uncommon",
+      "target": "AnyEnemy",
+      "x": false,
+      "limit": 1,
+      "block": false,
+      "library": true,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 1,
+      "combatGeneration": true,
+      "modifierGeneration": true
+    },
+    {
+      "id": "KURA_RICE_BALL_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "AnyAlly",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": false,
+      "keywords": [
+        "Exhaust"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "PALLAS_CAT_DOLL_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": false,
+      "keywords": [
+        "Exhaust",
+        "Retain"
+      ],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "YINGXIA_FORMATION_CHOICE_HBRGO_SAKI",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": false,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": false,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HOTARU_SACRIFICE",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "MaxLevelOwnedCannon",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HOTARU_REDEMPTION",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 3,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "MaxLevelOwnedCannon",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 3,
+      "combatGeneration": true,
+      "modifierGeneration": false
+    },
+    {
+      "id": "HOTARU_CANNON_CHOICE_TOKEN",
+      "pools": [
+        "Deprecated"
+      ],
+      "cost": 0,
+      "kind": "Skill",
+      "rarity": "Token",
+      "target": "Self",
+      "x": false,
+      "limit": 0,
+      "block": false,
+      "library": true,
+      "keywords": [],
+      "tags": [],
+      "upgraded": 0,
+      "combatGeneration": false,
+      "modifierGeneration": false
+    }
+  ],
+  "RewardRelicTypes": [
+    "ELECTRONIC_SOLDIER_MANUAL",
+    "KETSU",
+    "SOUL_OF_ANCHOR",
+    "DEFLECTOR_PROTECTION",
+    "OVERCLOCK",
+    "RESTORATION_MOMENT",
+    "GUIDE_LITTLE_HAND",
+    "FEINT_LIKE_WIND",
+    "FLEETING_CLOUDS",
+    "SHIELD_LOCK",
+    "ELECTRONIC_SOLDIER_MANUAL_31O",
+    "MOMENT_OF_REIGN",
+    "BECOME_GOD_HBRGO_SAKI",
+    "HOTARU_ELECTRONIC_SOLDIER_MANUAL",
+    "MILLSAGE",
+    "HOTARU_IRIDESCENCE",
+    "METRONOME_THIRTY_ONE_O",
+    "MARK_OF_SEVEN",
+    "BONE_CHINA_TEACUP",
+    "SAKURA_SWORD_TASSEL",
+    "SCORE_OF_HARUHIKAGE",
+    "MUSIC_STAND",
+    "LETTER_ARRIVES_THIRTY_A",
+    "FORMER_FOES_THIRTY_A",
+    "CHECKMATE_THIRTY_A",
+    "TICKET_STUB_THIRTY_A",
+    "PHANTOMS_OF_BYGONE_DAYS_THIRTY_A",
+    "SHELTER_RATION_COUPON_THIRTY_A",
+    "CHEERS_BY_THE_SEA",
+    "KANATAS_HOMEWORK",
+    "GIFT_FROM_ABOVE",
+    "THE_LAST_STAGE",
+    "SMILING_PAN_KEYCHAIN",
+    "STREET_PIANO"
+  ],
+  "InternalRelicTypes": [
+    "FABRICATED_SOUL_OF_ANCHOR",
+    "THIRTY_A_COLLECTION",
+    "THIRTY_ONE_A_COLLECTION",
+    "THIRTY_ONE_B_COLLECTION",
+    "THIRTY_ONE_C_COLLECTION",
+    "THIRTY_ONE_D_COLLECTION",
+    "THIRTY_ONE_E_COLLECTION",
+    "THIRTY_ONE_F_COLLECTION",
+    "THIRTY_ONE_X_COLLECTION",
+    "THIRTY_G_COLLECTION_RELIC",
+    "TIGERS_MOUTH_SNACK_BOND",
+    "FAMILY_IS_LIKE_THIS_BOND",
+    "DEMON_KING_AND_FAMILIAR_BOND",
+    "CRY_CHIC_COLLECTION"
+  ],
+  "PotionTypes": [
+    "DP_POTION_HBRGO_SAKI",
+    "FRAGILE_POTION_HBRGO_SAKI"
+  ],
+  "powersTextKeys": [
+    "ACCELERATION_POWER",
+    "ACCENT_POWER",
+    "ACCOMPANIMENT_POWER",
+    "ADVANTAGE_DICE_POWER",
+    "ALL_ROUNDER_POWER",
+    "AMNESIA_DRAW_REDUCTION_POWER",
+    "ANGRY_IZUMI_YUKI_POWER",
+    "ANGRY_IZUMI_YUKI_TEMPORARY_STRENGTH_POWER",
+    "AOI_INVINCIBLE_SHIELD_POWER",
+    "AOI_MIRACLE_SHIELD_POWER",
+    "AWAITING_RETURN_POWER",
+    "BARREL_DEMISE_COUNTDOWN_POWER",
+    "BEYOND_PROTECTION_POWER",
+    "BLUE_SKY_GUARD_POWER",
+    "BLUE_SKY_POWER",
+    "BOOST_UP_EXTRA_TURN_POWER",
+    "BOOST_UP_FORM_DAMAGE_POWER",
+    "BOW_COUNTER_POWER",
+    "BREAK_INSIGHT_POWER",
+    "BREAK_POWER",
+    "CADENZA_POWER",
+    "CANON_FORM_POWER",
+    "CHARGE_IN_RESERVE_NEXT_TURN_POWER",
+    "CHARGE_POWER",
+    "CHARGE_UP_SLASH_NEXT_TURN_POWER",
+    "CHARLOTTA_ENGAGEMENT_RING_POWER",
+    "CHIBURI_POWER",
+    "CRIMSON_BLADE_FLOW_POWER",
+    "CRUSH_YOU_LIKE_A_BUG_REPLAY_POWER",
+    "CURL_UP_POWER",
+    "DAMAGE_TRANSFER_POWER",
+    "DEATH_SLUG_RESPAWN_POWER",
+    "DESTRUCTION_RATE_CAP_INCREASE_POWER",
+    "DESTRUCTION_RATE_POWER",
+    "DEVOUR_REMAINING_LIFE_POWER",
+    "DIAMOND_DP_CHECK_POWER",
+    "DISABLED_POWER",
+    "DODGE_GAIN_LOCKED_POWER",
+    "DODGE_POWER",
+    "DUAL_SWORDS_COUNTER_POWER",
+    "DUAL_SWORDS_ENHANCEMENT_POWER",
+    "DUET_POWER",
+    "EAT_PASSERSBY_POWER",
+    "ECSTATIC_CORRIDOR_POWER",
+    "ENDLESS_PHANTOM_POWER",
+    "ENDURING_AFTERIMAGE_POWER",
+    "ENERGY_DRAIN_POWER",
+    "EXORCISING_STRING_POWER",
+    "EXTREME_DODGE_ROLL_PENALTY_POWER",
+    "FAINTNESS_STORM_COUNTDOWN_POWER",
+    "FALLING_CONTINUALLY_POWER",
+    "FATE_POWER",
+    "FEINT_DAMAGE_REDIRECT_POWER",
+    "FEINT_MARK_POWER",
+    "FERMATA_POWER",
+    "FLAT_HAND_REVIVAL_POWER",
+    "FOCUSED_SHOT_POWER",
+    "FORTISSIMO_POWER",
+    "FRAGILE_POWER",
+    "GHOST_STATE_POWER",
+    "GODSPEED_POWER",
+    "HANGING_SHOT_POWER",
+    "HASTE_POWER",
+    "HBRGOSAKIMOD-ACCENT_POWER",
+    "HBRGOSAKIMOD-ACCOMPANIMENT_POWER",
+    "HBRGOSAKIMOD-ADVANTAGE_DICE_POWER",
+    "HBRGOSAKIMOD-AOI_INVINCIBLE_SHIELD_POWER",
+    "HBRGOSAKIMOD-AOI_MIRACLE_SHIELD_POWER",
+    "HBRGOSAKIMOD-BARREL_DEMISE_COUNTDOWN_POWER",
+    "HBRGOSAKIMOD-BEYOND_PROTECTION_POWER",
+    "HBRGOSAKIMOD-BOOST_UP_EXTRA_TURN_POWER",
+    "HBRGOSAKIMOD-BOOST_UP_FORM_DAMAGE_POWER",
+    "HBRGOSAKIMOD-BREAK_INSIGHT_POWER",
+    "HBRGOSAKIMOD-CADENZA_POWER",
+    "HBRGOSAKIMOD-CANON_FORM_POWER",
+    "HBRGOSAKIMOD-CHIBURI_POWER",
+    "HBRGOSAKIMOD-CRUSH_YOU_LIKE_A_BUG_REPLAY_POWER",
+    "HBRGOSAKIMOD-DESTRUCTION_RATE_CAP_INCREASE_POWER",
+    "HBRGOSAKIMOD-DIAMOND_DP_CHECK_POWER",
+    "HBRGOSAKIMOD-DODGE_POWER",
+    "HBRGOSAKIMOD-DUET_POWER",
+    "HBRGOSAKIMOD-EXORCISING_STRING_POWER",
+    "HBRGOSAKIMOD-FAINTNESS_STORM_COUNTDOWN_POWER",
+    "HBRGOSAKIMOD-FERMATA_POWER",
+    "HBRGOSAKIMOD-FORTISSIMO_POWER",
+    "HBRGOSAKIMOD-HASTE_POWER",
+    "HBRGOSAKIMOD-HBR_DP_DEFENSE_DOWN_POWER",
+    "HBRGOSAKIMOD-HBR_ENERGY_DEBT_POWER",
+    "HBRGOSAKIMOD-HBR_FAITH_POWER",
+    "HBRGOSAKIMOD-HBR_INTEL_POWER",
+    "HBRGOSAKIMOD-HBR_NEGATIVITY_POWER",
+    "HBRGOSAKIMOD-HBR_PROVOKE_POWER",
+    "HBRGOSAKIMOD-HBR_RECOVERY_DOWN_POWER",
+    "HBRGOSAKIMOD-HIGH_OCTAVE_POWER",
+    "HBRGOSAKIMOD-HOKUTO_POWER",
+    "HBRGOSAKIMOD-HOTARU_CONTEST_POWER",
+    "HBRGOSAKIMOD-HOTARU_CONTEST_REDEMPTION_POWER",
+    "HBRGOSAKIMOD-HOTARU_CONTEST_SACRIFICE_POWER",
+    "HBRGOSAKIMOD-HOTARU_DAMAGE_AMPLIFICATION_POWER",
+    "HBRGOSAKIMOD-HOTARU_ECHO_LOCATION_POWER",
+    "HBRGOSAKIMOD-HOTARU_MY_COFFIN_POWER",
+    "HBRGOSAKIMOD-HOTARU_MY_HAPPINESS_POWER",
+    "HBRGOSAKIMOD-HOTARU_MY_INDULGENCE_POWER",
+    "HBRGOSAKIMOD-HOTARU_OVERCHARGE_POWER",
+    "HBRGOSAKIMOD-HOTARU_SEE_YOU_AGAIN_POWER",
+    "HBRGOSAKIMOD-HOTARU_SIDE_BY_SIDE_POWER",
+    "HBRGOSAKIMOD-HOTARU_TURN_DAMAGE_AMPLIFICATION_POWER",
+    "HBRGOSAKIMOD-HOTARU_WAIT_OPPORTUNITY_POWER",
+    "HBRGOSAKIMOD-IMPROVISATION_POWER",
+    "HBRGOSAKIMOD-ITS_MYGO_PROTECTION_POWER",
+    "HBRGOSAKIMOD-KIRIOTOSHI_POWER",
+    "HBRGOSAKIMOD-KOZUE_SPIRIT_POWER",
+    "HBRGOSAKIMOD-LOST_STAR_SONG_SUPPORT_POWER",
+    "HBRGOSAKIMOD-MAGIC_SWORD_UNIVERSALITY_POWER",
+    "HBRGOSAKIMOD-MARIA_REPENTANCE_POWER",
+    "HBRGOSAKIMOD-MATCHA_DEFERRED_DP_RECOVERY_POWER",
+    "HBRGOSAKIMOD-MATSUOKA_BLOW_AWAY_POWER",
+    "HBRGOSAKIMOD-MINDS_EYE_POWER",
+    "HBRGOSAKIMOD-MINORI_NEXT_TURN_ENERGY_DEBT_POWER",
+    "HBRGOSAKIMOD-MOMENTUM_MARK_POWER",
+    "HBRGOSAKIMOD-MOONLIGHT_REPLAY_POWER",
+    "HBRGOSAKIMOD-MUSOU_POWER",
+    "HBRGOSAKIMOD-MUUA_I_WILL_NOT_FALL_POWER",
+    "HBRGOSAKIMOD-MY_LEGEND_NEXT_ATTACK_DOUBLE_POWER",
+    "HBRGOSAKIMOD-MY_LEGEND_NEXT_ATTACK_POWER",
+    "HBRGOSAKIMOD-NARARA_GIVE_YOU_POWER",
+    "HBRGOSAKIMOD-NARARA_LAYERED_DP_POWER",
+    "HBRGOSAKIMOD-NARARA_LAYERED_HP_POWER",
+    "HBRGOSAKIMOD-NARARA_NULLIFICATION_POWER",
+    "HBRGOSAKIMOD-NARARA_OVERWORK_POWER",
+    "HBRGOSAKIMOD-NARARA_PRESSURE_POWER",
+    "HBRGOSAKIMOD-NIINA_MAKEUP_POWER",
+    "HBRGOSAKIMOD-NIINA_NEXT_DESTRUCTION_POWER",
+    "HBRGOSAKIMOD-PHANTOM_CARD_UPGRADE_BENEFIT_POWER",
+    "HBRGOSAKIMOD-PHANTOM_DAMAGE_INHERITANCE_POWER",
+    "HBRGOSAKIMOD-PHANTOM_DRAW_BENEFIT_POWER",
+    "HBRGOSAKIMOD-PHANTOM_HAND_CAPACITY_POWER",
+    "HBRGOSAKIMOD-PHANTOM_MAX_ENERGY_BENEFIT_POWER",
+    "HBRGOSAKIMOD-PHANTOM_NO_EXHAUST_POWER",
+    "HBRGOSAKIMOD-PHANTOM_TENDER_BENEFIT_POWER",
+    "HBRGOSAKIMOD-PILLAR_OVERDRIVE_DETECTION_POWER",
+    "HBRGOSAKIMOD-POLYPHONY_POWER",
+    "HBRGOSAKIMOD-PROTECTIVE_CHARM_POWER",
+    "HBRGOSAKIMOD-PSEUDO_SPACE_WARP_POWER",
+    "HBRGOSAKIMOD-ROLL_BONUS_POWER",
+    "HBRGOSAKIMOD-SAVIOR_GRAND_ENTRANCE_POWER",
+    "HBRGOSAKIMOD-SCREAM_BLOCK_BOOST_POWER",
+    "HBRGOSAKIMOD-SIX_SENSE_GENTLENESS_POWER",
+    "HBRGOSAKIMOD-SIX_SENSE_LEADERSHIP_POWER",
+    "HBRGOSAKIMOD-SIX_SENSE_MENTAL_STRENGTH_POWER",
+    "HBRGOSAKIMOD-SKULL_FEATHER_PHANTOM_TURN_BENEFIT_POWER",
+    "HBRGOSAKIMOD-SOSTENUTO_POWER",
+    "HBRGOSAKIMOD-SPIRIT_TALISMAN_POWER",
+    "HBRGOSAKIMOD-SUMMER_GRASS_GHOST_PATH_POWER",
+    "HBRGOSAKIMOD-SYMPHONY_POWER",
+    "HBRGOSAKIMOD-TRANSPOSE_POWER",
+    "HBRGOSAKIMOD-TUNING_BOW_POWER",
+    "HBRGOSAKIMOD-TUNING_DUAL_POWER",
+    "HBRGOSAKIMOD-UNACCOMPANIED_POWER",
+    "HBRGOSAKIMOD-VRITIKA_CALCULATION_POWER",
+    "HBRGOSAKIMOD-WILD_DANCE_BOW_POWER",
+    "HBRGOSAKIMOD-WILD_DANCE_DUAL_POWER",
+    "HBRGO_PHANTOM_ESCAPE_ARTIST",
+    "HBRGO_PHANTOM_ESCAPE_INTENT",
+    "HBR_ATTACK_DOWN_POWER",
+    "HBR_ATTACK_UP_POWER",
+    "HBR_BIND_POWER",
+    "HBR_COMBO_LARGE_POWER",
+    "HBR_COMBO_MEDIUM_POWER",
+    "HBR_COMBO_SMALL_POWER",
+    "HBR_CONFUSION_POWER",
+    "HBR_CONTINUOUS_DAMAGE_POWER",
+    "HBR_CONTINUOUS_DP_DAMAGE_POWER",
+    "HBR_DEFENSE_DOWN_POWER",
+    "HBR_DEFENSE_UP_POWER",
+    "HBR_DP_DEFENSE_DOWN_POWER",
+    "HBR_ENEMY_CHARGE_POWER",
+    "HBR_ENERGY_DEBT_POWER",
+    "HBR_ENERGY_DRAIN_POWER",
+    "HBR_ETERNAL_VOW_POWER",
+    "HBR_FAITH_POWER",
+    "HBR_FIXED_HARDENED_SHELL",
+    "HBR_FIXED_HARD_TO_KILL",
+    "HBR_ILLUSION_POWER",
+    "HBR_IMPRISON_POWER",
+    "HBR_INTEL_POWER",
+    "HBR_MORALE_POWER",
+    "HBR_NEGATIVITY_POWER",
+    "HBR_PROVOKE_POWER",
+    "HBR_RECOVERY_DOWN_POWER",
+    "HBR_SPIRIT_DOWN_POWER",
+    "HBR_STUN_POWER",
+    "HBR_VIRUS_POWER",
+    "HBR_WISDOM_DOWN_POWER",
+    "HIGH_DIMENSIONAL_SHELL_POWER",
+    "HIGH_OCTAVE_POWER",
+    "HIGH_SONG_POWER",
+    "HOKUTO_POWER",
+    "HOTARU_BREATHING_RHYTHM_POWER",
+    "HOTARU_BREATHING_SHELTER_POWER",
+    "HOTARU_BREATH_AFTER_MISS_POWER",
+    "HOTARU_CANNON_DAMAGE_MULTIPLIER",
+    "HOTARU_CERTAIN_VOICE_POWER",
+    "HOTARU_CONTEST_POWER",
+    "HOTARU_CONTEST_REDEMPTION_POWER",
+    "HOTARU_CONTEST_SACRIFICE_POWER",
+    "HOTARU_CONVERGING_FRAGMENTS_POWER",
+    "HOTARU_DAMAGE_AMPLIFICATION_POWER",
+    "HOTARU_ECHO_LOCATION_POWER",
+    "HOTARU_FAREWELL_INERTIA_POWER",
+    "HOTARU_FINAL_CANNON_SOUL",
+    "HOTARU_FINGERTIP_HABIT_POWER",
+    "HOTARU_FIRST_BEATS_POWER",
+    "HOTARU_INCOMPLETE_CHORD_POWER",
+    "HOTARU_INHERIT_ANSWER_POWER",
+    "HOTARU_LINGERING_ECHO_POWER",
+    "HOTARU_LUCKY_FAVOR_POWER",
+    "HOTARU_MY_COFFIN_POWER",
+    "HOTARU_MY_HAPPINESS_POWER",
+    "HOTARU_MY_INDULGENCE_POWER",
+    "HOTARU_ONLY_THIS_BEAT_POWER",
+    "HOTARU_OVERCHARGE_POWER",
+    "HOTARU_SEE_YOU_AGAIN_POWER",
+    "HOTARU_SIDE_BY_SIDE_POWER",
+    "HOTARU_SIX_SENSE_REMNANTS_POWER",
+    "HOTARU_STILL_COVERED_POWER",
+    "HOTARU_THIRD_KNOCK_POWER",
+    "HOTARU_THREE_BREATHS_POWER",
+    "HOTARU_TRACE_OLD_SCAR_POWER",
+    "HOTARU_TRAILING_SILENCE_POWER",
+    "HOTARU_TRIPLE_SILENCE_POWER",
+    "HOTARU_TURN_DAMAGE_AMPLIFICATION_POWER",
+    "HOTARU_UNFADING_SCARS_POWER",
+    "HOTARU_UNTIL_DAWN_POWER",
+    "HOTARU_WAIT_OPPORTUNITY_POWER",
+    "HOTARU_WAKING_COMMAND_POWER",
+    "ICHIGO_NEXT_TURN_ENERGY_PENALTY_POWER",
+    "IMMACULATE_DRESS_POWER",
+    "IMPROVISATION_POWER",
+    "IN_MY_NAME_POWER",
+    "ITS_MYGO_PROTECTION_POWER",
+    "I_ONLY_KNOW_WHAT_I_KNOW_POWER",
+    "KILL_KISS_FUSION_POWER",
+    "KIRIOTOSHI_POWER",
+    "KOZUE_SPIRIT_POWER",
+    "KOZUE_SPIRIT_SHELL_POWER",
+    "LAST_STAND_POWER",
+    "LET_ME_BEAR_IT_POWER",
+    "LINGERING_LIFE_POWER",
+    "LOLI_FORM_POWER",
+    "LOST_MELODY_POWER",
+    "LOST_STAR_SONG_SUPPORT_POWER",
+    "MAGIC_SWORD_ENHANCEMENT_POWER",
+    "MAGIC_SWORD_MODE_POWER",
+    "MAGIC_SWORD_SHARING_POWER",
+    "MAGIC_SWORD_UNIVERSALITY_POWER",
+    "MAID_CULTIVATION_POWER",
+    "MARIA_REPENTANCE_POWER",
+    "MATCHA_DEFERRED_DP_RECOVERY_POWER",
+    "MATSUOKA_BLOW_AWAY_POWER",
+    "MEMORY_REFLUX_POWER",
+    "MIDSUMMER_HELL_CURSE_POWER",
+    "MIMIC_REMINISCENCE_TEMPORARY_DEXTERITY_POWER",
+    "MIMIC_REMINISCENCE_TEMPORARY_STRENGTH_POWER",
+    "MINDS_EYE_POWER",
+    "MINORI_NEXT_TURN_ENERGY_DEBT_POWER",
+    "MOMENTUM_MARK_POWER",
+    "MOONLIGHT_REPLAY_POWER",
+    "MUSOU_POWER",
+    "MUUA_I_WILL_NOT_FALL_POWER",
+    "MY_LEGEND_NEXT_ATTACK_DOUBLE_POWER",
+    "MY_LEGEND_NEXT_ATTACK_POWER",
+    "NARARA_GIVE_YOU_POWER",
+    "NARARA_LAYERED_DP_POWER",
+    "NARARA_LAYERED_HP_POWER",
+    "NARARA_NULLIFICATION_POWER",
+    "NARARA_OVERWORK_POWER",
+    "NARARA_PRESSURE_POWER",
+    "NARARA_SLEEPING_POWER",
+    "NEXT_CRITICAL_SUCCESS_POWER",
+    "NEXT_ROLL_BONUS_POWER",
+    "NIINA_MAKEUP_POWER",
+    "NIINA_NEXT_DESTRUCTION_POWER",
+    "NORMAL_STATE_POWER",
+    "NOT_OVER_YET_POWER",
+    "NO_SELF_IN_DREAM_POWER",
+    "NO_SELF_IN_DREAM_TEMPORARY_STRENGTH_POWER",
+    "PAIN_OF_HELLFIRE_POWER",
+    "PAIN_RESONANCE_POWER",
+    "PARTIAL_DERIVATIVE_SHIELD_POWER",
+    "PERMANENT_BREAK_POWER",
+    "PER_TURN_CHARGE_POWER",
+    "PHANTOM_ATTACK_TO_BLOCK_POWER",
+    "PHANTOM_CARD_UPGRADE_BENEFIT_POWER",
+    "PHANTOM_DAMAGE_INHERITANCE_POWER",
+    "PHANTOM_DEFERRED_BLOCK_POWER",
+    "PHANTOM_DRAW_BENEFIT_POWER",
+    "PHANTOM_FAMILIARITY_POWER",
+    "PHANTOM_HAND_CAPACITY_POWER",
+    "PHANTOM_HIGH_DIMENSIONAL_SHELL_POWER",
+    "PHANTOM_MAX_ENERGY_BENEFIT_POWER",
+    "PHANTOM_NEXT_ATTACK_ALL_ENEMIES_POWER",
+    "PHANTOM_NEXT_ATTACK_BONUS_SEGMENTS_POWER",
+    "PHANTOM_NEXT_ATTACK_DOUBLE_POWER",
+    "PHANTOM_NEXT_TURN_STRENGTH_LOSS_POWER",
+    "PHANTOM_NO_EXHAUST_POWER",
+    "PHANTOM_POLLUTION_POWER",
+    "PHANTOM_POWER",
+    "PHANTOM_TEMPORARY_LEVEL_POWER",
+    "PHANTOM_TENDER_BENEFIT_POWER",
+    "PHASE_WARP_POWER",
+    "PILLAR_OVERDRIVE_DETECTION_POWER",
+    "POLYPHONY_POWER",
+    "POWER_RELEASE_POWER",
+    "PREPARATION_POWER",
+    "PROOF_THROUGH_PAIN_POWER",
+    "PROTAGONIST_PRIVILEGE_POWER",
+    "PROTECTIVE_CHARM_POWER",
+    "PSEUDO_SPACE_WARP_POWER",
+    "QUICK_SWITCH_POWER",
+    "RAPTURE_SCYTHE_POWER",
+    "REFUSE_TO_LEAVE_POWER",
+    "REPTURE_BOW_POWER",
+    "REPTURE_DUAL_SWORDS_POWER",
+    "ROLL_BONUS_POWER",
+    "SAKURA_RAIN_POWER",
+    "SAVIOR_GRAND_ENTRANCE_POWER",
+    "SCREAM_BLOCK_BOOST_POWER",
+    "SHADOW_DANCE_EXTRA_TURN_POWER",
+    "SHADOW_DANCE_TEMPORARY_STRENGTH_POWER",
+    "SHIELD_LOCK_POWER",
+    "SHRIMP_RUNAWAY_POWER",
+    "SILENT_OFFERING_POWER",
+    "SING_TOGETHER_POWER",
+    "SIX_SENSE_COMBAT_POWER",
+    "SIX_SENSE_GENTLENESS_POWER",
+    "SIX_SENSE_LEADERSHIP_POWER",
+    "SIX_SENSE_MENTAL_STRENGTH_POWER",
+    "SIX_SENSE_RESISTANCE_POWER",
+    "SKULL_FEATHER_PHANTOM_TURN_BENEFIT_POWER",
+    "SKULL_FEATHER_POWER",
+    "SKULL_FEATHER_REVIVAL_POWER",
+    "SKULL_FEATHER_TURN_PENALTY_POWER",
+    "SNIPER_MODE_POWER",
+    "SOSTENUTO_POWER",
+    "SPIRIT_TALISMAN_POWER",
+    "STRENGTHEN_POWER",
+    "STRONGEST_SHIELD_POWER",
+    "SUMMER_GRASS_GHOST_PATH_POWER",
+    "SWIFT_POWER",
+    "SWORDHEART_CLARITY_POWER",
+    "SWORDHEART_POWER",
+    "SYMPHONY_POWER",
+    "SYNERGY_POWER",
+    "THIRTY_ONE_A_YUKI_DEBUFF_POWER",
+    "TINY_MOMENTS_POWER",
+    "TOUR_GUIDE_POWER",
+    "TRAINING_TIME_POWER",
+    "TRANSPOSE_POWER",
+    "TUNING_BOW_POWER",
+    "TUNING_DUAL_POWER",
+    "UNACCOMPANIED_POWER",
+    "UNBROKEN_REMNANT_POWER",
+    "UNFETTERED_POWER",
+    "VRITIKA_CALCULATION_POWER",
+    "WILD_DANCE_BOW_POWER",
+    "WILD_DANCE_DUAL_POWER",
+    "YINGXIA_REGENERATION_FORMATION_POWER"
+  ],
+  "monstersTextKeys": [
+    "ABYSS_KNOCKER",
+    "ABYSS_KNOCKER_KILLER",
+    "ARACHNE_LINE",
+    "BALB_FLEA",
+    "BARREL_WALKER",
+    "BIGOTRY_GATE",
+    "CAT_HORN",
+    "CAT_HORN_KILLER",
+    "CLAY_KNOCKER",
+    "COROLLA_KNIFE",
+    "CREST_HOPPER",
+    "CREST_HOPPER_KILLER",
+    "CROW_HORSE",
+    "DARK_KNOCKER_KILLER",
+    "DEATH_SLUG",
+    "DIAMOND_EYEBALL",
+    "FLAT_HAND",
+    "GIRAFFE_HALO",
+    "GOLD_HOPPER",
+    "HBRGO_SAKI_MOD_MONSTER_HOTARU_ABSOLUTION_CANNON",
+    "HBRGO_SAKI_MOD_MONSTER_HOTARU_COFFIN_CANNON",
+    "HBRGO_SAKI_MOD_MONSTER_HOTARU_CONTEST_CANNON",
+    "HBRGO_SAKI_MOD_MONSTER_HOTARU_FINAL_CANNON",
+    "HBRGO_SAKI_MOD_MONSTER_HOTARU_HAPPINESS_CANNON",
+    "HBRGO_SAKI_MOD_MONSTER_HOTARU_LONGING_CANNON",
+    "HEAL_HOPPER",
+    "HOTARU_ABSOLUTION_CANNON",
+    "HOTARU_COFFIN_CANNON",
+    "HOTARU_CONTEST_CANNON",
+    "HOTARU_FINAL_CANNON",
+    "HOTARU_HAPPINESS_CANNON",
+    "HOTARU_LONGING_CANNON",
+    "IVORY_SCOOPER",
+    "KNOCKER",
+    "MARIONETTE",
+    "MARIONETTE_KILLER",
+    "MOL_ARMS",
+    "NARARA_SHIBA_BOSS_MONSTER",
+    "NEEDLE_BIRD",
+    "OCTOPUS_TAIL",
+    "OCTOPUS_TAIL_KILLER",
+    "PILE_GOLEM_EDGE",
+    "PILLAR_GUARDIAN",
+    "RED_CRIMSON",
+    "RED_CRIMSON_BOSS_MONSTER",
+    "SHRIMP_CRAB",
+    "SKULL_FEATHER",
+    "SLIMY_SERPENT",
+    "SMALL_HOPPER",
+    "TARGET_WIRE_FRAME",
+    "TARGET_WIRE_FRAME_KILLER",
+    "TEZUKA_SAKI",
+    "TRI_CLAW",
+    "WIRE_SLASHER"
+  ],
+  "encountersTextKeys": [
+    "ABYSS_KNOCKER_ELITE",
+    "ABYSS_KNOCKER_KILLER_ELITE",
+    "ARACHNE_LINE_BOSS",
+    "BALB_FLEA_AND_TRI_CLAW_WEAK",
+    "BARREL_WALKER_BOSS",
+    "BIGOTRY_GATES_NORMAL",
+    "BIGOTRY_GATE_AND_COROLLA_KNIVES_NORMAL",
+    "BIGOTRY_GATE_AND_MARIONETTE_KILLERS_NORMAL",
+    "BIGOTRY_GATE_SQUAD_NORMAL",
+    "BIGOTRY_GATE_WEAK",
+    "CAT_HORNS_NORMAL",
+    "CAT_HORN_KILLERS_NORMAL",
+    "CAT_HORN_KILLER_WITH_HEALERS_NORMAL",
+    "COROLLA_KNIFE_AND_TRI_CLAW_WEAK",
+    "COROLLA_KNIFE_SQUAD_NORMAL",
+    "COROLLA_KNIVES_NORMAL",
+    "CREST_HOPPER_KILLERS_NORMAL",
+    "CREST_HOPPER_KILLER_AND_MARIONETTES_NORMAL",
+    "CREST_HOPPER_KILLER_WEAK",
+    "CREST_HOPPER_SWARM_NORMAL",
+    "CREST_HOPPER_WEAK",
+    "CREST_HOPPER_WITH_HEALERS_NORMAL",
+    "CROW_HORSE_BOSS",
+    "DARK_KNOCKER_KILLERS_NORMAL",
+    "DARK_KNOCKER_KILLER_AND_MARIONETTES_NORMAL",
+    "DARK_KNOCKER_KILLER_SQUAD_NORMAL",
+    "DARK_KNOCKER_KILLER_WEAK",
+    "DEATH_SLUG_BOSS",
+    "DIAMOND_EYEBALL_BOSS",
+    "FLAT_HAND_BOSS",
+    "GIRAFFE_HALO_ELITE",
+    "GOLD_OMEN_WEAK",
+    "HBRGO_ACT_ONE_SET",
+    "IVORY_SCOOPER_BOSS",
+    "KILLER_TRAINING_SQUAD_NORMAL",
+    "KNOCKERS_ELITE",
+    "KNOCKERS_WITH_HEALER_NORMAL",
+    "MARIONETTES_WITH_HEALER_NORMAL",
+    "MARIONETTE_AND_CAT_HORNS_NORMAL",
+    "MARIONETTE_KILLERS_WEAK",
+    "MARIONETTE_KILLER_AND_CAT_HORNS_NORMAL",
+    "MARIONETTE_KILLER_WEAK",
+    "MARIONETTE_WEAK",
+    "MOL_ARMS_AND_TRI_CLAW_NORMAL",
+    "MOL_ARMS_PAIR_NORMAL",
+    "NARARA_SHIBA_BOSS",
+    "NEEDLE_BIRD_ELITE",
+    "OCTOPUS_TAILS_NORMAL",
+    "OCTOPUS_TAIL_KILLERS_NORMAL",
+    "OCTOPUS_TAIL_SQUAD_NORMAL",
+    "PILE_GOLEM_EDGE_ELITE",
+    "PILLAR_GUARDIAN_BOSS",
+    "RED_CRIMSON_BOSS",
+    "SHRIMP_CRABS_ELITE",
+    "SKULL_FEATHER_BOSS",
+    "SLIMY_SERPENT_ELITE",
+    "SMALL_HOPPERS_NORMAL",
+    "SMALL_HOPPERS_WEAK",
+    "TARGET_WIRE_FRAMES_NORMAL",
+    "TARGET_WIRE_FRAME_KILLER_ELITE",
+    "TARGET_WIRE_FRAME_SQUAD_NORMAL",
+    "TEZUKA_SAKI_BOSS",
+    "TRI_CLAW_AND_BALB_FLEAS_NORMAL",
+    "WIRE_SLASHERS_NORMAL"
+  ],
+  "eventsTextKeys": [
+    "COLORFUL_PHILOSOPHERS",
+    "HBRGO_NARARA_PREPARATION",
+    "HBRGO_SAKI_MOD_EVENT_CAFE_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_CINEMA_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_DOOR_AJAR_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_GYM_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_INSIDETHEDOOR_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_JOINING_CEREMONY_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_LIBRARY_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_NARVY_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_STUDIO_HBRGO_SAKI",
+    "HBRGO_SAKI_MOD_EVENT_THEBEGINNING_HBRGO_SAKI",
+    "UI"
+  ],
+  "sha256": {
+    "HBRGOSakiMod.dll": "0ce1427248520457bf3dafe1b5cde77d625bffd326a5268bbc4882106041f218",
+    "HBRGOSakiMod.json": "76c9494d97f43f7ebe3a5248ce6fc84e1ccfcdee6fb49275d081010e4b0e5381",
+    "HBRGOSakiMod.pck": "005144e7f5ecc693e91883a47d7d6e4accf49138b2e43ff267eb6b9631b8fd14",
+    "HBRGOSakiMod.pdb": "5b524b08dd8a9a67097b883b26675d68e6008e908bc04738453b3f80d087c6b6"
+  }
+}

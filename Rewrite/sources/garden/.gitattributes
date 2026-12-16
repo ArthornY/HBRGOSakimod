@@ -1,0 +1,2 @@
+# Preserve the original bytes from Studio, including CRLF in production files.
+** -text whitespace=cr-at-eol

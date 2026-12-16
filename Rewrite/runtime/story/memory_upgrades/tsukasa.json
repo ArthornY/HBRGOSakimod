@@ -1,0 +1,1293 @@
+{
+  "schemaVersion": 1,
+  "characterId": "tsukasa",
+  "presentation": {
+    "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_dream.png",
+    "dialogueStyle": "original",
+    "choicePortrait": "res://images/story/memory_upgrades/recall_tsukasa/saki_choice.png",
+    "thoughtPortrait": "",
+    "portraitLayout": {
+      "x": 46,
+      "y": 672,
+      "size": 184,
+      "imageScale": 1,
+      "imageOffsetX": 0,
+      "imageOffsetY": 0
+    }
+  },
+  "segments": [
+    {
+      "level": 1,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "教室里，问答课正进行到一半。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_school_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "大屏幕上亮着一道离谱的题目——「请回答教官最喜欢的酒的牌子」。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_school.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "轮到你们这一组了。身旁的金色长发少女胸有成竹地站了起来。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.7
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "真没办法。看样子，该我出场了呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_superiority.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "诶？你已经知道答案了么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "那当然。毕竟，我可是情报员啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_bravado.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "这个问题看似无理，其实处处有迹可循。抓住这些蛛丝马迹，正是情报员的职责。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_serious.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "加油，██同学！（小声）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "……！是嘛……你一直在鼓励我、一直相信着我啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "那我就更不能输了呢。答案是——鬼杀！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_bravado.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "讲台上的教官",
+          "text": "才不是这么穷酸的牌子啊！？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "金色长发的少女",
+          "text": "……那么，Strong Zero。朝日。三得利？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_school.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_upset.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "讲台上的教官",
+          "text": "全、都、不、对！！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……一道题都没答对。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_school_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_upset.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（可她每说出一个答案，都那么认真。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（「情报员」……她是这样称呼自己的。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "午饭时间。你和自称情报员的少女，坐在同一张桌子前。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_terrace_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "你和██前辈会做出那样的选择，一定有属于你们的内情吧。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_terrace.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "能靠自己的力量，完成自己想做的事——我觉得，这是非常了不起的事情。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_littlejoy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "不光光只是「自己的力量」哦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "粉色的身影，在脑海中一闪而过。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_littlejoy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……能相信的人，从来都不止有自己。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "原来如此呢。……这句话，我会牢记于心的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_littlejoy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "也许以后……我也会有需要拜托你帮忙的事情呢。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_tight.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "诶？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "没什么哦。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_tight.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那时候，她没有把话说完。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_terrace_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_tight.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（可后来……她真的来拜托我了。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "图书馆。高高的书架，一直排到了天花板。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_library_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "居然这么近……为什么你能找到入口？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_library.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "诶？电子军人手册上不是有地图么？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "咕，完全就是情报员会说的台词……！好不甘心！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_upset.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她压低了声音，说出了来这里的真正目的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_sad.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "我的妈妈，是炽天使研究所的所长。……有一天，他们突然告诉我，她意外去世了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "是什么事故都不肯说。就连遗体……都不让我去看。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_sadclosed.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "她掏出一条项链。那是妈妈留给她的、唯一的东西。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……我会帮忙的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "分享秘密、一起探寻真相——我们就是「共犯」。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "好厉害……！是一起昧着良心、丢下同伴偷吃午饭的共犯！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_joy.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……不是那个意思！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（那条项链，在灯光下闪了一下。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_library_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_joy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……原来那一天，我答应过她。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "热气氤氲的澡堂。你、粉色的身影，还有自称情报员的少女，泡在同一池热水里。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "如果可以的话……我希望这位前辈，也成为我的「共犯」。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_bath.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉发少女",
+          "text": "共犯……诶！？祥祥又跟别的女孩子签订奇怪的契约了！？",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "你伸出手，轻轻弹了一下她的额头。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉发少女",
+          "text": "呀啊！好痛~！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "我根本没用力。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "话题转到了「神盾之塔」。金发少女的眉头忽然紧皱，下意识地抱紧了自己的手臂。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "……奇怪。明明是没听过、没见过的地方，脑海里却好像能出现画面……",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "水面下，你轻轻握住了她的手。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "……谢谢——啊。我想起来了。那是……妈妈工作的地方！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（明明不记得，却会忽然想起来。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……和现在的我，一模一样。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "31A 的宿舍里，不知是谁先提起了生日的话题。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_eve_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "诶？不是哦，我的生日是在 2 月 14 日来着。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_eve.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_neutral.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "——和你，是同一天。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "我和你……居然还有这样的相同之处……！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_eve.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "我怎么感觉你们的相同之处，其实还蛮多的。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_y_sigh.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "自称情报员的少女",
+          "text": "以前收到的生日礼物，好像很多都是巧克力来着。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_y_sigh.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_littlejoy.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "戴眼镜的发型很危险的少女",
+          "text": "完全就是把情人节的巧克力，也当成生日礼物送你了啊。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（同一天出生。一样在追着想不起来的过去。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_eve_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "YUKI",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_y_sigh.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            },
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_littlejoy.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……相同之处，确实很多呢。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（东城同学……我是这样叫她的。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "31A 的宿舍。你把自己想起来的一切，全都说了出来。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "东城同学",
+          "text": "一开始，我确实完全没有印象……只是偶尔会觉得，你给人一种很亲切的感觉。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_thought.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "东城同学",
+          "text": "但是……模模糊糊的记忆里，好像确实有那抹蓝色的身影。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_pained.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "粉色的关西腔少女",
+          "text": "什么啊……！凭什么随便摆弄别人对家人和朋友的记忆啊……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "MEGUMI",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_m_anger.png",
+              "x": 560,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            },
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_pained.png",
+              "x": 1100,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "关西腔的少女，一拳捶在了自己的床垫上。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_flash.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "东城同学",
+          "text": "……祥子、姐姐？",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_shy.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "……司。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "话一出口，两个人都愣住了。",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_surprise.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "东城同学",
+          "text": "……微妙地，有点喜欢这种感觉……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "丰川祥子",
+          "text": "我、我也是……！",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（也许，我们很早以前就见过。只是那段记忆，被谁拿走了。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_blur.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_shy.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（司……她的名字，是司。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "perspectives": [
+        "31o"
+      ],
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "碎片一块块拼了回来。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "一道题都没答对的问答课。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_school_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "图书馆里的那条项链。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_library_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "水面下握住的手。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_bath_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "2 月 14 日。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_room_eve_blur.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "narration",
+          "speaker": "",
+          "text": "金色长发的少女举起电子军人手册，喊出了召唤炽天使的口令。",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_arena.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_shout.png",
+              "x": 830,
+              "y": 1000,
+              "height": 1300,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "东城司",
+          "text": "真相未必只有一个！",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_flash.png",
+          "portraitLayout": null,
+          "characters": [
+            {
+              "id": "TSUKASA",
+              "image": "res://images/story/memory_upgrades/recall_tsukasa/ch_s_shout.png",
+              "x": 845,
+              "y": 1230,
+              "height": 1750,
+              "flipX": false,
+              "opacity": 1.0
+            }
+          ]
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（……想起来了。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_dream.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（31A 的情报员。自称精英，却总是答错题。）",
+          "portrait": "",
+          "background": "res://images/story/memory_upgrades/recall_tsukasa/bg_tower.png",
+          "portraitLayout": null,
+          "characters": []
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（会给大家的歌编和弦的键盘手。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（戴着妈妈留下的项链，和我同一天出生的——共犯。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（东城司。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        },
+        {
+          "kind": "thought",
+          "speaker": "丰川祥子",
+          "text": "（这一次，换我陪你查清真相吧。）",
+          "portrait": "",
+          "background": "",
+          "portraitLayout": null,
+          "characters": null
+        }
+      ]
+    }
+  ]
+}

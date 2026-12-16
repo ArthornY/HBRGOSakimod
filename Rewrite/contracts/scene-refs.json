@@ -1,0 +1,91 @@
+{
+  "Core/Nodes/Combat/NDeathSlugVisuals.cs": [
+    "scenes/creature_visuals/death_slug.tscn"
+  ],
+  "Core/Nodes/Combat/NHBRGOSakiCreatureVisuals.cs": [
+    "scenes/creature_visuals/hbrgo_saki.tscn"
+  ],
+  "Core/Nodes/Combat/NHBRGOSakiEnergyCounter.cs": [
+    "scenes/combat/energy_counters/hbrgo_saki_energy_counter.tscn"
+  ],
+  "Core/Nodes/Combat/NHBRGOSakiMegaLabel.cs": [
+    "scenes/combat/energy_counters/hbrgo_saki_energy_counter.tscn"
+  ],
+  "Core/Nodes/Combat/NHBRGOSakiParticlesContainer.cs": [
+    "scenes/combat/energy_counters/hbrgo_saki_energy_counter.tscn"
+  ],
+  "Core/Nodes/Combat/NNararaShibaVisuals.cs": [
+    "scenes/creature_visuals/narara_shiba.tscn"
+  ],
+  "Core/Nodes/Combat/NRedCrimsonBossVisuals.cs": [
+    "scenes/creature_visuals/red_crimson_boss.tscn"
+  ],
+  "Core/Nodes/Combat/NRedCrimsonCreatureVisuals.cs": [
+    "scenes/creature_visuals/red_crimson.tscn"
+  ],
+  "Core/Nodes/Combat/NSkullFeatherVisuals.cs": [
+    "scenes/creature_visuals/skull_feather.tscn"
+  ],
+  "Core/Nodes/Combat/NStaticHbrgoMonsterVisuals.cs": [
+    "scenes/creature_visuals/abyss_knocker.tscn",
+    "scenes/creature_visuals/abyss_knocker_killer.tscn",
+    "scenes/creature_visuals/arachne_line.tscn",
+    "scenes/creature_visuals/balb_flea.tscn",
+    "scenes/creature_visuals/barrel_walker.tscn",
+    "scenes/creature_visuals/bigotry_gate.tscn",
+    "scenes/creature_visuals/cat_horn.tscn",
+    "scenes/creature_visuals/cat_horn_killer.tscn",
+    "scenes/creature_visuals/clay_knocker.tscn",
+    "scenes/creature_visuals/corolla_knife.tscn",
+    "scenes/creature_visuals/crest_hopper.tscn",
+    "scenes/creature_visuals/crest_hopper_killer.tscn",
+    "scenes/creature_visuals/crow_horse.tscn",
+    "scenes/creature_visuals/dark_knocker_killer.tscn",
+    "scenes/creature_visuals/diamond_eyeball.tscn",
+    "scenes/creature_visuals/flat_hand.tscn",
+    "scenes/creature_visuals/giraffe_halo.tscn",
+    "scenes/creature_visuals/gold_hopper_alpha.tscn",
+    "scenes/creature_visuals/gold_hopper_beta.tscn",
+    "scenes/creature_visuals/hbrgo_hotaru.tscn",
+    "scenes/creature_visuals/heal_hopper.tscn",
+    "scenes/creature_visuals/hotaru_cannon_absolution.tscn",
+    "scenes/creature_visuals/hotaru_cannon_coffin.tscn",
+    "scenes/creature_visuals/hotaru_cannon_contest.tscn",
+    "scenes/creature_visuals/hotaru_cannon_endgame.tscn",
+    "scenes/creature_visuals/hotaru_cannon_happiness.tscn",
+    "scenes/creature_visuals/hotaru_cannon_longing.tscn",
+    "scenes/creature_visuals/ivory_scooper.tscn",
+    "scenes/creature_visuals/knocker.tscn",
+    "scenes/creature_visuals/marionette.tscn",
+    "scenes/creature_visuals/marionette_killer.tscn",
+    "scenes/creature_visuals/mol_arms.tscn",
+    "scenes/creature_visuals/needle_bird.tscn",
+    "scenes/creature_visuals/octopus_tail.tscn",
+    "scenes/creature_visuals/octopus_tail_killer.tscn",
+    "scenes/creature_visuals/phantom_crusher.tscn",
+    "scenes/creature_visuals/phantom_rocket.tscn",
+    "scenes/creature_visuals/pile_golem_edge.tscn",
+    "scenes/creature_visuals/pillar_guardian.tscn",
+    "scenes/creature_visuals/shrimp_crab.tscn",
+    "scenes/creature_visuals/slimy_serpent.tscn",
+    "scenes/creature_visuals/small_hopper.tscn",
+    "scenes/creature_visuals/target_wire_frame.tscn",
+    "scenes/creature_visuals/target_wire_frame_killer.tscn",
+    "scenes/creature_visuals/tezuka_saki.tscn",
+    "scenes/creature_visuals/tri_claw.tscn",
+    "scenes/creature_visuals/wire_slasher.tscn"
+  ],
+  "Core/Nodes/Events/NLibraryEvent.cs": [
+    "scenes/events/custom/library_hbrgo_saki.tscn"
+  ],
+  "Core/Nodes/RestSite/NHBRGOSaki31ORestSiteCharacter.cs": [
+    "scenes/rest_site/characters/hbrgo_saki_31o_rest_site.tscn"
+  ],
+  "Core/Nodes/RestSite/NHBRGOSakiRestSiteCharacter.cs": [
+    "scenes/rest_site/characters/hbrgo_hotaru_rest_site.tscn",
+    "scenes/rest_site/characters/hbrgo_saki_rest_site.tscn"
+  ],
+  "Core/Nodes/Vfx/NHBRGOSakiCardTrailVfx.cs": [
+    "scenes/vfx/card_trail_hbrgo_saki.tscn"
+  ]
+}

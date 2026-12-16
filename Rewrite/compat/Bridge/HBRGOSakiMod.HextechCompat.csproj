@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
+    <IsPackable>false</IsPackable>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <ModReferences Condition="'$(ModReferences)' == ''">$(MSBuildProjectDirectory)/../../libs</ModReferences>
+    <Sts2AssemblyPath Condition="'$(Sts2AssemblyPath)' == ''">$(ModReferences)/sts2.dll</Sts2AssemblyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Reference/HextechRunes.csproj" Private="false" />
+    <Reference Include="sts2" HintPath="$(Sts2AssemblyPath)" Private="false" />
+  </ItemGroup>
+</Project>
