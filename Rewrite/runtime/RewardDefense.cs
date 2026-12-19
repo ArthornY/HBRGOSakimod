@@ -33,9 +33,10 @@ public sealed partial class StarterHost
             host.shieldSources.Push((dealer, source));
     }
 
-    private int RollShield(decimal amount, ValueProp props)
+    private int RollShield(decimal amount, ValueProp props, bool dryRun)
     {
-        shieldSources.TryPop(out var origin);
+        shieldSources.TryPeek(out var origin);
+        if (!dryRun) shieldSources.TryPop(out _);
         var run = owner.RunState;
         var action = RunManager.Instance.ActionExecutor.CurrentlyRunningAction?.Id ?? 0;
         var hit = new ShieldCheck(unchecked((uint)run.Rng.Seed), run.GetPlayerSlotIndex(owner), action,
@@ -45,6 +46,7 @@ public sealed partial class StarterHost
         var fate = new FateCombat(manual.Fate);
         var result = hit.Resolve(seed => new Rng(seed).NextInt(1, 101), fate, fighter.Charge,
             Self.CurrentHp * 2L < Self.MaxHp, owner.GetRelic<GuideLittleHand>() is { Available: true });
+        if (dryRun) return result.Best.Score;
         owner.GetRelic<SoulOfAnchor>()?.Record("STRONGEST_SHIELD", result);
         RewardCatalog.Queue(owner, result);
         if (result.Best.Critical) Senses = Senses.Queue();

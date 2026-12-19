@@ -55,10 +55,24 @@ internal static class ReadoutChecks
 
         var foe = Combatant.Enemy(30, 10).GainBlock(2);
         var impact = foe.TakeHit(new Hit(50));
-        var bar = ProtectionReadout.Read(impact.After);
-        Check(bar is { Broken: 2, Fill: 0, Visible: true }, "break gauge");
+        var broken = impact.After.GainDestruction(10);
+        Check(ProtectionReadout.Read(impact.After) is { Visible: false, DestructionCaption: "100.0/150.0%" },
+            "show destruction as soon as DP breaks");
+        Check(ProtectionReadout.Read(broken) is { Broken: 2, Fill: 0, Visible: false, DestructionCaption: "110.0/150.0%" },
+            "destruction above HP does not restore an empty DP gauge");
+        Check(ProtectionReadout.Read(broken.TickBreak()) is { Visible: false, DestructionCaption: "110.0/150.0%" } &&
+            ProtectionReadout.Read(broken.TickBreak().TickBreak()) is { Broken: 0, Fill: 1, Visible: true, DestructionCaption: null },
+            "enemy gauge returns and destruction clears when break ends");
+        Check(ProtectionReadout.Read(foe.ConfigureDestruction(25, true).GainDestruction(7.5m))
+            is { Visible: true, Broken: 0, DestructionCaption: "107.5/350.0%" },
+            "destruction through active DP uses the updated cap");
+        var depleted = Combatant.Player(35).SpendDp(70);
+        Check(ProtectionReadout.Read(depleted) is { Visible: false, DestructionCaption: null } &&
+            ProtectionReadout.Read(depleted.ReviveDp()) is { Current: 21, Fill: .3m, Visible: true },
+            "hide depleted player DP until revived");
+        Check(!ProtectionReadout.Read(Combatant.Enemy(30, 0)).Visible, "no gauge without DP");
         Check(ProtectionReadout.Read(Combatant.Player(35).RecoverDp(20, ceilingPercent: 120).After)
-            is { Overcharged: true, Fill: 1 }, "overcharge clamps only the fill");
+            is { Current: 84, Overcharged: true, Fill: 1, Visible: true }, "overcharge clamps only the fill");
         var totals = new DamageTotals().Add(impact);
         Check(totals is { Dp: 10, Hp: 0, Block: 2, Settled: 12 }, "history excludes overflow");
         var log = new PlayHistory();

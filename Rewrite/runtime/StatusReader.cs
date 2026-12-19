@@ -30,19 +30,17 @@ internal sealed class StatusReader
     {
         Rows.Clear();
         native.Clear();
-        foreach (var power in unit.Powers) native.Add(power.Id.Entry.Split('-')[^1]);
+        foreach (var power in unit.Powers)
+            if (power.IsVisible)
+                native.Add(power is HotaruChargeDisplay ? "CHARGE_POWER" : StatusMark.NativeKey(power.Id.Entry));
         if (unit.IsEnemy)
         {
             if (WorldBattle.Enemies(unit) is not { } board) return;
             var stats = board.Read(unit);
-            if (stats.Dp > 0)
-                Add("HIGH_DIMENSIONAL_SHELL", stats.Dp, $"DP  {stats.Dp:0} / {stats.MaxDp:0}");
-            Add("BREAK", stats.BreakTurns);
-            if (stats.BreakTurns > 0 || stats.DestructionPercent > 100)
-                Add("DESTRUCTION_RATE", stats.DestructionPercent,
-                    $"{stats.DestructionPercent:0.##}% / {stats.DestructionLimit:0.##}%");
-            foreach (var ally in board.Battle.Players)
-                Add("SPIRIT_TALISMAN", GardenContent.State(ally).Talismans.GetValueOrDefault(unit));
+            int talismans = board.Battle.Players.Sum(ally =>
+                GardenContent.State(ally).Talismans.GetValueOrDefault(unit));
+            foreach (var mark in StatusMark.Enemy(stats.BreakTurns, talismans))
+                Add(mark.Key, mark.Value);
             return;
         }
         if (unit.Player is not { } owner || SharedPlay.For(owner) is not { } s) return;

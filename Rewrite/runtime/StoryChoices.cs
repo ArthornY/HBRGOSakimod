@@ -98,7 +98,8 @@ public partial class StoryStage
                 (2, _) => (527, 330 + 225 * row), (3, 0) => (527, 245), (3, 2) => (486, 655),
                 _ => (532, 453)
             };
-            Answer(index, option.Title?.GetFormattedText() ?? branch.Text, Describe(index), portrait ? left : x, top, w);
+            string title = option.Title?.GetFormattedText() ?? branch.Text;
+            Answer(index, title, Describe(index, title), portrait ? left : x, top, w);
         }
         if (view.OptionPages <= 1) return;
         void Change(int step)
@@ -111,10 +112,11 @@ public partial class StoryStage
         Action("›", () => Change(1), mid + 100, 818, 80, 56, disabled: view.OptionPage + 1 >= view.OptionPages);
     }
 
-    private string Describe(int index)
+    private string Describe(int index, string title)
     {
         var branch = Page.Choices[index];
         string info = Model.CurrentOptions[index].Description?.GetFormattedText() ?? branch.Description;
+        if (info == title) info = "";
         var names = Model.Book.EncounterPreview(Page, branch).Where(Gallery.ByActor.ContainsKey)
             .Select(id => Gallery.ByActor[id].Name).ToArray();
         if (names.Length > 0)
@@ -125,7 +127,7 @@ public partial class StoryStage
     private void Answer(int index, string title, string details, float x, float y, float width)
     {
         bool disabled = index >= 0 && Model.CurrentOptions[index].IsLocked;
-        var button = Action("", () => Submit(index), x, y, width, 149, disabled);
+        var button = Action("", () => Submit(index), x, y, width, AnswerLayout.Height, disabled);
         button.TooltipText = details.Length == 0 ? title : title + "\n" + details;
         var atlas = Artwork(Playback.Atlas);
         Texture2D? Pill(bool selected) => atlas == null ? Artwork(selected ? Playback.Highlight : Playback.Pill) :
@@ -135,7 +137,7 @@ public partial class StoryStage
             Transparent(button);
             // The supplied pill has transparent padding and circular end caps.
             // Stretch only the middle, keeping the glow outside the clickable area.
-            float scale = 149f / (atlas == null ? 42 : 40);
+            float scale = AnswerLayout.Height / (atlas == null ? 42 : 40);
             int pad = atlas == null ? 22 : 24;
             var image = Layer(button, new NinePatchRect
             {
@@ -144,20 +146,26 @@ public partial class StoryStage
                 PatchMarginRight = atlas == null ? 47 : 44,
                 Scale = Vector2.One * scale
             }, -pad * scale, -(atlas == null ? 26 : pad) * scale, width / scale + 2 * pad, atlas == null ? 94 : 88);
-            void Highlight() => image.Texture = !button.Disabled && (button.IsHovered() || button.HasFocus())
-                ? highlighted : normal;
-            button.MouseEntered += Highlight;
-            button.MouseExited += Highlight;
-            button.FocusEntered += Highlight;
-            button.FocusExited += Highlight;
+            // Mouse navigation moves the same focus used by keyboard and controller.
+            // Keeping a single focus owner prevents two simultaneous highlights.
+            button.MouseEntered += () =>
+            {
+                if (!button.Disabled && Active()) button.GrabFocus();
+            };
+            button.FocusEntered += () =>
+            {
+                Target = button;
+                image.Texture = highlighted;
+            };
+            button.FocusExited += () => image.Texture = normal;
             if (disabled) image.Modulate = new(.7f, .7f, .7f, .7f);
         }
-        float usable = width - 168;
-        int size = title.Length > 23 ? 26 : 38;
-        Words(button, title, size, 70, details.Length == 0 ? 12 : 10, usable, details.Length == 0 ? 125 : 56, true, true);
-        if (details.Length > 0) Words(button, details, 22, 70, 63, usable, 68, true, true);
-        if (index >= 0 && GroupVote)
-            voteLabels[index] = Words(button, "", 21, width - 110, 48, 100, 52, true);
+        var layout = new AnswerLayout(width, details.Length > 0, index >= 0 && GroupVote);
+        Label Line(Bounds box, string text, int size, bool wrap = false) =>
+            Words(button, text, size, box.X, box.Y, box.Width, box.Height, true, wrap);
+        Line(layout.Title, title, 38);
+        if (layout.HasDetails) Line(layout.Details, details, 22, true);
+        if (layout.HasVotes) voteLabels[index] = Line(layout.Votes, "", 21);
     }
 
     private void Pairs()
@@ -182,8 +190,9 @@ public partial class StoryStage
             options.AddChild(connector);
             connector.AddPoint(new(649, top + 48 + stride * view.Left!.Value));
             connector.AddPoint(new(951, top + 48 + stride * view.Right!.Value));
-            Words(options, Page.Choices[index].Text, 35, 200, 608, 1200, 60, true);
-            Words(options, Describe(index), 25, 200, 674, 1200, 75, true, true);
+            string title = Page.Choices[index].Text;
+            Words(options, title, 35, 200, 608, 1200, 60, true);
+            Words(options, Describe(index, title), 25, 200, 674, 1200, 75, true, true);
             if (GroupVote) voteLabels[index] = Words(options, "", 24, 1135, 745, 100, 70, true);
         }
         Action(HudStyle.Tr("重来", "Reset"), () =>

@@ -1,5 +1,6 @@
 using Godot;
 using HarmonyLib;
+using HBRGOSakiMod.Presentation;
 using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Nodes.Combat;
@@ -22,6 +23,7 @@ public partial class SettingsHud : Node
     private readonly Dictionary<Control, Action> battle = new();
     private NPowerContainer? powers;
     private Control? meters;
+    private TextureRect plate = null!;
     private GaugePool hp = null!, dp = null!;
     private Label number = null!, tag = null!, block = null!, life = null!;
     private double delay;
@@ -48,7 +50,7 @@ public partial class SettingsHud : Node
         };
     }
     private static SettingsHud? currentLayout;
-    private static readonly Action<NPowerContainer> ResetPowerPositions =
+    internal static readonly Action<NPowerContainer> ResetPowerPositions =
         AccessTools.Method(typeof(NPowerContainer), "UpdatePositions").CreateDelegate<Action<NPowerContainer>>();
 
     internal static void BeforeBounds(NPowerContainer current)
@@ -56,8 +58,10 @@ public partial class SettingsHud : Node
         if (currentLayout is { } hud && hud.powers == current) Restore(hud.battle);
     }
 
-    internal static void AfterPositions(NPowerContainer current)
+    internal static void AfterPositions(NPowerContainer current, Vector2? original)
     {
+        var strip = current.GetNodeOrNull<StatusStrip>(StatusStrip.Key);
+        strip?.UnderHealth(original);
         if (currentLayout is not { } hud || hud.powers != current || !HBRGOSakiConfig.ModUI ||
             !hud.IsInsideTree() || !hud.Bar.IsVisibleInTree()) return;
         hud.Powers(hud.Information());
@@ -160,7 +164,7 @@ public partial class SettingsHud : Node
             // The native HP control is a container. It would move a regular child
             // to its top edge and crop the entire DP readout above the window.
             meters = HudArt.Put(Bar.Hp, new Control { Name = "SakiVitals", TopLevel = true }, default);
-            GaugeSurface.Plate(meters);
+            plate = GaugeSurface.Plate(meters);
             hp = GaugePool.Add(meters, false);
             dp = GaugePool.Add(meters, true);
             number = HudArt.Text(meters, "", default, 26);
@@ -182,7 +186,7 @@ public partial class SettingsHud : Node
         int max = shield?.MaxDp ?? 0;
         int current = shield is { HasInitializedDp: true } ? shield.Dp : max;
         hp.SetPool(default, meters.Size, unit.CurrentHp / (float)Math.Max(1, unit.MaxHp));
-        dp.Visible = max > 0;
+        dp.Visible = plate.Visible = tag.Visible = number.Visible = current > 0 && max > 0;
         if (dp.Visible) dp.SetPool(new(-.26f, -8.699f), new(size.X * .48043972f, size.Y), current / (float)max);
         GaugeSurface.Overlap(hp.Rim, dp);
         if (dp.Visible) GaugeSurface.Overlap(dp.Rim, hp);
@@ -303,15 +307,21 @@ public partial class SettingsHud : Node
         }
         if (current == null) return;
         var basis = Bar.GetGlobalTransform();
-        float left = (basis.AffineInverse() * Bar.Hp.GlobalPosition).X + Bar.Hp.Size.X + 10;
-        int columns = (int)((edge - left) / 38);
-        if (columns < 1) { Restore(battle); return; }
+        var hp = meters ?? Bar.Hp;
+        var right = hp.GetGlobalTransform() * new Vector2(hp.Size.X, 0);
+        float left = (basis.AffineInverse() * right).X + 10;
+        if (StatusLayout.TopBar(edge - left) is not { } layout) { Restore(battle); return; }
         Dock(current, basis, new(left, 6), true);
+        if (current.GetNodeOrNull<StatusStrip>(StatusStrip.Key) is { } strip)
+        {
+            strip.Arrange(layout, icon => Remember(icon, battle));
+            return;
+        }
         int n = 0;
-        foreach (var icon in current.GetChildren().OfType<NPower>().Where(icon => icon.Visible))
+        foreach (var icon in current.GetChildren().OfType<NPower>().Where(icon => icon.Visible && !icon.IsQueuedForDeletion()))
         {
             Remember(icon, battle);
-            icon.Position = new(38 * (n % columns), 34 * (n / columns));
+            icon.Position = new(layout.X(n), layout.Y(n));
             n++;
         }
     }
@@ -327,5 +337,6 @@ internal static class HudPowerBounds
 [HarmonyPatch(typeof(NPowerContainer), "UpdatePositions")]
 internal static class HudPowerPositions
 {
-    private static void Postfix(NPowerContainer __instance) => SettingsHud.AfterPositions(__instance);
+    private static void Postfix(NPowerContainer __instance, Vector2? ____originalPosition) =>
+        SettingsHud.AfterPositions(__instance, ____originalPosition);
 }

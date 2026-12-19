@@ -1,3 +1,4 @@
+using System.Reflection;
 using HBRGOSakiMod.Chapter;
 using HBRGOSakiMod.Combat;
 using HBRGOSakiMod.World;
@@ -9,6 +10,39 @@ internal static class ChapterChecks
     private static void Check(bool ok, string detail)
     {
         if (!ok) throw new InvalidOperationException("Chapter four • " + detail);
+    }
+
+    internal static void ValidateHost(Assembly runtime)
+    {
+        var restore = runtime.GetType("HBRGOSakiMod.Runtime.ChapterHost", true)!
+            .GetMethod("RestoreRooms", BindingFlags.Static | BindingFlags.NonPublic)!;
+        var act = restore.GetParameters().Single().ParameterType;
+        var id = act.GetProperty("Id")!;
+        var rooms = act.GetProperty("SerializableRooms")!;
+        var queues = new[] { "EventIds", "NormalEncounterIds", "EliteEncounterIds" }
+            .Select(name => rooms.PropertyType.GetProperty(name)!).ToArray();
+
+        object Restore(string entry, object? events)
+        {
+            var save = Activator.CreateInstance(act)!;
+            var data = Activator.CreateInstance(rooms.PropertyType)!;
+            id.SetValue(save, Activator.CreateInstance(id.PropertyType, "ACT", entry));
+            rooms.SetValue(save, data);
+            queues[0].SetValue(data, events);
+            restore.Invoke(null, [save]);
+            return data;
+        }
+
+        var existing = Activator.CreateInstance(queues[0].PropertyType)!;
+        var fourth = Restore("HBRGO_ACT_FOUR", existing);
+        Check(ReferenceEquals(queues[0].GetValue(fourth), existing), "keep saved fourth act events");
+        Check(queues.Skip(1).All(p => p.GetValue(fourth) is System.Collections.IList { Count: 0 }),
+            "restore omitted fourth act encounters");
+        var empty = Restore("HBRGO_ACT_FOUR", null);
+        Check(queues.All(p => p.GetValue(empty) is System.Collections.IList { Count: 0 }), "empty fourth act queues");
+        var other = Restore("UNDERDOCKS", null);
+        Check(queues.All(p => p.GetValue(other) == null), "leave unrelated acts alone");
+        Console.WriteLine("PASS  Fourth act room queues on reload");
     }
 
     internal static void Run()

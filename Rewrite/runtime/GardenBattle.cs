@@ -223,7 +223,7 @@ internal static partial class GardenContent
         };
     }
 
-    internal static decimal Defend(Player player, decimal damage, ValueProp props)
+    internal static decimal Defend(Player player, decimal damage, ValueProp props, bool dryRun)
     {
         if (damage <= 0 || !props.IsPoweredAttack() || player.Creature.CombatState == null) return damage;
         var state = State(player);
@@ -232,32 +232,41 @@ internal static partial class GardenContent
         if (state.Makeup) defense += 10;
         if (state.Active.Contains(Erika) && state.Blocked < (Knows(player, Erika, 0) ? 2 : 1))
         {
+            if (dryRun) return 0;
             state.Blocked++;
             if (Knows(player, Erika, 3)) state.Buff(30, 1);
             return 0;
         }
-        if (!state.FirstDefense && state.Active.Contains(Chiroru))
+        if (!dryRun && !state.FirstDefense && state.Active.Contains(Chiroru))
         {
             state.FirstDefense = true;
             state.Combo++;
         }
         if (state.Shield > 0)
         {
+            var rng = player.RunState.Rng.Niche;
+#if STS2_0115
+            if (dryRun) rng = new MegaCrit.Sts2.Core.Random.Rng(rng.ToSerializable());
+#endif
             var modified = new Hit(damage).WithStrongestShield(state.Shield,
-                player.RunState.Rng.Niche.NextInt(1, 101), Knows(player, Anon, 3));
+                rng.NextInt(1, 101), Knows(player, Anon, 3));
             if (modified.AttackMultiplier < 1)
             {
-                if (Knows(player, Anon, 4)) state.Reflections += (int)(damage * (1 - modified.AttackMultiplier));
+                if (!dryRun && Knows(player, Anon, 4)) state.Reflections += (int)(damage * (1 - modified.AttackMultiplier));
                 damage *= modified.AttackMultiplier;
             }
         }
         damage = decimal.Floor(damage * Math.Max(0, 100 - defense) / 100);
-        if (!state.Parry && Knows(player, Satomi, 6)) { damage = decimal.Floor(damage / 2); state.Parry = true; }
+        if (!state.Parry && Knows(player, Satomi, 6))
+        {
+            damage = decimal.Floor(damage / 2);
+            if (!dryRun) state.Parry = true;
+        }
         if (Team(player).Count(Squad.F31) >= 6 && !state.LossProtected &&
             player.GetRelic<DeflectorProtection>() is { Dp: > 0 } shell &&
             damage >= shell.Dp + (props.HasFlag(ValueProp.Unblockable) ? 0 : player.Creature.Block))
         {
-            state.CounterPending = state.LossProtected = true;
+            if (!dryRun) state.CounterPending = state.LossProtected = true;
             return 0;
         }
         return damage;

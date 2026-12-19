@@ -191,7 +191,7 @@ public sealed partial class StarterHost : IThirtyOneOHost
         if (choose || swap && view.Stance.Current == Form.Normal)
         {
             CardModel[] forms = [board.Battle.CreateCard<BowChoice>(owner), board.Battle.CreateCard<DualChoice>(owner)];
-            var selected = await CardSelectCmd.FromChooseACardScreen(choices, forms, owner);
+            var selected = await CardSelectCmd.FromChooseACardScreen(choices, forms, owner, canSkip: false);
             view = view with { Chosen = selected switch { BowChoice => Form.Bow, DualChoice => Form.Dual, _ => Form.Normal } };
         }
         if (play.Target is { IsEnemy: true } target)

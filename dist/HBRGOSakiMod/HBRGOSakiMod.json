@@ -1,0 +1,21 @@
+{
+  "id": "HBRGOSakiMod",
+  "name": "HBRGOSakiMod",
+  "author": "Arthorn",
+  "description": "丰川祥子、为了人类的未来而战……真的能战吗？",
+  "version": "1.4.0.23",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    },
+    {
+      "id": "STS2-RitsuLib",
+      "min_version": "0.6.21"
+    }
+  ],
+  "affects_gameplay": true
+}

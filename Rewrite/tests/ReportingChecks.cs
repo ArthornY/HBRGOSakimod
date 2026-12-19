@@ -106,20 +106,111 @@ internal static class ReportingChecks
         Check(storage.Choice.Id != original && storage.Restore("key") == null, "rotate ID");
 
         string file = Path.Combine(folder, "sample.log");
-        File.WriteAllText(file, "/home/abc/run\nauthorization: bearer abc\npassword=123\nsteamid=76561191234567890\n");
+        File.WriteAllText(file, "/home/abc/run\nauthorization: bearer abc\npass\0word=123\nsteamid=76561191234567890\n");
         var log = ReportLog.Capture(file, at, "/home/abc");
-        Check(!Encoding.UTF8.GetString(log.Data).Contains("abc") && !Encoding.UTF8.GetString(log.Data).Contains("123") &&
+        Check(!log.Data.Contains((byte)0) && !Encoding.UTF8.GetString(log.Data).Contains("abc") &&
+            !Encoding.UTF8.GetString(log.Data).Contains("123") &&
             ReportLog.Capture(file, at.AddDays(1), "") == ReportLog.None, "home, credential and stale log filters");
-        var report = new ProblemReport("test", "1", "2", log, [new([1, 2, 3], true)]);
+        var png = new Screenshot([1, 2, 3], true);
+        var jpg = new Screenshot([4, 5], false);
+        var report = new ProblemReport("test", "1", "2", log, [png, jpg]);
         using var request = report.Request();
         using var retry = report.Request();
         Check(request.Headers.GetValues("Idempotency-Key").Single() == retry.Headers.GetValues("Idempotency-Key").Single()
-            && request.Content is MultipartFormDataContent parts && parts.Count() == 3, "report form");
+            && request.Content is MultipartFormDataContent parts && parts.Count() == 4, "report form");
+        Check(report.Matches("test", log, [png, jpg]) && !report.Matches("edited", log, [png, jpg]) &&
+            !report.Matches("test", ReportLog.None, [png, jpg]) && !report.Matches("test", log, [jpg, png]),
+            "only retry identical drafts, never restore a log after closing");
+        // Check the actual serialized form, including the quotes required by workerd.
+        string wire = Encoding.Latin1.GetString(await request.Content!.ReadAsByteArrayAsync());
+        Check(wire.Split("\r\n").Where(line => line.StartsWith("Content-Disposition:")).SequenceEqual([
+            "Content-Disposition: form-data; name=\"metadata\"",
+            "Content-Disposition: form-data; name=\"log\"; filename=\"session.log\"",
+            "Content-Disposition: form-data; name=\"screenshots\"; filename=\"screenshot-01.png\"",
+            "Content-Disposition: form-data; name=\"screenshots\"; filename=\"screenshot-02.jpg\""
+        ]), "quoted field and file names without filename*");
+        await CheckSubmission();
+        try
+        {
+            using var inconsistent = new ProblemReport("1", "1", "2", log with { Present = false }, []).Request();
+            throw new Exception("Included data from a missing log");
+        }
+        catch (InvalidDataException) { }
         try
         {
             using var invalid = new ProblemReport(" ", "", "", log, []).Request();
             throw new Exception("Missing description accepted");
         }
         catch (InvalidDataException) { }
+    }
+
+    private static async Task CheckSubmission()
+    {
+        var report = new ProblemReport("1", "1.4.0.18", "v0.115.0", ReportLog.None, []);
+        using var fake = new ReportHandler(report.Id);
+        string Receipt(bool duplicate, Guid? id = null) =>
+            JsonSerializer.Serialize(new { ok = true, reportId = id ?? report.Id, duplicate });
+        async Task Send(int status, string body)
+        {
+            fake.Status = status;
+            fake.Body = body;
+            await report.Submit(CancellationToken.None, fake);
+        }
+        async Task Reject(int status, string body, string hint, bool conflict = false)
+        {
+            try { await Send(status, body); }
+            catch (ReportFailure error)
+            {
+                Check(error.Message.Contains(hint) && !error.Message.Contains("private") &&
+                    error.IdConflict == conflict, "safe response for " + status);
+                return;
+            }
+            throw new InvalidDataException("Accepted invalid report receipt " + status);
+        }
+        await Reject(400, """{"error":{"code":"invalid_multipart","message":"private"}}""", "附件");
+        await Reject(429, """{"error":{"code":"rate_limited"}}""", "60 秒");
+        await Reject(503, """{"error":{"code":"report_processing"}}""", "仍在处理");
+        await Reject(503, """{"error":{"code":"storage_unavailable"}}""", "不可用。请在 60 秒");
+        await Reject(502, "<html>private</html>", "502");
+        await Reject(409, """{"error":{"code":"report_id_conflict"}}""", "新编号", true);
+        await Reject(201, Receipt(false, Guid.NewGuid()), "没有确认");
+        await Reject(200, Receipt(false), "没有确认");
+        await Reject(201, """{"ok":true,"reportId":42}""", "没有确认");
+        await Reject(200, "private", "没有确认");
+        await Reject(200, JsonSerializer.Serialize(new { ok = false, reportId = report.Id, duplicate = true }), "没有确认");
+        await Reject(202, Receipt(false), "没有确认");
+        await Send(201, Receipt(false));
+        await Send(200, Receipt(true));
+        try
+        {
+            await report.Submit(new CancellationToken(canceled: true), fake);
+            throw new Exception("Canceled report was confirmed");
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private sealed class ReportHandler(Guid id) : HttpMessageHandler
+    {
+        public int Status;
+        public string Body = "";
+        private string? metadata;
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken token)
+        {
+            token.ThrowIfCancellationRequested();
+            Check(request.Method == HttpMethod.Post && request.RequestUri?.AbsoluteUri == "https://hbrgo.com/api/v1/bug-reports" &&
+                request.Headers.GetValues("Idempotency-Key").Single() == id.ToString(), "endpoint and retry key");
+            var parts = ((MultipartFormDataContent)request.Content!).ToArray();
+            string current = await parts[0].ReadAsStringAsync(token);
+            using var parsed = JsonDocument.Parse(current);
+            var root = parsed.RootElement;
+            Check((metadata ??= current) == current && root.GetProperty("reportId").GetGuid() == id &&
+                root.GetProperty("description").GetString() == "1" && root.GetProperty("logStatus").GetString() == "missing" &&
+                parts.Length == 2 && parts[1].Headers.ContentDisposition!.FileName == "\"session.log\"" &&
+                (await parts[1].ReadAsByteArrayAsync(token)).Length == 0, "stable metadata, empty log and zero images");
+            var response = new HttpResponseMessage((System.Net.HttpStatusCode)Status) { Content = new StringContent(Body) };
+            response.Headers.RetryAfter = new(TimeSpan.FromSeconds(60));
+            return response;
+        }
     }
 }

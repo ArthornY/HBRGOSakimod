@@ -7,6 +7,16 @@ public sealed record PortraitLayout(float X = 46, float Y = 672, float Size = 18
 
 public readonly record struct Bounds(float X, float Y, float Width, float Height);
 
+// All text bounds are relative to the clickable part of the pill, excluding its glow.
+public readonly record struct AnswerLayout(float Width, bool HasDetails, bool HasVotes)
+{
+    public const float Height = 149;
+    private float TextWidth => Width - 2 * 72 - (HasVotes ? 60 : 0);
+    public Bounds Title => HasDetails ? new(72, 8, TextWidth, 58) : new(72, 12, TextWidth, Height - 24);
+    public Bounds Details => new(72, 70, TextWidth, 68);
+    public Bounds Votes => new(Width - 120, 48, 96, 52);
+}
+
 public sealed record Actor(string Id, string Image, float X, float Y, float Height, bool FlipX = false, float Opacity = 1)
 {
     public Bounds Place(float width, float height)

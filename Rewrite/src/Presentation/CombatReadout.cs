@@ -59,13 +59,17 @@ public readonly record struct CombatReadout(Form Form, int Hearts, int Maximum, 
     public bool CanSwitch(bool inPlay) => new SwordOrder(!Sword).Accepts(inPlay, Sword, Hearts);
 }
 
-public readonly record struct ProtectionReadout(decimal Current, decimal Max, int Broken, decimal Destruction)
+public readonly record struct ProtectionReadout(decimal Current, decimal Max, int Broken, decimal Destruction,
+    decimal DestructionLimit)
 {
     public static ProtectionReadout Read(Combatant unit) =>
-        new(unit.Dp, unit.MaxDp, unit.BreakTurns, unit.DestructionPercent);
+        new(unit.Dp, unit.MaxDp, unit.BreakTurns, unit.DestructionPercent, unit.DestructionLimit);
+
+    public string? DestructionCaption => Broken > 0 || Destruction > 100
+        ? FormattableString.Invariant($"{Destruction:0.0}/{DestructionLimit:0.0}%") : null;
 
     public decimal Fill => Max > 0 ? Math.Clamp(Current / Max, 0, 1) : 0;
-    public bool Visible => Max > 0 || Broken > 0;
+    public bool Visible => Current > 0 && Max > 0;
     public bool Overcharged => Current > Max;
 }
 

@@ -153,6 +153,7 @@ internal static class Feedback
     // back into sharing a log, even when a description and images were saved.
     private static string draft = "";
     private static Screenshot[] pending = [];
+    private static ProblemReport? retry;
 
     private static ReportLog Log()
     {
@@ -267,11 +268,14 @@ internal static class Feedback
             }
         }
         RefreshShots();
+        var previous = retry;
         dialog.Canceled += () =>
         {
             if (sent) return;
             draft = message.Text;
             pending = images.ToArray();
+            // Retain the retry ID across a close only for a log-free submission.
+            retry = previous?.Matches(draft, ReportLog.None, pending) == true ? previous : null;
         };
         var snapshot = ReportLog.None;
         var cancel = new CancellationTokenSource();
@@ -323,18 +327,12 @@ internal static class Feedback
             picker.Canceled += picker.QueueFree;
             picker.PopupCenteredRatio(.7f);
         };
-        ProblemReport? previous = null;
-        string? fingerprint = null;
         dialog.Confirmed += async () =>
         {
             if (submit.Disabled) return;
             if (message.Text.Trim().Length is < 1 or > 4000) { status.Text = "请输入 1 到 4000 字。"; return; }
-            string content = message.Text + "|" + snapshot.GetHashCode() + "|" + string.Join(',', images.Select(x => x.GetHashCode()));
-            if (fingerprint != content || previous == null)
-            {
+            if (previous == null || !previous.Matches(message.Text, snapshot, images))
                 previous = new(message.Text, Sharing.Mod, Sharing.Game, snapshot, images.ToArray());
-                fingerprint = content;
-            }
             submit.Disabled = attach.Disabled = paste.Disabled = clear.Disabled = log.Disabled = true;
             cancelButton.Text = "取消发送";
             foreach (var cell in grid.GetChildren().OfType<VBoxContainer>())
@@ -349,13 +347,22 @@ internal static class Feedback
                 sent = true;
                 draft = "";
                 pending = [];
+                retry = null;
                 cancelButton.Text = "完成";
                 status.Text = $"已收到报告 {previous.Id}";
             }
-            catch (Exception)
+            catch (Exception error)
             {
                 if (token.IsCancellationRequested || !GodotObject.IsInstanceValid(dialog)) return;
-                status.Text = "发送未确认。可重试，或取消退出。";
+                if (error is ReportFailure { IdConflict: true }) previous = null;
+                status.Text = error switch
+                {
+                    ReportFailure failure => failure.Message,
+                    OperationCanceledException => "发送超时，请稍后重试。",
+                    HttpRequestException or IOException => "连接失败或中断，请检查网络后重试。",
+                    InvalidDataException => "请检查问题描述、日志和截图大小。",
+                    _ => "未能确认发送结果，请稍后重试。"
+                };
                 submit.Disabled = attach.Disabled = paste.Disabled = clear.Disabled = log.Disabled = false;
                 message.Editable = true;
                 submit.Text = "重试发送";

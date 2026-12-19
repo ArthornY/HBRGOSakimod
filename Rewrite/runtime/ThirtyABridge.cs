@@ -127,11 +127,18 @@ internal static class ThirtyADefender
 [HarmonyPatch(typeof(Creature), nameof(Creature.DamageBlockInternal))]
 internal static class ThirtyAShell
 {
-    private static void Postfix(Creature __instance, decimal amount, ValueProp props, ref decimal __result)
+    private static void Postfix(Creature __instance, decimal amount, ValueProp props, ref decimal __result
+#if STS2_0115
+        , bool dryRun
+#endif
+        )
     {
+#if !STS2_0115
+        const bool dryRun = false;
+#endif
         if (amount <= __result || props.HasFlag(ValueProp.Unblockable) || __instance.PetOwner is not { } owner ||
             ThirtyABridge.Battle(owner) is not { } battle || __instance != battle.Main) return;
-        if (battle.Absorb(amount - __result)) __result = amount;
+        if (battle.Absorb(amount - __result, dryRun)) __result = amount;
     }
 }
 

@@ -5,159 +5,149 @@ using HBRGOSakiMod.Cards;
 using HBRGOSakiMod.Combat;
 using HBRGOSakiMod.Garden;
 using HBRGOSakiMod.Presentation;
+using MegaCrit.Sts2.addons.mega_text;
+using MegaCrit.Sts2.Core.Assets;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Helpers;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization;
-using MegaCrit.Sts2.Core.Localization.Fonts;
 using MegaCrit.Sts2.Core.Nodes.Combat;
-using static HBRGOSakiMod.Runtime.HudStyle;
+using MegaCrit.Sts2.Core.Nodes.Rooms;
 
 namespace HBRGOSakiMod.Runtime;
 
-[HarmonyPatch(typeof(NHealthBar), nameof(NHealthBar.SetCreature))]
+[HarmonyPatch(typeof(NPowerContainer), nameof(NPowerContainer.SetCreature))]
 internal static class StatusBinding
 {
-    private static void Postfix(NHealthBar __instance, Creature creature)
+    private static void Postfix(NPowerContainer __instance, Creature creature, List<NPower> ____powerNodes)
     {
-        const string name = "HbrStatusStrip";
-        var row = __instance.GetNodeOrNull<StatusStrip>(name);
-        bool active = creature.CombatState is { } battle && battle.Players.Any(WorldBattle.IsHero) &&
-            (creature.IsEnemy || creature.Player != null);
-        if (row == null && active)
-        {
-            row = new StatusStrip { Name = name };
-            __instance.AddChild(row);
-        }
-        row?.Bind(active ? creature : null);
+        if (creature.CombatState is not { } battle || !battle.Players.Any(WorldBattle.IsHero) ||
+            (!creature.IsEnemy && creature.Player == null)) return;
+        var row = new StatusStrip { Name = StatusStrip.Key, MouseFilter = Control.MouseFilterEnum.Ignore };
+        row.Bind(__instance, creature, ____powerNodes);
+        __instance.AddChild(row);
     }
 }
 
-// A read-only secondary strip. It follows the HP bar and never claims mouse
-// input from the native target hitbox, including when a card is being dragged.
+// Read-only statuses share the native power container without becoming
+// combat powers or subscribing to model events.
 public partial class StatusStrip : Control
 {
-    private Creature? unit;
+    internal const string Key = "HbrStatusStrip";
+    private NPowerContainer host = null!;
+    private Creature unit = null!;
+    private IReadOnlyList<NPower> powers = null!;
     private readonly StatusReader reader = new();
-    private readonly List<StatusMark> displayed = [];
-    private readonly List<(Panel Panel, TextureRect Icon, Label Amount)> badges = [];
     private readonly StatusPresentation presentation = new();
-    private Panel tip = null!;
-    private RichTextLabel words = null!;
-    private int columns, hovered = -1;
+    private readonly List<StatusMark> displayed = [];
+    private readonly List<(Control Cell, TextureRect Icon, MegaLabel Amount)> slots = [];
+    private (int Index, StatusMark Mark)? hovered;
     private double cooldown;
 
-    internal void Bind(Creature? value)
+    internal void Bind(NPowerContainer parent, Creature actor, IReadOnlyList<NPower> native)
     {
-        unit = value;
-        cooldown = 0;
-        Visible = false;
-        SetProcess(value != null);
-    }
-
-    public override void _Ready()
-    {
-        MouseFilter = MouseFilterEnum.Ignore;
-        ZIndex = 3;
-        tip = new Panel { Visible = false, MouseFilter = MouseFilterEnum.Ignore, ZIndex = 25 };
-        tip.AddThemeStyleboxOverride("panel", Box("101e35fa", "65b9c8", 10));
-        AddChild(tip);
-        words = new RichTextLabel
-        {
-            Position = new Vector2(14, 12), Size = new Vector2(335, 40), BbcodeEnabled = true,
-            AutowrapMode = TextServer.AutowrapMode.WordSmart, ScrollActive = false, FitContent = true,
-            MouseFilter = MouseFilterEnum.Ignore
-        };
-        if (FontManager.GetSubstituteFont(LocManager.Instance.Language, FontType.Regular) is { } font)
-            words.AddThemeFontOverride("normal_font", font);
-        words.AddThemeFontSizeOverride("normal_font_size", 17);
-        words.AddThemeColorOverride("default_color", White);
-        tip.AddChild(words);
-        Visible = false;
+        host = parent;
+        unit = actor;
+        powers = native;
     }
 
     private void Grow()
     {
-        var panel = new Panel { Size = new Vector2(30, 30), MouseFilter = MouseFilterEnum.Ignore };
-        panel.AddThemeStyleboxOverride("panel", Box("102842df", "416081", 6));
-        AddChild(panel);
-        var icon = new TextureRect
-        {
-            Position = new(2, 2), Size = new(26, 26), MouseFilter = MouseFilterEnum.Ignore,
-            StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
-            ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize
-        };
-        var number = new Label
-        {
-            Position = new(-5, 12), Size = new(36, 18), MouseFilter = MouseFilterEnum.Ignore,
-            HorizontalAlignment = HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Center
-        };
-        Text(number, 14, Gold);
-        number.AddThemeConstantOverride("outline_size", 5);
-        number.AddThemeColorOverride("font_outline_color", new Color("071125"));
-        panel.AddChild(icon);
-        panel.AddChild(number);
-        badges.Add((panel, icon, number));
+        // Use the actual icon material, offsets and amount typography. NPower
+        // itself needs a mutable PowerModel, so only mount its visual children.
+        var template = PreloadManager.Cache.GetScene(SceneHelper.GetScenePath("combat/power")).Instantiate<NPower>();
+        var cell = new Control { Size = template.Size, MouseFilter = MouseFilterEnum.Ignore };
+        var icon = template.GetNode<TextureRect>("Icon");
+        var amount = template.GetNode<MegaLabel>("AmountLabel");
+        template.RemoveChild(icon);
+        template.RemoveChild(amount);
+        template.Free();
+        icon.MouseFilter = amount.MouseFilter = MouseFilterEnum.Ignore;
+        cell.AddChild(icon);
+        cell.AddChild(amount);
+        AddChild(cell);
+        slots.Add((cell, icon, amount));
     }
 
-    private void Refresh(Creature actor)
+    private void Refresh()
     {
-        reader.Read(actor);
+        int before = displayed.Count;
         displayed.Clear();
-        foreach (var row in reader.Rows)
-            if (StatusPresentation.Local(row, "title") != null) displayed.Add(row);
-        while (badges.Count < displayed.Count) Grow();
-        for (int i = 0; i < badges.Count; i++)
+        if (HBRGOSakiConfig.ModUI && unit is { IsAlive: true, CombatState: not null })
         {
-            var (panel, icon, amount) = badges[i];
-            panel.Visible = i < displayed.Count;
-            if (!panel.Visible) continue;
-            icon.Texture = presentation.Resolve(displayed[i]);
-            amount.Text = displayed[i].Badge;
+            reader.Read(unit);
+            foreach (var row in reader.Rows)
+                if (StatusPresentation.Local(row, "title") != null) displayed.Add(row);
         }
-        hovered = -1;
+        while (slots.Count < displayed.Count) Grow();
+        for (int i = 0; i < slots.Count; ++i)
+        {
+            var (cell, icon, amount) = slots[i];
+            cell.Visible = i < displayed.Count;
+            if (!cell.Visible) continue;
+            var mark = displayed[i];
+            icon.Texture = presentation.Resolve(mark);
+            amount.AddThemeColorOverride("font_color", mark.IsDebuff ? StsColors.red : StsColors.cream);
+            amount.SetTextAutoSize(mark.Badge);
+        }
+        if (before != displayed.Count) SettingsHud.ResetPowerPositions(host);
+    }
+
+    internal void Arrange(StatusLayout layout, Action<Control>? remember = null)
+    {
+        int index = 0;
+        foreach (var node in powers)
+        {
+            if (!node.Visible || node.IsQueuedForDeletion()) continue;
+            remember?.Invoke(node);
+            node.Position = new(layout.X(index), layout.Y(index));
+            index++;
+        }
+        for (int i = 0; i < displayed.Count; ++i, ++index)
+            slots[i].Cell.Position = new(layout.X(index), layout.Y(index));
+    }
+
+    internal void UnderHealth(Vector2? original)
+    {
+        if (!HBRGOSakiConfig.ModUI || displayed.Count == 0)
+        {
+            if (powers.Count == 0 && original.HasValue) host.Position = original.Value;
+            return;
+        }
+        int count = powers.Count(n => n.Visible && !n.IsQueuedForDeletion()) + displayed.Count;
+        var layout = StatusLayout.UnderHealth(host.Size.X, slots[0].Cell.Size.X, count);
+        if (original.HasValue) host.Position = original.Value + Vector2.Right * layout.Offset;
+        Arrange(layout);
     }
 
     public override void _Process(double delta)
     {
-        if (!HBRGOSakiConfig.ModUI || unit is not { IsAlive: true, CombatState: not null } actor ||
-            GetParent() is not NHealthBar { HpBarContainer: { } hp } || !hp.IsVisibleInTree() || !BattleControls.Free)
-        {
-            Visible = false;
-            return;
-        }
         cooldown -= delta;
         if (cooldown <= 0)
         {
-            cooldown = .18;
-            Refresh(actor);
+            cooldown = .15;
+            Refresh();
         }
-        Visible = displayed.Count > 0;
-        if (!Visible) return;
-        columns = Math.Min(displayed.Count, StatusMark.Columns(hp.Size.X));
-        float width = columns * 32;
-        var floor = hp.GetGlobalRect();
-        var view = GetViewportRect().Size;
-        float x = Math.Clamp(floor.GetCenter().X - width / 2, 4, Math.Max(4, view.X - width - 4));
-        float y = floor.End.Y + 8;
-        // Other players and enemies still have a native row beneath their health.
-        if (actor.Player != BattleControls.LocalPlayer() && actor.Powers.Count > 0) y += 37;
-        float height = 32 * ((displayed.Count + columns - 1) / columns);
-        if (y + height > view.Y - 8) y = floor.Position.Y - 22 - height;
-        GlobalPosition = new(x, y);
-        for (int i = 0; i < displayed.Count; i++)
-            badges[i].Panel.Position = new(i % columns * 32, i / columns * 32);
-        var pointer = GetLocalMousePosition();
-        int index = StatusMark.Cell(pointer.X, pointer.Y, columns, displayed.Count);
-        tip.Visible = index >= 0;
-        if (hovered != index)
+        int next = -1;
+        if (IsVisibleInTree() && BattleControls.Free && HBRGOSakiConfig.ModUI)
         {
-            hovered = index;
-            if (index >= 0) words.Text = StatusPresentation.Describe(displayed[index], unit);
+            var pointer = GetLocalMousePosition();
+            for (int i = 0; i < displayed.Count; ++i)
+                if (slots[i].Cell.GetRect().HasPoint(pointer)) { next = i; break; }
         }
-        if (index < 0) return;
-        tip.Size = new Vector2(363, Math.Max(70, words.GetContentHeight() + 26));
-        float left = x + width + 9;
-        if (left + tip.Size.X > view.X - 6) left = Math.Max(6, x - tip.Size.X - 9);
-        tip.GlobalPosition = new(left, Math.Clamp(y, 6, Math.Max(6, view.Y - tip.Size.Y - 6)));
+        if (next < 0)
+        {
+            if (hovered != null) NCombatRoom.Instance?.GetCreatureNode(unit)?.HideHoverTips();
+            hovered = null;
+            return;
+        }
+        var mark = displayed[next];
+        if (hovered == (next, mark)) return;
+        hovered = (next, mark);
+        var title = StatusPresentation.Local(mark, "title")!;
+        string text = StatusPresentation.Describe(mark, unit, includeTitle: false);
+        NCombatRoom.Instance?.GetCreatureNode(unit)?.ShowHoverTips(
+            [new HoverTip(title, text, slots[next].Icon.Texture)]);
     }
 }
 
@@ -201,9 +191,8 @@ internal sealed class StatusPresentation
         LocString.GetIfExists("powers", mark.Key + "_POWER." + suffix) ??
         LocString.GetIfExists("powers", "HBRGOSAKIMOD-" + mark.Key + "_POWER." + suffix);
 
-    internal static string Describe(StatusMark line, Creature? unit)
+    internal static string Describe(StatusMark line, Creature? unit, bool includeTitle = true)
     {
-        var title = Local(line, "title")?.GetRawText() ?? line.Key;
         var description = Local(line, "description");
         var owner = unit?.Player;
         var shared = SharedPlay.For(owner);
@@ -232,7 +221,8 @@ internal sealed class StatusPresentation
         formatted = Regex.Replace(formatted, @"\[(gold|blue|red|green|purple)\]", m =>
             m.Groups[1].Value switch { "gold" => "[color=#ffda80]", "red" => "[color=#ff9590]", _ => "[color=#83e8fa]" });
         formatted = Regex.Replace(formatted, @"\[/(gold|blue|red|green|purple)\]", "[/color]");
+        string title = includeTitle ? (Local(line, "title")?.GetRawText() ?? line.Key) + "  " : "";
         string hint = string.IsNullOrEmpty(line.Detail) ? "" : "    " + line.Detail;
-        return $"[color=#86e9f2]{title}  ×{line.Number}[/color]{hint}\n{formatted.Replace("[NL]", "\n")}";
+        return $"[color=#86e9f2]{title}×{line.Number}[/color]{hint}\n{formatted.Replace("[NL]", "\n")}";
     }
 }

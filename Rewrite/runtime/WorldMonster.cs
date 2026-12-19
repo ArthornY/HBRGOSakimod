@@ -7,6 +7,7 @@ using MegaCrit.Sts2.Core.Entities.Ascension;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Helpers;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.MonsterMoves.Intents;
@@ -31,6 +32,8 @@ public abstract partial class WorldMonster(string key) : MonsterModel
     private Rotation rotation = null!;
     private Dictionary<string, MoveState> actions = null!;
 
+    // The mod's monsters table uses bestiary keys, without the registration prefix.
+    public override LocString Title => LocString.GetIfExists("monsters", profile.Id + ".name") ?? base.Title;
     public override int MinInitialHp => Tough ? profile.ToughMinimum : profile.Minimum;
     public override int MaxInitialHp => Tough ? profile.ToughMaximum : profile.Maximum;
     public override bool HasDeathSfx => false;

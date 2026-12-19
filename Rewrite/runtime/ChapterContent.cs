@@ -12,6 +12,7 @@ using MegaCrit.Sts2.Core.Models.Singleton;
 using MegaCrit.Sts2.Core.Random;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
+using MegaCrit.Sts2.Core.Saves.Runs;
 using MegaCrit.Sts2.Core.Unlocks;
 using STS2RitsuLib;
 using STS2RitsuLib.Data;
@@ -145,6 +146,17 @@ internal static class ChapterHost
         while (groups.Count <= act.Index) groups.Add([]);
         groups[act.Index] = [.. groups[act.Index], act];
         __result = groups;
+    }
+
+    [HarmonyPatch(typeof(ActModel), nameof(ActModel.FromSave)), HarmonyPrefix]
+    private static void RestoreRooms(SerializableActModel save)
+    {
+        // Every act is restored even on floor one. Empty queues are omitted from
+        // the save, but RoomSet.FromSave enumerates all three without null checks.
+        if (save.Id != ModelDb.GetId<HbrgoActFour>() || save.SerializableRooms is not { } rooms) return;
+        rooms.EventIds ??= [];
+        rooms.NormalEncounterIds ??= [];
+        rooms.EliteEncounterIds ??= [];
     }
 
     [HarmonyPatch(typeof(ActModel), "get_Ancient"), HarmonyPrefix]

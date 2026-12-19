@@ -53,13 +53,28 @@ public partial class StoryStage
     private static Label Words(Control parent, string value, int size, float x, float y, float width, float height,
         bool centered = false, bool wrap = false)
     {
-        var label = Place(ManualStyle.Text(parent, value, size, Colors.White, wrap: wrap), x, y, width, height);
-        label.AddThemeFontOverride("font", StoryChrome.Font);
-        label.MouseFilter = MouseFilterEnum.Ignore;
-        label.VerticalAlignment = VerticalAlignment.Center;
-        label.HorizontalAlignment = centered ? HorizontalAlignment.Center : HorizontalAlignment.Left;
+        // Wrapping a populated zero-width label gives it a tall minimum size.
+        // Establish the final text box before the first layout pass with text.
+        var label = Layer(parent, new Label
+        {
+            ClipText = true, TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis,
+            HorizontalAlignment = centered ? HorizontalAlignment.Center : HorizontalAlignment.Left,
+            VerticalAlignment = VerticalAlignment.Center, MaxLinesVisible = wrap ? 2 : 1
+        }, x, y, width, height);
+        var font = StoryChrome.Font;
+        label.AddThemeFontOverride("font", font);
+        label.AddThemeColorOverride("font_color", Colors.White);
         label.AddThemeColorOverride("font_outline_color", new Color("101120d0"));
         label.AddThemeConstantOverride("outline_size", 5);
+        if (wrap) label.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+        while (size > 16 && value.Length > 0)
+        {
+            if (wrap ? Fits(label, value, size) : font.GetStringSize(value, fontSize: size).X <= width &&
+                font.GetHeight(size) <= height) break;
+            size--;
+        }
+        label.AddThemeFontSizeOverride("font_size", size);
+        label.Text = value;
         return label;
     }
 
@@ -98,7 +113,7 @@ public partial class StoryStage
 
     private bool Fits(string text) => Fits(speech,text);
 
-    internal static bool Fits(Label box,string text)
+    internal static bool Fits(Label box, string text, int pixels = BodySize)
     {
         using var measurement = new TextParagraph
         {
@@ -107,7 +122,7 @@ public partial class StoryStage
                 TextServer.LineBreakFlag.Adaptive,
             LineSpacing = box.GetThemeConstant("line_spacing")
         };
-        measurement.AddString(text, box.GetThemeFont("font"), BodySize);
+        measurement.AddString(text, box.GetThemeFont("font"), pixels);
         return measurement.GetLineCount() <= 2 && measurement.GetSize().Y <= box.Size.Y;
     }
 

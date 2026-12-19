@@ -81,6 +81,18 @@ internal static class CardChecks
             Play.Plan(Card.Desuwa, false, normal with { Roll = 76 })!.Effects.Length == 2, "desuwa strict boundary");
         Check(Play.Plan(Card.ChihayaClassmate, true, normal with { Chosen = Form.Dual })!.Effects is
             [Enter { Form: Form.Dual }, ActionEffect { Kind: ActionKind.DrawForm }], "choice and search");
+        foreach (var source in new[] { Card.ChihayaClassmate, Card.ChangeHands, Card.GuardStance,
+                     Card.Breath, Card.QuickSwitch, Card.FingerRoll, Card.Transpose })
+        foreach (var choice in new[] { Form.Bow, Form.Dual, Form.Normal })
+        {
+            var plan = Play.Plan(source, false, normal with { Chosen = choice, CopiedX = 1 })!;
+            Check(plan.After.Current == choice && plan.Effects.OfType<Enter>().Count() == (choice == Form.Normal ? 0 : 1),
+                $"{source} form after selection {choice}");
+            Check(plan.Effects.OfType<ActionEffect>().Count(a => a.Kind == ActionKind.DrawForm) ==
+                (source == Card.ChihayaClassmate && choice != Form.Normal ? 1 : 0), $"{source} form search {choice}");
+        }
+        Check(Play.Plan(Card.ChihayaClassmate, false, bow)!.After.Current == Form.Bow,
+            "no selection must preserve an existing form");
         Check(Play.Quote(Card.MagicSwordLuckySeven, true, normal) == null, "manual finisher");
         var both = bow with { Powers = bow.Powers.Add(Card.Polyphony, 1) };
         Check(Play.Plan(Card.Tuning, true, both)!.Effects is [ActionEffect { Amount: 3 },

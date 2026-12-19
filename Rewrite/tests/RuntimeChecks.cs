@@ -41,6 +41,7 @@ internal static class RuntimeChecks
     {
         Type Model(string name) => runtime.GetType("HBRGOSakiMod.Runtime." + name, throwOnError: true)!;
         const BindingFlags hidden = BindingFlags.NonPublic | BindingFlags.Static;
+        ChapterChecks.ValidateHost(runtime);
         HotaruChecks.ValidateHost(runtime);
         GardenChecks.ValidateHost(runtime);
         Model("WorldContent").GetMethod("Validate", hidden)!.Invoke(null, null);

@@ -16,7 +16,8 @@ public partial class ProtectionBar : Control
     private readonly List<GaugePool> spareHp = [], spareDp = [];
     private Control reserves = null!;
     private TextureRect front = null!;
-    private Label tag = null!, number = null!, enemyDp = null!, caption = null!, roll = null!, petLevel = null!;
+    private Label tag = null!, number = null!, enemyDp = null!, roll = null!, petLevel = null!;
+    private Label destruction = null!;
     private GaugePool action = null!;
     private Label actionText = null!;
     private double remaining;
@@ -43,9 +44,9 @@ public partial class ProtectionBar : Control
         GaugeSurface.Digits(number, 26, "ffffff");
         GaugeSurface.Digits(enemyDp, 12, "d45bd4");
         enemyDp.ClipText = true;
-        caption = HudArt.Text(this, "", default, 28, "f6e5e5", 2);
-        caption.AddThemeFontOverride("font", GD.Load<Font>("res://fonts/kreon_bold.ttf"));
-        caption.AddThemeColorOverride("font_outline_color", new Color("512939"));
+        destruction = HudArt.Text(this, "", default, 28, "f6e5e5", 2);
+        destruction.AddThemeFontOverride("font", GD.Load<Font>("res://fonts/kreon_bold.ttf"));
+        destruction.AddThemeColorOverride("font_outline_color", new Color("512939"));
         roll = HudArt.Text(this, "", default, 18);
         petLevel = HudArt.Text(this, "", default, 18);
         action = GaugePool.Add(this, false);
@@ -95,7 +96,7 @@ public partial class ProtectionBar : Control
         Vector2 dpSize = new(size.X * (player ? .48043972f : .5f), size.Y);
         Vector2 origin = new(player ? -.26f : .9f, (player ? -8.699f : -6.4f) * scale - shift.Y);
         Vector2 step = new(9, 10 * scale);
-        shield.Visible = view.Max > 0 && dpCount > 0;
+        shield.Visible = view.Visible && dpCount > 0;
         for (int i = 0; i < Math.Max(spareDp.Count, dpCount - 1); i++)
         {
             if (i == spareDp.Count)
@@ -118,10 +119,10 @@ public partial class ProtectionBar : Control
             GaugeSurface.Overlap(upper.Rim, lower);
             if (upper != shield) GaugeSurface.Overlap(shield.Rim, null);
         }
-        front.Visible = player;
-        tag.Visible = number.Visible = player && !actor.HpDisplay.IsInfinite();
+        front.Visible = player && shield.Visible;
+        tag.Visible = number.Visible = front.Visible && !actor.HpDisplay.IsInfinite();
         enemyDp.Visible = !player && shield.Visible;
-        if (player) GaugeSurface.ReadValue(tag, number, actor.CurrentHp, view.Current, size.X);
+        if (number.Visible) GaugeSurface.ReadValue(tag, number, actor.CurrentHp, view.Current, size.X);
         else if (enemyDp.Visible)
         {
             enemyDp.Text = $"{view.Current:0}/{view.Max:0}";
@@ -134,13 +135,14 @@ public partial class ProtectionBar : Control
             enemyDp.Position = shield.Position + (dpSize - enemyDp.Size) / 2;
         }
         float top = shield.Visible ? shield.Position.Y : -shift.Y;
-        caption.Visible = actor.IsEnemy && (view.Broken > 0 || view.Destruction > 100);
-        if (caption.Visible && WorldBattle.Enemies(actor) is { } enemies)
+        if (actor.IsEnemy && view.DestructionCaption is { } caption)
         {
-            caption.Text = $"{view.Destruction:0.0}/{enemies.Read(actor).DestructionLimit:0.0}%";
-            caption.Size = new(size.X, 36);
-            caption.Position = new((size.X - caption.Size.X) / 2, top - 39);
+            destruction.Text = caption;
+            destruction.Size = new(size.X, 36);
+            destruction.Position = new((size.X - destruction.Size.X) / 2, top - destruction.Size.Y - 3);
+            destruction.Show();
         }
+        else destruction.Hide();
         roll.Visible = false;
         if (actor.Player?.GetRelic<SoulOfAnchor>() is { } dice)
         {

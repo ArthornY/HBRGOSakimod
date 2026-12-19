@@ -19,22 +19,22 @@ public sealed partial class StarterHost
     private int shields, evasions;
     public static bool RainActive(Player owner) => Sessions.TryGetValue(owner, out var host) && host.rain;
 
-    public static decimal ReduceHit(Player owner, decimal amount, ValueProp props)
+    public static decimal ReduceHit(Player owner, decimal amount, ValueProp props, bool dryRun)
     {
-        amount = GardenContent.Defend(owner, amount, props);
+        amount = GardenContent.Defend(owner, amount, props, dryRun);
         if (amount <= 0 || !props.IsPoweredAttack() || !Sessions.TryGetValue(owner, out var host)) return amount;
         var hit = new Hit(amount) { AttackPercent = host.rain ? -50 : 0 };
         if (host.shields > 0)
-            hit = hit.WithStrongestShield(host.shields, host.RollShield(amount, props));
+            hit = hit.WithStrongestShield(host.shields, host.RollShield(amount, props, dryRun));
         decimal net = hit.AttackMultiplier == 1 ? amount : decimal.Floor(amount * hit.AttackMultiplier);
         if (host.countering != null && !host.payForFeint && net > 0)
         {
             if (!props.HasFlag(ValueProp.Unblockable) && net < host.Self.Block)
             {
-                host.RewardFeint();
+                if (!dryRun) host.RewardFeint();
                 return 0;
             }
-            host.payForFeint = true;
+            if (!dryRun) host.payForFeint = true;
         }
         return net;
     }

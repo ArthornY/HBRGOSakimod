@@ -1,5 +1,6 @@
 using BaseLib.Abstracts;
 using Godot;
+using HarmonyLib;
 using HBRGOSakiMod.Cards;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Models;
@@ -8,6 +9,29 @@ using MegaCrit.Sts2.Core.Unlocks;
 using STS2RitsuLib.Scaffolding.Characters;
 
 namespace HBRGOSakiMod.Runtime;
+
+// No selectable character owns the common pool. CardModel.Pool still needs to
+// find its tokens for rendering, without making it a shared reward source.
+[HarmonyPatch(typeof(ModelDb), nameof(ModelDb.AllCardPools), MethodType.Getter)]
+internal static class CardPoolDiscovery
+{
+    private static void Postfix(ref IEnumerable<CardPoolModel> __result)
+    {
+        if (ModelDb.GetByIdOrNull<CardPoolModel>(ModelDb.GetId<HBRGOSakiCardPool>()) is HBRGOSakiCardPool pool)
+            __result = IncludePool(__result, pool);
+    }
+
+    private static IEnumerable<CardPoolModel> IncludePool(IEnumerable<CardPoolModel> pools, CardPoolModel common)
+    {
+        bool found = false;
+        foreach (var pool in pools)
+        {
+            found |= ReferenceEquals(pool, common);
+            yield return pool;
+        }
+        if (!found) yield return common;
+    }
+}
 
 // Pool names are part of the game's serialized model identity.
 public class HBRGOSakiCardPool : CustomCardPoolModel

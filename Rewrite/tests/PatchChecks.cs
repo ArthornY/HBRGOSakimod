@@ -77,6 +77,12 @@ internal static class PatchChecks
             !Calls(gauge.GetMethod("RefreshColors", All)!).Any(m => m.Name == "set_SelfModulate"))
             throw new InvalidDataException("HP texture must clear the host tint after the native refresh.");
         Console.WriteLine("PASS  HP tint reset after native foreground refresh");
+        var story = runtime.GetType("HBRGOSakiMod.Runtime.StoryStage", true)!;
+        var words = Calls(story.GetMethod("Words", All)!).Select(m => m.Name).ToList();
+        int box = words.IndexOf("Layer"), wrap = words.IndexOf("set_AutowrapMode");
+        if (box < 0 || wrap <= box || words.IndexOf("set_Text") <= wrap ||
+            !words.Contains("set_ClipText") || !words.Contains("set_MaxLinesVisible"))
+            throw new InvalidDataException("Story text must wrap inside an already sized label.");
         var odds = Native("Odds.UnknownMapPointOdds");
         var expected = typeof(IReadOnlyDictionary<,>).MakeGenericType(Native("Rooms.RoomType"), typeof(float));
         foreach (string field in new[] { "_baseOdds", "_nonEventOdds" })
@@ -98,6 +104,15 @@ internal static class PatchChecks
     public static void ValidateHost(Assembly runtime)
     {
         CheckMapAndHud(runtime);
+        var discovery = runtime.GetType("HBRGOSakiMod.Runtime.CardPoolDiscovery", true)!;
+        var target = Target(discovery)!.ConstructorArguments;
+        if (((Type)target[0].Value!).FullName != "MegaCrit.Sts2.Core.Models.ModelDb" ||
+            !Equals(target[1].Value, "AllCardPools") ||
+            !Calls(discovery.GetMethod("Postfix", All)!).Any(m => m.Name == "GetId" &&
+                m.GetGenericArguments().SingleOrDefault()?.Name == "HBRGOSakiCardPool"))
+            throw new InvalidDataException("Missing common card pool in native card discovery.");
+        AssetChecks.CheckFormText();
+        Console.WriteLine("PASS  Common pool discovery and localized form choices");
         var methods = new HashSet<MethodInfo>();
         foreach (var type in runtime.GetTypes().Where(t => t.Namespace == "HBRGOSakiMod.Runtime"))
         {
@@ -136,6 +151,13 @@ internal static class PatchChecks
                     type.Name is "TurnSignal" or "PersonalParticipation")
                     CheckTurnCall(source, type.Name == "TurnSignal");
                 var parameters = source.GetParameters();
+                // A prefix may forward dryRun to its postfix through Harmony's __state.
+                // Every shield patch must distinguish previews from the actual hit.
+                if (name == "DamageBlockInternal" && parameters.Any(p => p.Name == "dryRun") &&
+                    !type.GetMethods(All | BindingFlags.DeclaredOnly)
+                        .Where(m => m.Name is "Prefix" or "Postfix")
+                        .SelectMany(m => m.GetParameters()).Any(p => p.Name == "dryRun" && p.ParameterType == typeof(bool)))
+                    throw new InvalidDataException($"{type.Name} ignores damage previews.");
                 foreach (var input in patch.GetParameters())
                 {
                     string p = input.Name!;

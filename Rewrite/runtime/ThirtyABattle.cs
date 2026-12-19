@@ -256,9 +256,10 @@ internal sealed partial class PhantomBattle
         if (book.PhantomReviveTurnNumber <= Turn) await Accelerate(ctx, 0);
     }
 
-    internal bool Absorb(decimal amount)
+    internal bool Absorb(decimal amount, bool dryRun)
     {
         if (dp <= 0 || amount <= 0) return false;
+        if (dryRun) return true;
         dp = Math.Max(0, dp - (int)Math.Min(int.MaxValue, decimal.Ceiling(amount)));
         broken |= dp == 0;
         receivedShell = true;

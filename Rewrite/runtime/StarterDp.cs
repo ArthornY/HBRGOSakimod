@@ -128,11 +128,12 @@ public sealed partial class DeflectorProtection() : StarterRelic("deflector_prot
         return Task.CompletedTask;
     }
 
-    internal bool Absorb(decimal remainder)
+    internal bool Absorb(decimal remainder, bool dryRun)
     {
         if (remainder < 1 || Owner.Creature.HasPower<BufferPower>()) return false;
         var hit = Resources.TakeHit(new Hit(remainder) { Kind = HitKind.Fixed, Route = HitRoute.DpOnly });
         if (hit.DpDamage == 0) return false;
+        if (dryRun) return true;
         Store(hit.After);
         if (hit.BrokeDp)
         {
@@ -221,20 +222,66 @@ internal static class StarterAncient
 [HarmonyPatch(typeof(Creature), nameof(Creature.DamageBlockInternal))]
 internal static class StarterDpPatch
 {
-    private static void Prefix(Creature __instance, ref decimal amount, ValueProp props, out decimal __state)
+    // 0.115 probes each hit twice before spending block. Both probes must
+    // predict the same absorption without consuming DP or defensive effects.
+    private readonly record struct Prevention(decimal Amount, bool DryRun);
+
+    private static void Prefix(Creature __instance, ref decimal amount, ValueProp props, out Prevention __state
+#if STS2_0115
+        , bool dryRun
+#endif
+        )
     {
-        __state = 0;
-        if (amount <= 0 || __instance.Player is not { } owner) return;
-        decimal reduced = Math.Clamp(StarterHost.ReduceHit(owner, amount, props), 0, amount);
-        if (DodgePower.Absorb(__instance, reduced, props)) reduced = 0;
-        __state = Math.Max(0, amount - reduced);
-        amount = reduced;
+#if !STS2_0115
+        const bool dryRun = false;
+#endif
+        __state = new(0, dryRun);
+        if (__instance.Player is not { } owner) return;
+        decimal incoming = amount;
+#if STS2_0115
+        if (!dryRun) incoming = BlockCommit.Incoming(__instance, amount);
+#endif
+        if (incoming <= 0) return;
+        decimal reduced = Math.Clamp(StarterHost.ReduceHit(owner, incoming, props, dryRun), 0, incoming);
+        if (DodgePower.Absorb(__instance, reduced, dryRun)) reduced = 0;
+        decimal prevented = Math.Min(amount, incoming - reduced);
+        __state = new(prevented, dryRun);
+        amount -= prevented;
     }
 
-    private static void Postfix(Creature __instance, decimal amount, decimal __state, ref decimal __result)
+    private static void Postfix(Creature __instance, decimal amount, Prevention __state, ref decimal __result)
     {
-        if (__instance.Player?.GetRelic<DeflectorProtection>() is { } shield && shield.Absorb(amount - __result))
+        if (__instance.Player?.GetRelic<DeflectorProtection>() is { } shield &&
+            shield.Absorb(amount - __result, __state.DryRun))
             __result = amount;
-        __result += __state;
+        __result += __state.Amount;
     }
 }
+
+#if STS2_0115
+// ApplyDamageResults passes only BlockedDamage to DamageBlockInternal. For
+// partial blocks, defensive thresholds and rolls still need the original hit.
+// Both block calls run synchronously before ApplyDamageResults' first await.
+[HarmonyPatch(typeof(CreatureCmd), "ApplyDamageResults")]
+internal static class BlockCommit
+{
+    [ThreadStatic] private static DamageResults? current;
+
+    private static void Prefix(DamageResults results, out DamageResults? __state)
+    {
+        __state = current;
+        current = results;
+    }
+
+    private static void Finalizer(DamageResults? __state) => current = __state;
+
+    internal static decimal Incoming(Creature receiver, decimal blocked)
+    {
+        if (current is not { } hit) return blocked;
+        var target = hit.blockRedirect ?? hit.original;
+        if (target.Receiver != receiver || target.BlockedDamage != blocked) return blocked;
+        current = null;
+        return blocked + (hit.unblockedRedirect ?? hit.original).IntendedHpLoss;
+    }
+}
+#endif

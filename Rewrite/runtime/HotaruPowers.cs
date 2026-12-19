@@ -30,9 +30,10 @@ public sealed class DodgePower : PowerModel, ICustomPower
             : Task.CompletedTask;
     }
 
-    public static bool Absorb(Creature target, decimal damage, ValueProp props)
+    public static bool Absorb(Creature target, decimal damage, bool dryRun)
     {
         if (target.GetPower<DodgePower>() is not { } dodge || damage <= 0 || damage > dodge.DisplayAmount) return false;
+        if (dryRun) return true;
         int left = dodge.DisplayAmount - (int)decimal.Ceiling(damage);
         dodge.SetAmount(left);
         if (left == 0) dodge.RemoveInternal();

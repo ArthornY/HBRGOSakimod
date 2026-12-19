@@ -59,10 +59,10 @@ public sealed class KozueSpiritShellPower : PowerModel, ICustomPower
     public string CustomPackedIconPath => "res://images/powers/phantom_high_dimensional_shell_power.png";
     public string CustomBigIconPath => CustomPackedIconPath;
     private bool shattered;
-    internal decimal Block(decimal amount, decimal blocked, ValueProp props)
+    internal decimal Block(decimal amount, decimal blocked, ValueProp props, bool dryRun)
     {
         var (remaining, stopped) = SpiritStats.Deflect(Amount, amount, blocked, props.HasFlag(ValueProp.Unblockable));
-        if (remaining == Amount) return stopped;
+        if (dryRun || remaining == Amount) return stopped;
         shattered = remaining == 0;
         SetAmount(remaining);
         return stopped;
@@ -263,10 +263,17 @@ internal static class GardenSpirit
     [HarmonyPatch(typeof(Creature), nameof(Creature.DamageBlockInternal))]
     private static class Shell
     {
-        private static void Postfix(Creature __instance, decimal amount, ValueProp props, ref decimal __result)
+        private static void Postfix(Creature __instance, decimal amount, ValueProp props, ref decimal __result
+#if STS2_0115
+            , bool dryRun
+#endif
+            )
         {
+#if !STS2_0115
+            const bool dryRun = false;
+#endif
             if (__instance.GetPower<KozueSpiritShellPower>() is { } dp)
-                __result = dp.Block(amount, __result, props);
+                __result = dp.Block(amount, __result, props, dryRun);
         }
     }
 

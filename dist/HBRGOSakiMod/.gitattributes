@@ -1,0 +1,4 @@
+HBRGOSakiMod.pck filter=lfs diff=lfs merge=lfs -text
+HBRGOSakiMod.json -text whitespace=cr-at-eol
+HBRGOSakiMod.dll -text
+HBRGOSakiMod.pdb -text

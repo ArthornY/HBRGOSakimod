@@ -11,6 +11,31 @@ namespace HBRGOSakiMod.Tests;
 
 internal static class AssetChecks
 {
+    // The two options are used by seven source cards. Only Chihaya draws a form card.
+    private static IEnumerable<(string Key, string Text)> FormText(string locale)
+    {
+        foreach (var (id, zh, en) in new[]
+        {
+            ("REPTURE_BOW_CHOICE_HBRGO_SAKI", "Rapture-弓", "Rapture — Bow"),
+            ("REPTURE_DUAL_SWORDS_CHOICE_HBRGO_SAKI", "Rapture-双剑", "Rapture — Dual Swords")
+        })
+        {
+            yield return (id + ".title", locale == "zhs" ? zh : en);
+            yield return (id + ".description", locale == "zhs" ? $"进入[gold]{zh}[/gold]。" : $"Enter [gold]{en}[/gold].");
+        }
+    }
+
+    internal static void CheckFormText()
+    {
+        foreach (var locale in new[] { "zhs", "eng" })
+        {
+            string path = Path.Combine(AppContext.BaseDirectory, "../../../../runtime/HBRGOSakiMod/localization", locale, "cards.json");
+            var cards = JsonNode.Parse(File.ReadAllText(path))!;
+            foreach (var (key, text) in FormText(locale))
+                if (cards[key]?.ToString() != text) throw new InvalidDataException($"{locale} {key}");
+        }
+    }
+
     // These are the non-code changes needed in addition to the repository's
     // existing assets. Source images are decoded PNGs, not imported textures.
     private static void CheckRecoveredFiles(string text)
@@ -24,6 +49,9 @@ internal static class AssetChecks
             var reference = Path.Combine(text, Path.GetRelativePath(root, file));
             var actual = JsonNode.Parse(File.ReadAllText(file))!;
             var baseline = JsonNode.Parse(File.ReadAllText(reference))!;
+            if (Path.GetFileName(file) == "cards.json" && Directory.GetParent(file)!.Name is "zhs" or "eng")
+                foreach (var (key, value) in FormText(Directory.GetParent(file)!.Name))
+                    baseline[key] = value;
             if (Path.GetFileName(file) == "HBRGOSakiMod.json")
             {
                 // A package increments the source version. The Workshop fixture stays pinned.

@@ -4,8 +4,30 @@ namespace HBRGOSakiMod.Tests;
 
 internal static class StoryStageChecks
 {
+    private static void CheckAnswerLayout()
+    {
+        foreach (int width in new[] { 1000, 1063 })
+        foreach (bool details in new[] { false, true })
+        foreach (bool votes in new[] { false, true })
+        {
+            var layout = new AnswerLayout(width, details, votes);
+            var boxes = new List<Bounds> { layout.Title };
+            if (details) boxes.Add(layout.Details);
+            if (votes) boxes.Add(layout.Votes);
+            foreach (var box in boxes)
+                if (box.Width <= 0 || box.Height <= 0 || box.X < 0 || box.Y < 0 ||
+                    box.X + box.Width > width || box.Y + box.Height > AnswerLayout.Height)
+                    throw new InvalidDataException("Story text must stay within the clickable answer.");
+            if (details && layout.Title.Y + layout.Title.Height > layout.Details.Y ||
+                votes && (layout.Title.X + layout.Title.Width > layout.Votes.X ||
+                    details && layout.Details.X + layout.Details.Width > layout.Votes.X))
+                throw new InvalidDataException("Story title, description and votes must not overlap.");
+        }
+    }
+
     internal static void Run(StoryBook book)
     {
+        CheckAnswerLayout();
         var display = new Display("default", "choice", "thought", new(12, 15, 130, 1.1f, 5, 7));
         var actor = new Actor("test", "model", 450, 940, 500, true, .5f);
         var scene = book.Pages[0] with
